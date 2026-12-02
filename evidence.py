@@ -39,9 +39,11 @@ def render_block(it, p, esc, ar_date):
                          f'<span class="ev-who">{esc(x["creator"])}</span>'
                          f'<span class="ev-metric">{esc(x["metric"])}</span></a></li>')
             blocks += (f'<div class="ev-trend"><h3>{esc(t["name"])}'
-                       f'<span class="ev-rank">#{t["rank"]} · {esc(t["status"])} · {t["reels"]} ريل · {t["creators"]} صانعاً</span></h3>'
+                       f'<span class="ev-rank"> · الترتيب #{t["rank"]} · {esc(t["status"])} · {t["reels"]} ريل · {t["creators"]} صانعاً</span></h3>'
                        f'<ul class="ev-examples">{rows}</ul></div>')
-        tr_html = f'<div class="ev-trends">{blocks}</div>'
+        tr_html = ('<p class="ev-src-note">أرقام الأمثلة هي مشاهدات كل ريل على المنصة كما تسجلها بيانات صفحة التريند لدى Virlo، '
+                   'وأرقام «أعلى فيديو» في النص أعلاه هي التي تعرضها لوحة التريند نفسها؛ نذكر الرقمين كما ظهرا ولا نختار أحدهما.</p>'
+                   f'<div class="ev-trends">{blocks}</div>')
     read_note = f'<p class="ev-read">وقت القراءة: {esc(evd["read_at"])}.</p>' if evd.get("read_at") else ""
     return ('<h2>الأدلة: لقطات وروابط محققة</h2>'
             f'<p class="ev-note">كل ما في هذه المادة فتحناه بأنفسنا يوم النشر: اللقطات من الصفحات نفسها، محفوظة عندنا، '

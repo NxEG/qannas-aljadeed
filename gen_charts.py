@@ -9,7 +9,7 @@ Latin digits and separators (the Noto Arabic faces here have no period/colon).
 import os
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT = "/home/sandbox/qannas-aljadeed"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "assets", "img")
 FD = "/usr/share/fonts/truetype/noto/"
 KUFI = FD + "NotoKufiArabic-Bold.ttf"
@@ -78,18 +78,18 @@ def chart_gold():
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
     frame(d, "سعر جرام الذهب في مصر", "بالجنيه المصري، بلا مصنعية أو ضريبة، آخر تحديث للمصدر بعد منتصف الليل بتوقيت القاهرة")
-    rows = [("عيار 24", 6370.52), ("عيار 21", 5574.21), ("عيار 18", 4777.89), ("عيار 14", 3716.14)]
+    rows = [("عيار 24", 6286.15), ("عيار 21", 5500.38), ("عيار 18", 4714.62), ("عيار 14", 3666.92)]
     bars(d, rows, 190, 455, maxv=7000)
     # change badge
     bt = "عيار 21 هبط اليوم"
     bf = f(KUFI, 21)
     bw = min(W - 128, d.textlength(bt, font=bf, direction="rtl") + 320)
     d.rounded_rectangle([64, 486, 64 + bw, 545], radius=8, fill="#f0e2df")
-    ar_then_num(d, 64 + bw - 20, 500, bt, "-89.84 ج (-1.59%)", bf, f(NUM, 20), ACCENT, ACCENT)
+    ar_then_num(d, 64 + bw - 20, 500, bt, "-61.05 ج (-1.10%)", bf, f(NUM, 20), ACCENT, ACCENT)
     # range + axis
     rtl(d, (W - 64, 490), "نطاق اليوم لعيار 21", f(KUFI_R, 20), MUTED)
     d.text((W - 64 - d.textlength("نطاق اليوم لعيار 21", font=f(KUFI_R, 20), direction="rtl") - 10, 490),
-           "5,560.71، 5,755.44 ج", font=f(NUM_R, 19), fill=MUTED, anchor="ra")
+           "5,489.31، 5,568.70 ج", font=f(NUM_R, 19), fill=MUTED, anchor="ra")
     rtl(d, (W - 64, 522), "المحور، جنيه لكل جرام، القيم كما نشرها المصدر", f(KUFI_R, 17), MUTED)
     source(d, "المصدر، المصرف نيوز، أسعار الذهب في مصر، 2 ديسمبر 2026، رسم قناص الجديد من أرقام المادة")
     im.save(os.path.join(OUT, "gold-prices-2026-12-02.jpg"), "JPEG", quality=90, optimize=True, progressive=True)

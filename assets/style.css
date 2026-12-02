@@ -173,3 +173,30 @@ ul.plain-list li{margin:2px 0}
 .article-hero .hero-img{margin:0;display:block}
 .article-hero figcaption.credit{font-size:.8rem;color:var(--muted);padding:8px 2px 0;line-height:1.7}
 .article-hero figcaption.credit a{color:inherit;text-decoration:underline}
+
+/* brand mark: mark C, the reticle */
+.brand .mark svg{width:24px;height:24px;display:block}
+.brand .mark{padding:0}
+
+/* hero field of drifting line icons (decorative, behind the copy) */
+.hero{position:relative;overflow:hidden;isolation:isolate}
+.hero>.wrap{position:relative;z-index:2}
+.hero-sprite{position:absolute;width:0;height:0;overflow:hidden}
+.hero-art{
+  position:absolute;inset:0;z-index:0;pointer-events:none;color:#fff;
+  transform:translate3d(calc(var(--mx,0) * 10px),calc(var(--my,0) * 8px),0);
+  transition:transform .5s cubic-bezier(.22,.61,.36,1);will-change:transform;
+}
+.hero-art .hx{
+  position:absolute;width:var(--s);height:var(--s);opacity:var(--o);
+  transform-origin:50% 50%;
+  animation:hero-drift var(--d) ease-in-out infinite alternate;
+}
+@keyframes hero-drift{
+  from{transform:translate3d(0,0,0) rotate(0deg)}
+  to{transform:translate3d(var(--dx),var(--dy),0) rotate(var(--r))}
+}
+@media(max-width:719px){.hero-art{opacity:.9}}
+@media(prefers-reduced-motion:reduce){
+  .hero-art,.hero-art .hx{animation:none!important;transform:none!important;transition:none!important}
+}

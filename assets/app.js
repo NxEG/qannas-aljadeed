@@ -137,3 +137,36 @@
   // rerender whenever JS loads so query-string filters (؟q=…) apply immediately
   render();
 })();
+
+/* hero field: gentle pointer parallax on desktop, a small scroll response on
+   touch, and nothing at all for anyone who asked for reduced motion. */
+(function () {
+  var art = document.querySelector(".hero-art");
+  if (!art) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var hero = art.parentNode;
+  var fine = window.matchMedia("(pointer: fine)").matches;
+  var raf = 0, tx = 0, ty = 0;
+  function apply() {
+    raf = 0;
+    art.style.setProperty("--mx", tx.toFixed(3));
+    art.style.setProperty("--my", ty.toFixed(3));
+  }
+  if (fine) {
+    hero.addEventListener("pointermove", function (e) {
+      var r = hero.getBoundingClientRect();
+      tx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      ty = ((e.clientY - r.top) / r.height - 0.5) * 2;
+      if (!raf) raf = requestAnimationFrame(apply);
+    }, { passive: true });
+    hero.addEventListener("pointerleave", function () {
+      tx = 0; ty = 0;
+      if (!raf) raf = requestAnimationFrame(apply);
+    }, { passive: true });
+  } else {
+    window.addEventListener("scroll", function () {
+      ty = -Math.min(1, window.scrollY / 320) * 0.8;
+      if (!raf) raf = requestAnimationFrame(apply);
+    }, { passive: true });
+  }
+})();

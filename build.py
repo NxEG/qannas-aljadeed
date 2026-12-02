@@ -27,10 +27,77 @@ def esc(s): return html.escape(str(s), quote=True)
 
 def prefix(depth): return "../" * depth
 
+# ---------- brand mark (C, the reticle) and the hero field ----------
+MARK = ('<svg viewBox="0 0 64 64" fill="none" aria-hidden="true">'
+        '<circle cx="32" cy="32" r="19" stroke="currentColor" stroke-width="4"/>'
+        '<path d="M32 8v7M32 49v7M8 32h7M49 32h7" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>'
+        '<circle cx="32" cy="32" r="5" fill="#8fe3cd"/></svg>')
+
+_ICONS = {
+    "phone": '<rect x="8" y="2.5" width="8" height="19" rx="2"/><path d="M11 18.5h2"/>',
+    "laptop": '<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2.5 19h19"/>',
+    "gamepad": '<rect x="2.5" y="7.5" width="19" height="9.5" rx="4.7"/><path d="M7 12.2h3M8.5 10.7v3M15.5 11.8h.01M17.6 13.8h.01"/>',
+    "headphones": '<path d="M4.5 14.5v-2a7.5 7.5 0 0 1 15 0v2"/><rect x="3" y="13.5" width="4" height="6" rx="1.6"/><rect x="17" y="13.5" width="4" height="6" rx="1.6"/>',
+    "book": '<path d="M4 4.5h7.5A2.5 2.5 0 0 1 14 7v12.5a2.5 2.5 0 0 0-2.5-2.5H4z"/><path d="M20 4.5h-7.5A2.5 2.5 0 0 0 10 7v12.5a2.5 2.5 0 0 1 2.5-2.5H20z"/>',
+    "camera": '<path d="M3 8.5h3l1.6-2.5h6.8L16 8.5h5v11H3z"/><circle cx="12" cy="14" r="3.4"/>',
+    "car": '<path d="M3.5 16.5v-2l2-5h13l2 5v2"/><path d="M3.5 16.5h17"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/>',
+    "coin": '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/>',
+    "bar": '<path d="M6.5 16.5h11l-1.5-6h-8z"/><path d="M4 19.5h16"/>',
+    "tag": '<path d="M3.5 12.5 12 4h7.5v7.5L11 20z"/><circle cx="16" cy="8" r="1.4"/>',
+    "pump": '<rect x="4" y="4" width="8" height="16" rx="1.5"/><path d="M12 9h3.5v6.5a2 2 0 0 0 4 0V8l-2-2"/><path d="M6.5 7.5h3"/>',
+    "washer": '<rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="13.5" r="4.5"/><path d="M7 6.5h2"/>',
+    "bulb": '<path d="M9 15.5a5.2 5.2 0 1 1 6 0v2H9z"/><path d="M10 20.5h4"/>',
+    "reticle": '<circle cx="12" cy="12" r="7"/><path d="M12 1.5v3.5M12 19v3.5M1.5 12H5M19 12h3.5"/><circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"/>',
+}
+
+# x%, y%, size px, duration s, dx px, dy px, rotate deg, opacity, icon
+_HERO = [
+    (6, 12, 34, 41, 14, -10, 6, .16, "phone"),
+    (17, 62, 26, 34, -12, 12, -8, .14, "laptop"),
+    (29, 9, 30, 46, 10, 16, 5, .12, "gamepad"),
+    (41, 66, 34, 38, -16, -8, -6, .13, "headphones"),
+    (53, 13, 26, 44, 12, 10, 7, .15, "book"),
+    (65, 63, 30, 36, -10, 14, -5, .12, "camera"),
+    (77, 17, 32, 42, 16, -12, 6, .14, "car"),
+    (89, 58, 28, 40, -14, 10, -7, .13, "coin"),
+    (11, 36, 22, 48, 8, 12, 4, .10, "bar"),
+    (23, 22, 24, 36, -10, -10, -5, .11, "tag"),
+    (35, 42, 28, 45, 12, 8, 6, .12, "pump"),
+    (47, 30, 26, 39, -12, 12, -6, .11, "washer"),
+    (59, 40, 24, 47, 10, -10, 5, .12, "bulb"),
+    (71, 36, 22, 41, -8, 12, -4, .10, "reticle"),
+    (83, 42, 26, 37, 14, 8, 6, .12, "reticle"),
+    (94, 26, 22, 43, -12, -8, -5, .11, "reticle"),
+    (8, 82, 24, 40, 10, -12, 5, .11, "coin"),
+    (20, 88, 20, 46, -10, 8, -4, .09, "tag"),
+    (44, 86, 22, 38, 12, -10, 6, .10, "bulb"),
+    (68, 84, 24, 44, -12, 10, -6, .10, "phone"),
+    (86, 86, 20, 42, 10, -8, 4, .09, "laptop"),
+]
+
+
+def hero_art():
+    """A calm field of thin line icons behind the hero text.
+
+    One inline sprite, no library and no canvas. Decorative only: the layer is
+    pointer-events:none, hidden from assistive tech, and it goes static under
+    prefers-reduced-motion (the CSS media query, plus app.js which never wires
+    the pointer or scroll listeners in that case).
+    """
+    syms = "".join(f'<symbol id="hx-{k}" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+                   f'stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">{v}</symbol>'
+                   for k, v in _ICONS.items())
+    uses = "".join(
+        f'<svg class="hx" style="left:{x}%;top:{y}%;--s:{size}px;--o:{op};--d:{dur}s;'
+        f'--dx:{dx}px;--dy:{dy}px;--r:{rot}deg" aria-hidden="true"><use href="#hx-{icon}"/></svg>'
+        for x, y, size, dur, dx, dy, rot, op, icon in _HERO)
+    return f'<svg class="hero-sprite" aria-hidden="true" focusable="false" width="0" height="0">{syms}</svg><div class="hero-art" aria-hidden="true">{uses}</div>'
+
+
 def head(title, desc, depth, canonical_path, extra_head="", og_image=None, og_type="website", base_href=""):
     p = prefix(depth)
     canonical = BASE + canonical_path
-    og_img = og_image or (BASE + "/" + (items[0]["image"]["file"] if items else "assets/img/cover.jpg"))
+    og_img = og_image or (BASE + "/assets/og-brand.jpg")
     return f"""<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -51,7 +118,9 @@ def head(title, desc, depth, canonical_path, extra_head="", og_image=None, og_ty
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Noto+Kufi+Arabic:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{p}assets/style.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230e7c6b'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white'>ق</text></svg>">
+<link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{p}assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{p}assets/apple-touch-icon.png">
 {extra_head}
 </head>"""
 
@@ -67,7 +136,7 @@ def header(depth, active=""):
         links += f'<a href="{p}{href}"{cls}>{esc(label)}</a>'
 
     return f"""<header class="site-header"><div class="wrap">
-<a class="brand" href="{p}"><span class="mark">ق</span><span>{SITE_NAME}<span class="tagline">الجديد أولاً بأول</span></span></a>
+<a class="brand" href="{p}"><span class="mark">{MARK}</span><span>{SITE_NAME}<span class="tagline">الجديد أولاً بأول</span></span></a>
 <nav class="main-nav" aria-label="التنقل الرئيسي">{links}</nav>
 </div></header>"""
 
@@ -179,7 +248,7 @@ def build_home():
                                     "url": f"{BASE}/item/{it['slug']}/", "name": it["title"]}
                                    for i, it in enumerate(items[:20])]}
     body = f"""{header(0, "home")}
-<section class="hero"><div class="wrap">
+<section class="hero">{hero_art()}<div class="wrap">
 <h1>قنّاص الجديد — كل يوم، فقط ما هو جديد فعلاً ويستحق وقتك</h1>
 <p>{esc(SITE_DESC)}</p>
 <span class="date-chip">آخر رصد: {ar_date(items[0]['date'])}</span>

@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 qa-screenshots/
 .DS_Store
+deploy_live.sh
+push_live.sh

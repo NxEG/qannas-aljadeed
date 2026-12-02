@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Evidence standard for قناص الجديد: rendering and the quality-gate checks.
+
+Every item carries inspectable evidence: direct links to each concrete thing it
+names, screenshots we captured ourselves from the live source, and - for a
+roundup - two or three real examples per trend with creator, number and frame.
+
+Kept in its own module so build.py and validate.py only need two lines each.
+"""
+import datetime, json, os, re, urllib.error, urllib.request
+
+UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+
+
+# ------------------------------------------------------------------ rendering
+def render_block(it, p, esc, ar_date):
+    evd = it.get("evidence") or {}
+    shots = evd.get("shots") or []
+    trs = evd.get("trends") or []
+    if not shots and not trs:
+        return ""
+    gal = ""
+    for s in shots:
+        gal += (f'<figure class="ev-shot"><img src="{p}{esc(s["file"])}" alt="{esc(s["caption"])}" loading="lazy" width="1100">'
+                f'<figcaption><span class="ev-cap">{esc(s["caption"])}</span>'
+                f'<span class="credit">{esc(s["credit"])}</span>'
+                f'<a href="{esc(s["source_url"])}" rel="nofollow noopener" target="_blank">الصفحة التي منها اللقطة</a>'
+                f'<span class="ev-date">لقطة بتاريخ {ar_date(s["captured_at"])}</span></figcaption></figure>')
+    tr_html = ""
+    if trs:
+        blocks = ""
+        for t in trs:
+            rows = ""
+            for x in t["examples"]:
+                rows += (f'<li class="ev-ex"><a href="{esc(x["source_url"])}" rel="nofollow noopener" target="_blank">'
+                         f'<img src="{p}{esc(x["file"])}" alt="{esc(x["caption"])}" loading="lazy" width="270">'
+                         f'<span class="ev-who">{esc(x["creator"])}</span>'
+                         f'<span class="ev-metric">{esc(x["metric"])}</span></a></li>')
+            blocks += (f'<div class="ev-trend"><h3>{esc(t["name"])}'
+                       f'<span class="ev-rank">#{t["rank"]} · {esc(t["status"])} · {t["reels"]} ريل · {t["creators"]} صانعاً</span></h3>'
+                       f'<ul class="ev-examples">{rows}</ul></div>')
+        tr_html = f'<div class="ev-trends">{blocks}</div>'
+    read_note = f'<p class="ev-read">وقت القراءة: {esc(evd["read_at"])}.</p>' if evd.get("read_at") else ""
+    return ('<h2>الأدلة: لقطات وروابط محققة</h2>'
+            f'<p class="ev-note">كل ما في هذه المادة فتحناه بأنفسنا يوم النشر: اللقطات من الصفحات نفسها، محفوظة عندنا، '
+            f'وعليها تاريخ الرصد، وكل رابط يفتح الشيء المذكور مباشرة. تاريخ التحقق: {ar_date(evd["checked_at"])}.</p>'
+            f'{read_note}{gal}{tr_html}')
+
+
+# --------------------------------------------------------------------- checks
+def check_items(items, root, errors):
+    cache_path = os.path.join(root, "data", "link-checks.json")
+    cache = json.load(open(cache_path, encoding="utf-8")) if os.path.exists(cache_path) else {}
+    today = datetime.date.today()
+    seen = {}
+
+    def live_status(url):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ar,en;q=0.8"})
+        try:
+            with urllib.request.urlopen(req, timeout=15) as r:
+                return r.status
+        except urllib.error.HTTPError as e:
+            return e.code
+        except Exception:
+            return 0
+
+    def resolve(url, blocked_note=""):
+        if url in seen:
+            code, note = seen[url]
+        else:
+            ent = cache.get(url) or {}
+            fresh = False
+            try:
+                fresh = bool(ent.get("checked_at")) and (today - datetime.date.fromisoformat(ent["checked_at"])).days < 3
+            except Exception:
+                fresh = False
+            if not fresh or not ent.get("status"):
+                ent = {"status": live_status(url), "checked_at": today.isoformat()}
+                cache[url] = ent
+            code, note = ent.get("status") or 0, blocked_note
+            seen[url] = (code, note)
+        if 200 <= code < 400:
+            return True, code
+        if code in (403, 429, 999) and note:
+            return True, code
+        return False, code
+
+    for it in items:
+        ref = it.get("slug", "?")
+        ev = it.get("evidence")
+        if not isinstance(ev, dict):
+            errors.append(f"{ref}: no evidence block")
+            continue
+        try:
+            datetime.date.fromisoformat(ev.get("checked_at") or "")
+        except Exception:
+            errors.append(f"{ref}: evidence.checked_at must be a date")
+        shots = ev.get("shots") or []
+        if not shots:
+            errors.append(f"{ref}: evidence needs at least one screenshot we captured")
+        for s in shots:
+            f = str(s.get("file") or "")
+            if not f.startswith("assets/ev/"):
+                errors.append(f"{ref}: evidence shot must live under assets/ev/, got {f!r}")
+            elif not os.path.exists(os.path.join(root, f)):
+                errors.append(f"{ref}: evidence shot missing at {f}")
+            else:
+                size = os.path.getsize(os.path.join(root, f))
+                if not (12_000 <= size <= 700_000):
+                    errors.append(f"{ref}: evidence shot {f} is {size // 1024} KB (must be 12-700 KB)")
+            for k in ("source_url", "credit", "caption", "captured_at"):
+                if not s.get(k):
+                    errors.append(f"{ref}: evidence shot missing '{k}'")
+            if not str(s.get("source_url", "")).startswith("https://"):
+                errors.append(f"{ref}: evidence shot source_url is not https")
+            if "قناص الجديد" not in str(s.get("credit", "")):
+                errors.append(f"{ref}: evidence shot credit must record that we captured it")
+            if len(str(s.get("caption", ""))) < 15:
+                errors.append(f"{ref}: evidence shot caption too short")
+            try:
+                datetime.date.fromisoformat(str(s.get("captured_at")))
+            except Exception:
+                errors.append(f"{ref}: evidence shot captured_at must be a date")
+            ok, code = resolve(str(s.get("source_url", "")), "browser-blocked page")
+            if not ok:
+                errors.append(f"{ref}: screenshot source does not resolve ({code}) {s.get('source_url')}")
+        links = it.get("links") or []
+        if not links:
+            errors.append(f"{ref}: no direct links to the things it names")
+        for l in links:
+            if not str(l.get("url", "")).startswith(("https://", "http://")):
+                errors.append(f"{ref}: direct link is not a web address: {l.get('url')}")
+                continue
+            ok, code = resolve(l["url"], l.get("blocked_note", ""))
+            if not ok:
+                errors.append(f"{ref}: direct link does not resolve ({code}) {l['url']}")
+        for t in ev.get("trends") or []:
+            exs = t.get("examples") or []
+            if len(exs) < 2:
+                errors.append(f"{ref}: trend '{t.get('name')}' has {len(exs)} examples (need at least 2)")
+            if not t.get("creators") or not t.get("reels"):
+                errors.append(f"{ref}: trend '{t.get('name')}' must record its reel and creator counts")
+            for x in exs:
+                if not str(x.get("creator", "")).startswith("@"):
+                    errors.append(f"{ref}: example without a creator handle in trend '{t.get('name')}'")
+                if not x.get("metric"):
+                    errors.append(f"{ref}: example without its number in trend '{t.get('name')}'")
+                f = str(x.get("file") or "")
+                if not (f.startswith("assets/ev/") and os.path.exists(os.path.join(root, f))):
+                    errors.append(f"{ref}: example frame missing at {f}")
+                ok, code = resolve(str(x.get("source_url", "")), "")
+                if not ok:
+                    errors.append(f"{ref}: example link does not resolve ({code}) {x.get('source_url')}")
+        if it.get("kind") == "سعر" and not ev.get("read_at"):
+            errors.append(f"{ref}: price item needs the reading time in evidence.read_at")
+
+    if cache:
+        json.dump(cache, open(cache_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+
+
+def check_pages(items, site, errors):
+    """Each item page must actually show its evidence, not just carry it in data."""
+    for it in items:
+        ev = it.get("evidence") or {}
+        page = os.path.join(site, "item", it["slug"], "index.html")
+        if not os.path.exists(page):
+            continue
+        txt = open(page, encoding="utf-8").read()
+        shots = ev.get("shots") or []
+        trs = ev.get("trends") or []
+        if shots and 'class="ev-shot"' not in txt:
+            errors.append(f"item/{it['slug']}/: evidence block missing from the page")
+        for s in shots:
+            if s["file"].split("/")[-1] not in txt:
+                errors.append(f"item/{it['slug']}/: screenshot {s['file']} not shown on the page")
+        for t in trs:
+            for x in t["examples"]:
+                if x["file"].split("/")[-1] not in txt:
+                    errors.append(f"item/{it['slug']}/: example frame {x['file']} not shown on the page")

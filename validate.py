@@ -9,6 +9,7 @@ the expected type, sitemap set equality in both directions, noindex on empty
 categories, broken links, duplicate titles, and the halal content flags.
 """
 import json, os, re, sys, datetime
+import evidence
 from urllib.parse import urljoin, unquote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -421,6 +422,9 @@ if not os.path.exists(os.path.join(SITE, "404.html")):
     errors.append("404.html missing from the published site")
 if not os.path.exists(os.path.join(SITE, ".nojekyll")):
     errors.append(".nojekyll missing from the published site")
+
+evidence.check_items(items, ROOT, errors)
+evidence.check_pages(items, SITE, errors)
 
 print(f"checked {len(items)} items, {len(cats)} categories, {len(pages)} pages")
 for w in warnings:

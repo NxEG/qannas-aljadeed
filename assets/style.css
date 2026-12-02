@@ -200,3 +200,21 @@ ul.plain-list li{margin:2px 0}
 @media(prefers-reduced-motion:reduce){
   .hero-art,.hero-art .hx{animation:none!important;transform:none!important;transition:none!important}
 }
+
+/* ---------- evidence block ---------- */
+.ev-note,.ev-read{color:#555;font-size:15px;margin:6px 0 14px}
+.ev-shot{margin:0 0 22px;border:1px solid #e7e7e2;border-radius:14px;overflow:hidden;background:#fff}
+.ev-shot img{display:block;width:100%;height:auto}
+.ev-shot figcaption{padding:10px 14px;font-size:14px;line-height:1.7;color:#444}
+.ev-shot .ev-cap{display:block;font-weight:600;color:#1c1c1a}
+.ev-shot figcaption a{display:inline-block;margin-inline-end:10px}
+.ev-date{color:#777;font-size:13px}
+.ev-trends{display:grid;gap:18px;margin:8px 0 20px}
+.ev-trend h3{font-size:17px;margin:0 0 8px}
+.ev-rank{font-weight:400;font-size:13px;color:#777;margin-inline-start:8px}
+.ev-examples{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0;margin:0}
+.ev-examples .ev-ex a{display:block;text-decoration:none;color:inherit;border:1px solid #e7e7e2;border-radius:12px;overflow:hidden;background:#fff}
+.ev-examples img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.ev-who{display:block;padding:6px 8px 0;font-size:13px;font-weight:600;direction:ltr;text-align:start}
+.ev-metric{display:block;padding:0 8px 8px;font-size:12px;color:#666}
+@media (max-width:620px){.ev-examples{grid-template-columns:repeat(2,1fr)}}

@@ -4,6 +4,7 @@ Reads data/items.json + data/categories.json (single source of truth) and emits
 index.html, category/<slug>/index.html, item/<slug>/index.html, sitemap.xml, robots.txt.
 All internal links are relative; absolute URLs appear only in canonical, og:url and sitemap."""
 import json, os, html, datetime, shutil
+import evidence
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "site")   # the only directory that ships
@@ -357,6 +358,7 @@ def build_item(it):
             f'<tr><th>{esc(c["k"])}</th><td><span class="claim {"ok" if c.get("ok") else "no"}">{esc(c["v"])}</span></td></tr>'
             for c in it["claims"])
         claims = f'<h2>حالة التحقق</h2><table class="facts claims">{rows}</table>'
+    ev_html = evidence.render_block(it, p, esc, ar_date)
     related = [x for x in items if x["category"] == it["category"] and x["slug"] != it["slug"]][:3]
     if len(related) < 3:
         for x in items:
@@ -388,6 +390,7 @@ def build_item(it):
 {claims}
 {links}
 {note}
+{ev_html}
 <h2>المصادر</h2>
 <ul class="src-list">{srcs}</ul>
 </article>

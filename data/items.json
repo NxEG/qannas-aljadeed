@@ -4433,15 +4433,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/music-u2-carnaval-de-luz-1.jpg",
           "source_url": "https://www.rollingstone.com/music/music-album-reviews/u2-carnaval-de-luz-album-review-1235645569/",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة مراجعة ألبوم U2 في رولينج ستون بعنوانها وتاريخ نشرها",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "المراجعة — Rolling Stone",
+          "credit": "لقطة شاشة: قناص الجديد — المراجعة — Rolling Stone",
+          "caption": "صفحة المراجعة — Rolling Stone كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     },
@@ -4586,15 +4585,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/music-snoh-aalegra-legendary-love-1.jpg",
           "source_url": "https://pitchfork.com/reviews/albums/snoh-aalegra-legendary-love/",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة مراجعة ألبوم Snoh Aalegra في Pitchfork بعنوانها وتاريخها",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "المراجعة — Pitchfork",
+          "credit": "لقطة شاشة: قناص الجديد — المراجعة — Pitchfork",
+          "caption": "صفحة المراجعة — Pitchfork كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     },
@@ -4735,15 +4733,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/car-toyota-egypt-5-1.jpg",
           "source_url": "https://www.egypttelegraph.com/article/300374/%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%87%D8%A7%D9%8A%D9%84%D9%83%D8%B3-%D9%88%D9%84%D8%A7%D9%86%D8%AF-%D9%83%D8%B1%D9%88%D8%B2%D8%B1-FJ-%D8%AA%D9%88%D9%8A%D9%88%D8%AA%D8%A7-%D8%A5%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة خبر إطلاق تويوتا خمسة طرازات في مصر بعنوانه وتاريخه",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "الخبر — تليجراف مصر",
+          "credit": "لقطة شاشة: قناص الجديد — الخبر — تليجراف مصر",
+          "caption": "صفحة الخبر — تليجراف مصر كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -4846,15 +4843,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/music-omaima-talib-o3-1.jpg",
           "source_url": "https://www.almasryalyoum.com/news/details/4414327",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة خبر ألبوم أميمة طالب O3 بعنوانها وتاريخ نشرها",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "الخبر — المصري اليوم",
+          "credit": "لقطة شاشة: قناص الجديد — الخبر — المصري اليوم",
+          "caption": "صفحة الخبر — المصري اليوم كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     },
@@ -4987,15 +4983,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/coupon-kheir-zaman-1.jpg",
           "source_url": "https://www.wowdeals.me/ar/blog/kheir-zaman-year-end-savings-egypt-december-2026-7394",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة كتالوج خير زمان بعنوانه وفترة سريان العروض",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "الكتالوج كما نشره WoWDeals",
+          "credit": "لقطة شاشة: قناص الجديد — الكتالوج كما نشره WoWDeals",
+          "caption": "صفحة الكتالوج كما نشره WoWDeals كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -5094,15 +5089,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/coupon-hyper-panda-1.jpg",
           "source_url": "https://www.wowdeals.me/ar/blog/hyper-panda-super-saver-offers-egypt-2-15-december-2026-7043",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة كتالوج هايبر بنده بعنوانه وفترة سريان العروض",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "الكتالوج كما نشره WoWDeals",
+          "credit": "لقطة شاشة: قناص الجديد — الكتالوج كما نشره WoWDeals",
+          "caption": "صفحة الكتالوج كما نشره WoWDeals كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -5201,15 +5195,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/product-huawei-freebuds-neo-1.jpg",
           "source_url": "https://www.fintechgate.net/258854",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة خبر طرح سماعات هواوي FreeBuds Neo في مصر بعنوانه وسعره",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "الخبر — فنتك جيت",
+          "credit": "لقطة شاشة: قناص الجديد — الخبر — فنتك جيت",
+          "caption": "صفحة الخبر — فنتك جيت كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -5320,15 +5313,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/trend-claude-apple-watch-1.jpg",
           "source_url": "https://www.arageek.com/tech/claude-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-apple-watch-anthropic-%d8%aa%d8%b7%d9%84%d9%82-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d9%8b-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7%d9%8b-%d9%84%d8%b3%d8%a7%d8%b9",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة الخبر بعنوانه وتفاصيل إطلاق التطبيق الصوتي للساعة",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "الخبر — عربي جيك",
+          "credit": "لقطة شاشة: قناص الجديد — الخبر — عربي جيك",
+          "caption": "صفحة الخبر — عربي جيك كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -5440,15 +5432,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/trend-google-cell-model-1.jpg",
           "source_url": "https://ajel.sa/international/unzasz6r5",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة الخبر بعنوانه وتفاصيل النموذج وحجم بيانات التدريب",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "الخبر — عاجل",
+          "credit": "لقطة شاشة: قناص الجديد — الخبر — عاجل",
+          "caption": "صفحة الخبر — عاجل كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -5558,15 +5549,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/reels-color-candy-game-1.jpg",
           "source_url": "https://virlo.ai/trends/go-to-color-candy-game",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة تريند لعبة الحلوى الملوّنة على Virlo بأرقامها",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "صفحة التريند — Virlo",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة التريند — Virlo",
+          "caption": "صفحة صفحة التريند — Virlo كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ],
       "trends": [
@@ -5708,15 +5698,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/reels-partying-btw-1.jpg",
           "source_url": "https://virlo.ai/trends/while-theyre-out-partying-btw",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة تريند While they're out partying btw على Virlo بأرقامها",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "صفحة التريند — Virlo",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة التريند — Virlo",
+          "caption": "صفحة صفحة التريند — Virlo كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ],
       "trends": [
@@ -5858,15 +5847,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/faceless-fanatic-hook-1.jpg",
           "source_url": "https://virlo.ai/trends/dont-let-a-fanatic-see-this",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة تريند Don't let a fanatic see this على Virlo بأرقامها",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "صفحة التريند — Virlo",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة التريند — Virlo",
+          "caption": "صفحة صفحة التريند — Virlo كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ],
       "trends": [
@@ -6017,15 +6005,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/app-luxmeter-1.jpg",
           "source_url": "https://f-droid.org/packages/com.nsheremet.luxmeter/",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة تطبيق LuxMeter على F-Droid بترخيصه وإصداراته",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "صفحة التطبيق — F-Droid",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة التطبيق — F-Droid",
+          "caption": "صفحة صفحة التطبيق — F-Droid كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -6143,15 +6130,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/medicine-frehemgo-1.jpg",
           "source_url": "https://alsaudiday.com/news/2765",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة خبر اعتماد فريهيمجو بعنوانه وتفاصيل آلية عمله",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "الخبر — السعودية داي",
+          "credit": "لقطة شاشة: قناص الجديد — الخبر — السعودية داي",
+          "caption": "صفحة الخبر — السعودية داي كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -6256,15 +6242,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/medicine-skin-ai-1.jpg",
           "source_url": "https://arabic.euronews.com/2026/12/01/ai-powered-apps-often-fail-to-detect-skin-cancer-study-finds",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة خبر يورونيوز عربية عن الدراسة وأرقامها",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "الخبر — يورونيوز عربية",
+          "credit": "لقطة شاشة: قناص الجديد — الخبر — يورونيوز عربية",
+          "caption": "صفحة الخبر — يورونيوز عربية كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -6370,15 +6355,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/medicine-teen-depression-1.jpg",
           "source_url": "https://www.youm7.com/story/2026/12/1/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D9%88%D8%AC%D9%88%D8%AF-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%A8%D8%B7%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D9%83%D8%AA%D8%A6%D8%A7%D8%A8-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%82%D9%8A%D9%86/7638749",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة خبر اليوم السابع عن دراسة جينات اكتئاب المراهقين",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "الخبر — اليوم السابع",
+          "credit": "لقطة شاشة: قناص الجديد — الخبر — اليوم السابع",
+          "caption": "صفحة الخبر — اليوم السابع كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -6483,15 +6467,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/product-yasmine-yango-1.jpg",
           "source_url": "https://ictbusiness.org/%d9%8a%d8%a7%d9%86%d8%ba%d9%88-%d8%a8%d9%84%d8%a7%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86%d8%a9-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d9%85%d8%b3%d8%a7/",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة خبر إطلاق ياسمينة بإصدارَيها ومواصفاتهما",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "الخبر — ICT Business",
+          "credit": "لقطة شاشة: قناص الجديد — الخبر — ICT Business",
+          "caption": "صفحة الخبر — ICT Business كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -6601,15 +6584,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/faceless-meow-cat-1.jpg",
           "source_url": "https://virlo.ai/trends/my-moon-my-meow-cat",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة تريند My moon my meow cat على Virlo بأرقامها وأمثلتها",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "صفحة التريند — Virlo",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة التريند — Virlo",
+          "caption": "صفحة صفحة التريند — Virlo كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -6714,15 +6696,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/place-floating-cups-1.jpg",
           "source_url": "https://enterpriseam.com/egypt-ar/2026/12/01/floating-cups-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d9%82%d9%87%d9%88%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%af%d8%a7%d8%ae%d9%84-%d9%85%d8%a8%d9%86%d9%89-%d9%84%d8%a7-%D9%81%D9%8A%D9%8A%D9%86%D9%88/",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة مراجعة Floating Cups بعنوانها ووصف القائمة",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "المراجعة — Enterprise بالعربية",
+          "credit": "لقطة شاشة: قناص الجديد — المراجعة — Enterprise بالعربية",
+          "caption": "صفحة المراجعة — Enterprise بالعربية كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -6821,15 +6802,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/book-zahrat-alnar-1.jpg",
           "source_url": "https://www.almasryalyoum.com/news/details/4426324",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة مراجعة رواية «زهرة النار» بعنوانها وشخصياتها",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "المراجعة — المصري اليوم",
+          "credit": "لقطة شاشة: قناص الجديد — المراجعة — المصري اليوم",
+          "caption": "صفحة المراجعة — المصري اليوم كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }
@@ -6944,15 +6924,14 @@
     },
     "evidence": {
       "checked_at": "2026-12-02",
-      "shots": [],
-      "pending_shots": [
+      "shots": [
         {
+          "file": "assets/ev/shop-huawei-tanta-1.jpg",
           "source_url": "https://en.arqam.news/601247/",
-          "credit": "لقطة شاشة: قناص الجديد",
-          "caption": "صفحة خبر افتتاح متجر هواوي في مول طنطا وأسعار الافتتاح",
-          "status": "pending",
-          "requested_by": "content",
-          "requested_at": "2026-12-02"
+          "source_name": "الخبر — Arqam",
+          "credit": "لقطة شاشة: قناص الجديد — الخبر — Arqam",
+          "caption": "صفحة الخبر — Arqam كما ظهرت عند رصد المادة في 2026-12-02.",
+          "captured_at": "2026-12-02"
         }
       ]
     }

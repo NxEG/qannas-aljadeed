@@ -39,6 +39,14 @@
   "checked_at": "2026-12-02",
   "status": 200
  },
+ "https://en.arqam.news/601247/": {
+  "checked_at": "2026-12-02",
+  "status": 200
+ },
+ "https://enterpriseam.com/egypt-ar/2026/12/01/floating-cups-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d9%82%d9%87%d9%88%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%af%d8%a7%d8%ae%d9%84-%d9%85%d8%a8%d9%86%d9%89-%d9%84%d8%a7-%D9%81%D9%8A%D9%8A%D9%86%D9%88/": {
+  "checked_at": "2026-12-02",
+  "status": 200
+ },
  "https://f-droid.org/en/packages/app.omnitext/": {
   "checked_at": "2026-12-02",
   "status": 200
@@ -156,6 +164,10 @@
   "status": 200
  },
  "https://www.almasryalyoum.com/news/details/4426241": {
+  "checked_at": "2026-12-02",
+  "status": 200
+ },
+ "https://www.almasryalyoum.com/news/details/4426324": {
   "checked_at": "2026-12-02",
   "status": 200
  },

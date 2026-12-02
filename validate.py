@@ -10,6 +10,7 @@ categories, broken links, duplicate titles, and the halal content flags.
 """
 import json, os, re, sys, datetime
 import evidence
+import primary_gate
 from urllib.parse import urljoin, unquote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -82,9 +83,7 @@ for it in items:
                 if not u.startswith("https://"):
                     errors.append(f"{ref}: primary link is not https: {u}")
                     continue
-                ok, code = evidence.quick_resolve(u, x.get("blocked_note", ""))
-                if not ok:
-                    errors.append(f"{ref}: primary link does not resolve ({code}) {u}")
+                errors.extend(primary_gate.check_link(u, x, ref))
     vl = it.get("value") or []
     if not vl:
         errors.append(f"{ref}: no added-value block")
@@ -92,6 +91,7 @@ for it in items:
         for v in vl:
             if not str(v.get("k") or "").strip() or not str(v.get("v") or "").strip():
                 errors.append(f"{ref}: added-value row with an empty side")
+        errors.extend(primary_gate.check_value(it, ref))
     if it.get("status") == "جزئي":
         cl = it.get("claims") or []
         if not cl:

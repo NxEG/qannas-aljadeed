@@ -54,7 +54,11 @@
       '<span class="badge date">' + arDate(it.event_date || it.date) + '</span></div>' +
       '<h3><a href="' + url + '">' + it.title + '</a></h3>' +
       '<p class="excerpt">' + it.excerpt + '</p>' +
-      '<a class="btn-detail" href="' + url + '">التفاصيل <span class="arrow">◂</span></a>' +
+      '<div class="card-actions"><a class="btn-detail" href="' + url + '">التفاصيل <span class="arrow">◂</span></a>' +
+      (it.direct
+        ? '<a class="btn-direct" href="' + it.direct.url + '" target="_blank" rel="noopener">' + it.direct.label + ' <span class="ext" aria-hidden="true">↗</span></a>'
+        : '<span class="btn-direct is-empty" aria-hidden="true"></span>') +
+      '</div>' +
       '</div></article>';
   }
 

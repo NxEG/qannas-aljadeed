@@ -109,6 +109,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/gold-prices-2026-12-02-obj.jpg",
+          "source_url": "https://market.isagha.com/prices",
+          "source_name": "أسعار الذهب لحظة بلحظة — آي صاغة",
+          "credit": "لقطة شاشة: قناص الجديد — أسعار الذهب لحظة بلحظة — آي صاغة",
+          "caption": "صفحة المادة نفسها: أسعار الذهب لحظة بلحظة — آي صاغة كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/gold-prices-2026-12-02-1.jpg",
           "source_url": "https://www.almasraf.news/gold_prices/egypt/",
           "source_name": "المصرف نيوز",
@@ -254,6 +262,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/dollar-price-2026-12-02-obj.jpg",
+          "source_url": "https://www.cbe.org.eg/ar/economic-research/statistics/exchange-rates",
+          "source_name": "أسعار الصرف الرسمية — البنك المركزي المصري",
+          "credit": "لقطة شاشة: قناص الجديد — أسعار الصرف الرسمية — البنك المركزي المصري",
+          "caption": "صفحة المادة نفسها: أسعار الصرف الرسمية — البنك المركزي المصري كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/dollar-price-2026-12-02-1.jpg",
           "source_url": "https://www.cbe.org.eg/ar/economic-research/statistics/cbe-exchange-rates",
           "source_name": "البنك المركزي المصري",
@@ -268,11 +284,6 @@
       {
         "label": "أسعار الصرف الرسمية — البنك المركزي المصري",
         "url": "https://www.cbe.org.eg/ar/economic-research/statistics/exchange-rates",
-        "checked": "2026-12-02"
-      },
-      {
-        "label": "أسعار العملات لحظة بلحظة — المصرف",
-        "url": "https://www.almasraf.news/currency_prices/egypt/",
         "checked": "2026-12-02"
       }
     ],
@@ -519,6 +530,14 @@
       {
         "name": "AI Stack Crunch — جديد هذا الأسبوع (30 نوفمبر 2026)",
         "url": "https://aistackcrunch.com/new/"
+      },
+      {
+        "name": "الإعلان الرسمي — Cursor is now Grok Build",
+        "url": "https://grok.com/news/cursor-is-now-grok-build"
+      },
+      {
+        "name": "إعلان المنتدى الرسمي لكرسر",
+        "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623"
       }
     ],
     "tags": [
@@ -556,6 +575,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/cursor-becomes-grok-build-obj.jpg",
+          "source_url": "https://grok.com/build",
+          "source_name": "صفحة Grok Build الرسمية — المنتج نفسه",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة Grok Build الرسمية — المنتج نفسه",
+          "caption": "صفحة المادة نفسها: صفحة Grok Build الرسمية — المنتج نفسه كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/cursor-becomes-grok-build-1.jpg",
           "source_url": "https://grok.com/product/build",
           "source_name": "Grok",
@@ -567,13 +594,8 @@
     },
     "primary": [
       {
-        "label": "الإعلان الرسمي — Cursor is now Grok Build",
-        "url": "https://grok.com/news/cursor-is-now-grok-build",
-        "checked": "2026-12-02"
-      },
-      {
-        "label": "إعلان المنتدى الرسمي لكرسر",
-        "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+        "label": "صفحة Grok Build الرسمية — المنتج نفسه",
+        "url": "https://grok.com/build",
         "checked": "2026-12-02"
       }
     ],
@@ -698,6 +720,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/omnitext-android-app-obj.jpg",
+          "source_url": "https://play.google.com/store/apps/details?id=app.omnitext",
+          "source_name": "التطبيق على Google Play",
+          "credit": "لقطة شاشة: قناص الجديد — التطبيق على Google Play",
+          "caption": "صفحة المادة نفسها: التطبيق على Google Play كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/omnitext-android-app-1.jpg",
           "source_url": "https://f-droid.org/en/packages/app.omnitext/",
@@ -867,6 +897,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/escape-academy-2-back-2-school-obj.jpg",
+          "source_url": "https://store.steampowered.com/app/3296060/Escape_Academy_2_Back_2_School/",
+          "source_name": "اللعبة على Steam",
+          "credit": "لقطة شاشة: قناص الجديد — اللعبة على Steam",
+          "caption": "صفحة المادة نفسها: اللعبة على Steam كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/escape-academy-2-back-2-school-1.jpg",
           "source_url": "https://store.steampowered.com/app/3296060/Escape_Academy_2_Back_2_School/",
           "source_name": "Steam",
@@ -979,12 +1017,7 @@
         "checked_at": "2026-12-02"
       }
     ],
-    "sources": [
-      {
-        "name": "CNN Arabic — إليسا تطلق ألبومها الـ14 «أليسار» (5 نوفمبر 2026)",
-        "url": "https://arabic.cnn.com/entertainment/article/2026/11/05/lebanon-elissa-releases-her-14th-album-alissar"
-      }
-    ],
+    "sources": [],
     "tags": [
       "إليسا",
       "ألبوم جديد",
@@ -1013,6 +1046,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/elissa-alissar-album-obj.jpg",
+          "source_url": "https://open.spotify.com/album/57L8zq0yxYJYgocJX7Y3kh",
+          "source_name": "الألبوم على سبوتيفاي",
+          "credit": "لقطة شاشة: قناص الجديد — الألبوم على سبوتيفاي",
+          "caption": "صفحة المادة نفسها: الألبوم على سبوتيفاي كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/elissa-alissar-album-1.jpg",
           "source_url": "https://open.spotify.com/album/57L8zq0yxYJYgocJX7Y3kh",
@@ -1147,6 +1188,10 @@
       {
         "name": "يورونيوز عربية (26 نوفمبر 2026)",
         "url": "https://arabic.euronews.com/2026/11/26/discovery-of-a-biological-pathway-that-enables-muscles-to-absorb-glucose-without-insulin"
+      },
+      {
+        "name": "بيان الجامعة — University of Cincinnati",
+        "url": "https://www.uc.edu/news/articles/2026/11/uc-insulin-independent-glucose-uptake-muscle.html"
       }
     ],
     "tags": [
@@ -1178,6 +1223,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/muscle-glucose-pathway-discovery-obj.jpg",
+          "source_url": "https://www.nature.com/articles/s42003-026-10848-y",
+          "source_name": "الدراسة نفسها — Communications Biology",
+          "credit": "لقطة شاشة: قناص الجديد — الدراسة نفسها — Communications Biology",
+          "caption": "صفحة المادة نفسها: الدراسة نفسها — Communications Biology كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/muscle-glucose-pathway-discovery-1.jpg",
           "source_url": "https://www.nature.com/articles/s42003-026-10848-y",
           "source_name": "Communications Biology",
@@ -1191,11 +1244,6 @@
       {
         "label": "الدراسة نفسها — Communications Biology",
         "url": "https://www.nature.com/articles/s42003-026-10848-y",
-        "checked": "2026-12-02"
-      },
-      {
-        "label": "بيان الجامعة — University of Cincinnati",
-        "url": "https://www.uc.edu/news/articles/2026/11/uc-insulin-independent-glucose-uptake-muscle.html",
         "checked": "2026-12-02"
       }
     ],
@@ -1336,6 +1384,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/mercedes-glb-egypt-launch-obj.jpg",
+          "source_url": "https://www.mercedes-benz.com.eg/en/passengercars/models/suv/new/glb.html",
+          "source_name": "GLB الجديدة كلياً — مرسيدس-بنز مصر",
+          "credit": "لقطة شاشة: قناص الجديد — GLB الجديدة كلياً — مرسيدس-بنز مصر",
+          "caption": "صفحة المادة نفسها: GLB الجديدة كلياً — مرسيدس-بنز مصر كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/mercedes-glb-egypt-launch-1.jpg",
           "source_url": "https://www.mercedes-benz.com.eg/en/passengercars/models/suv/new/glb.html",
@@ -1485,6 +1541,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/carrefour-buy-more-save-more-december-obj.jpg",
+          "source_url": "https://www.carrefouregypt.com/mafegy/en/n/c/clp_carrefour-deals",
+          "source_name": "صفحة عروض كارفور مصر",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة عروض كارفور مصر",
+          "caption": "صفحة المادة نفسها: صفحة عروض كارفور مصر كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/carrefour-buy-more-save-more-december-1.jpg",
           "source_url": "https://www.wowdeals.me/blog/carrefour-egypt-buy-more-save-more-offers-2-12-december-2026-7364",
           "source_name": "WoWDeals",
@@ -1629,6 +1693,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/lg-vivace-evo-washers-egypt-obj.jpg",
+          "source_url": "https://www.lg.com/eg_ar/washer-dryers/",
+          "source_name": "غسالات إل جي في مصر — الصفحة الرسمية",
+          "credit": "لقطة شاشة: قناص الجديد — غسالات إل جي في مصر — الصفحة الرسمية",
+          "caption": "صفحة المادة نفسها: غسالات إل جي في مصر — الصفحة الرسمية كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/lg-vivace-evo-washers-egypt-1.jpg",
           "source_url": "https://www.fintechgate.net/258936",
           "source_name": "فنتك جيت",
@@ -1765,6 +1837,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/openai-agent-builder-deprecated-obj.jpg",
+          "source_url": "https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder",
+          "source_name": "دليل الترحيل الرسمي — Migrate from Agent Builder",
+          "credit": "لقطة شاشة: قناص الجديد — دليل الترحيل الرسمي — Migrate from Agent Builder",
+          "caption": "صفحة المادة نفسها: دليل الترحيل الرسمي — Migrate from Agent Builder كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/openai-agent-builder-deprecated-1.jpg",
           "source_url": "https://platform.openai.com/docs/deprecations",
@@ -2136,17 +2216,13 @@
             }
           ]
         }
-      ]
+      ],
+      "object_capture_note": "لقطة الصفحة نفسها غير ممكنة: تيك توك يمنع عرض الريل لبرنامج آلي — الصفحة تفتح عندنا لكن المشغل لا يعمل والمحتوى لا يُرسم. اللقطة المرفقة هي صفحة التريند التي تسرد الريل بأرقامه، والرابط المباشر للريل في «الشيء نفسه» أعلى المادة."
     },
     "primary": [
       {
         "label": "فيديو من تريند «While they're out partying btw» — @evtheskater",
         "url": "https://www.tiktok.com/@evtheskater/video/7709731859885755679",
-        "checked": "2026-12-02"
-      },
-      {
-        "label": "لوحة تريندات إنستجرام هذا الأسبوع — Virlo",
-        "url": "https://virlo.ai/instagram-trends",
         "checked": "2026-12-02"
       }
     ],
@@ -2241,6 +2317,10 @@
       {
         "name": "Virlo — Instagram Trends This Week (محدث 2 ديسمبر 2026)",
         "url": "https://virlo.ai/instagram-trends"
+      },
+      {
+        "name": "صفحة التريند — Virlo",
+        "url": "https://virlo.ai/trends/dont-let-a-fanatic-see-this"
       }
     ],
     "tags": [
@@ -2323,7 +2403,8 @@
             }
           ]
         }
-      ]
+      ],
+      "object_capture_note": "لقطة الصفحة نفسها غير ممكنة: تيك توك يمنع عرض الريل لبرنامج آلي — الصفحة تفتح عندنا لكن المشغل لا يعمل والمحتوى لا يُرسم. اللقطة المرفقة هي صفحة التريند التي تسرد الريل بأرقامه، والرابط المباشر للريل في «الشيء نفسه» أعلى المادة."
     },
     "primary": [
       {
@@ -2334,11 +2415,6 @@
       {
         "label": "فيديو ثانٍ — @cloud.rest7 على تيك توك",
         "url": "https://www.tiktok.com/@cloud.rest7/video/7709658804681526559",
-        "checked": "2026-12-02"
-      },
-      {
-        "label": "صفحة التريند — Virlo",
-        "url": "https://virlo.ai/trends/dont-let-a-fanatic-see-this",
         "checked": "2026-12-02"
       }
     ],
@@ -2471,6 +2547,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/gta-vi-original-score-album-obj.jpg",
+          "source_url": "https://justice.church/pages/gtavi",
+          "source_name": "صفحة الألبوم على موقع Justice الرسمي",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة الألبوم على موقع Justice الرسمي",
+          "caption": "صفحة المادة نفسها: صفحة الألبوم على موقع Justice الرسمي كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/gta-vi-original-score-album-1.jpg",
           "source_url": "https://virlo.ai/data/trending-songs-on-instagram",
@@ -2805,6 +2889,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/silver-price-2026-12-02-obj.jpg",
+          "source_url": "https://market.isagha.com/prices/silver",
+          "source_name": "أسعار الفضة لحظة بلحظة — آي صاغة",
+          "credit": "لقطة شاشة: قناص الجديد — أسعار الفضة لحظة بلحظة — آي صاغة",
+          "caption": "صفحة المادة نفسها: أسعار الفضة لحظة بلحظة — آي صاغة كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/silver-price-2026-12-02-1.jpg",
           "source_url": "https://www.cairo24.com/2539488",
           "source_name": "القاهرة 24 — أسعار الفضة اليوم 2 ديسمبر 2026",
@@ -2955,6 +3047,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/currencies-2026-12-02-obj.jpg",
+          "source_url": "https://www.cbe.org.eg/ar/economic-research/statistics/exchange-rates",
+          "source_name": "أسعار الصرف الرسمية — البنك المركزي المصري",
+          "credit": "لقطة شاشة: قناص الجديد — أسعار الصرف الرسمية — البنك المركزي المصري",
+          "caption": "صفحة المادة نفسها: أسعار الصرف الرسمية — البنك المركزي المصري كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/currencies-2026-12-02-1.jpg",
           "source_url": "https://www.almasryalyoum.com/news/details/4426231",
@@ -3394,6 +3494,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/win11-kb5132057-obj.jpg",
+          "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update",
+          "source_name": "صفحة التحديث على دعم مايكروسوفت",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة التحديث على دعم مايكروسوفت",
+          "caption": "صفحة المادة نفسها: صفحة التحديث على دعم مايكروسوفت كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/win11-kb5132057-1.jpg",
           "source_url": "https://support.microsoft.com/help/5132057",
           "source_name": "مايكروسوفت — تحديث KB5132057",
@@ -3535,6 +3643,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/docker-vmm-obj.jpg",
+          "source_url": "https://www.docker.com/products/docker-desktop/",
+          "source_name": "Docker Desktop — صفحة المنتج والتنزيل",
+          "credit": "لقطة شاشة: قناص الجديد — Docker Desktop — صفحة المنتج والتنزيل",
+          "caption": "صفحة المادة نفسها: Docker Desktop — صفحة المنتج والتنزيل كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/docker-vmm-1.jpg",
           "source_url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
           "source_name": "Docker Blog — إعلان Docker VMM",
@@ -3643,6 +3759,10 @@
       {
         "name": "Musiques Live — إصدار MetaSynth لويندوز، 2 ديسمبر 2026",
         "url": "https://www.musiques.live/2026/12/02/ui-software-releases-metasynth-for-windows-5/"
+      },
+      {
+        "name": "إعلان نسخة ويندوز على مدونة المطوّر",
+        "url": "https://uisoftware.com/it/2026/05/06/windows-native/"
       }
     ],
     "tags": [
@@ -3675,6 +3795,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/metasynth-windows-obj.jpg",
+          "source_url": "https://uisoftware.com/metasynth/",
+          "source_name": "صفحة MetaSynth — U&I Software",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة MetaSynth على موقع المطوّر",
+          "caption": "صفحة المادة نفسها: صفحة MetaSynth على موقع U&I Software كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/metasynth-windows-1.jpg",
           "source_url": "https://www.musiques.live/2026/12/02/ui-software-releases-metasynth-for-windows-5/",
           "source_name": "الخبر — Musiques Live (2 ديسمبر 2026)",
@@ -3689,11 +3817,6 @@
         "label": "صفحة MetaSynth على موقع U&I Software",
         "url": "https://uisoftware.com/metasynth/",
         "checked": "2026-12-02"
-      },
-      {
-        "label": "إعلان نسخة ويندوز على مدونة المطوّر",
-        "url": "https://uisoftware.com/it/2026/05/06/windows-native/",
-        "checked": "2026-12-02"
       }
     ],
     "value": [
@@ -3703,7 +3826,7 @@
       },
       {
         "k": "السعر",
-        "v": "299 دولاراً"
+        "v": "299 دولاراً للترخيص الكامل، والتجربة 21 يوماً بكامل المزايا"
       },
       {
         "k": "التجربة",
@@ -3822,6 +3945,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/amazon-ergo-obj.jpg",
+          "source_url": "https://www.aboutamazon.com/amazon-ergo",
+          "source_name": "إعلان أمازون — Introducing Amazon Ergo",
+          "credit": "لقطة شاشة: قناص الجديد — إعلان أمازون — Introducing Amazon Ergo",
+          "caption": "صفحة المادة نفسها: إعلان أمازون — Introducing Amazon Ergo كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/amazon-ergo-1.jpg",
           "source_url": "https://www.aboutamazon.com/amazon-ergo",
@@ -3959,6 +4090,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/aws-greenlight-obj.jpg",
+          "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+          "source_name": "إعلان AWS — Greenlight (Preview)",
+          "credit": "لقطة شاشة: قناص الجديد — إعلان AWS — Greenlight (Preview)",
+          "caption": "صفحة المادة نفسها: إعلان AWS — Greenlight (Preview) كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/aws-greenlight-1.jpg",
           "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
@@ -4227,6 +4366,14 @@
       "read_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/book-inkhadaana-obj.jpg",
+          "source_url": "https://www.shoroukbookstores.com/books/view.aspx?id=503cca1f-1286-4474-8b9c-537e0b5cf73f",
+          "source_name": "صفحة الكتاب — مكتبات الشروق (الناشر)",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة الكتاب — مكتبات الشروق (الناشر)",
+          "caption": "صفحة المادة نفسها: صفحة الكتاب — مكتبات الشروق (الناشر) كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/book-inkhadaana-1.jpg",
           "source_url": "https://www.youm7.com/story/2026/11/12/%D8%B1%D9%88%D8%A7%D9%8A%D8%A9-%C2%AB%D8%A7%D9%86%D8%AE%D8%AF%D8%B9%D9%86%D8%A7%C2%BB-%D9%84%D9%80-%D8%AF%D9%8A%D9%86%D8%A7-%D8%B4%D8%AD%D8%A7%D8%AA%D8%A9-%D8%A8%D8%B9%D8%AA%D8%A8-%D8%B9%D9%84%D9%8A%D9%83-%D9%8A%D8%A7-%D8%B2%D9%85%D9%86/7615697",
           "credit": "لقطة شاشة: قناص الجديد",
@@ -4372,6 +4519,14 @@
       "read_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/shop-30north-mansoura-obj.jpg",
+          "source_url": "https://30north.coffee/",
+          "source_name": "موقع 30 NORTH",
+          "credit": "لقطة شاشة: قناص الجديد — موقع 30 NORTH",
+          "caption": "صفحة المادة نفسها: موقع 30 NORTH كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/shop-30north-mansoura-1.jpg",
           "source_url": "https://caiedit.com/ar/p/30-north-coffee-mall-of-mansoura-alexandria-branches-cai-20261201",
           "credit": "لقطة شاشة: قناص الجديد",
@@ -4506,6 +4661,14 @@
       "checked_at": "2026-12-02",
       "read_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/shop-sharmax-egypt-obj.jpg",
+          "source_url": "https://sharmax.com/eg_en/locations/cairo/showroom-in-egypt/",
+          "source_name": "صفحة صالة العرض في القاهرة الجديدة",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة صالة العرض في القاهرة الجديدة",
+          "caption": "صفحة المادة نفسها: صفحة صالة العرض في القاهرة الجديدة كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/shop-sharmax-egypt-1.jpg",
           "source_url": "https://sharmax.com/eg_en/blog/sharmax-debuts-in-egypt-with-big-showroom-opening-in-cairo/",
@@ -4652,6 +4815,14 @@
       "read_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/place-dancing-goat-garden-city-obj.jpg",
+          "source_url": "https://www.dancinggoat.coffee/pages/locations",
+          "source_name": "صفحة الفروع — Dancing Goat Coffee",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة الفروع — Dancing Goat Coffee",
+          "caption": "صفحة المادة نفسها: صفحة الفروع — Dancing Goat Coffee كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/place-dancing-goat-garden-city-1.jpg",
           "source_url": "https://caiedit.com/ar/p/dancing-goat-garden-city-rooftop-doors-select-cai-20261116",
           "credit": "لقطة شاشة: قناص الجديد",
@@ -4792,6 +4963,14 @@
       "read_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/place-genoise-sheikh-zayed-obj.jpg",
+          "source_url": "https://www.google.com/maps/search/?api=1&query=G%C3%A9noise+Sheikh+Zayed+Al+Mostakbal+Road",
+          "source_name": "الموقع على خرائط جوجل — طريق المستقبل، الشيخ زايد",
+          "credit": "لقطة شاشة: قناص الجديد — الموقع على خرائط جوجل — طريق المستقبل، الشيخ زايد",
+          "caption": "صفحة المادة نفسها: الموقع على خرائط جوجل — طريق المستقبل، الشيخ زايد كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/place-genoise-sheikh-zayed-1.jpg",
           "source_url": "https://cairomenu.com/news/genoise-first-cairo-branch-sheikh-zayed-november-2026/",
           "credit": "لقطة شاشة: قناص الجديد",
@@ -4925,6 +5104,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/game-hela-mice-magic-obj.jpg",
+          "source_url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/",
+          "source_name": "اللعبة على Steam",
+          "credit": "لقطة شاشة: قناص الجديد — اللعبة على Steam",
+          "caption": "صفحة المادة نفسها: اللعبة على Steam كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/game-hela-mice-magic-1.jpg",
           "source_url": "https://big-n.fr/ar/%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3/72915-%d9%87%d9%8a%d9%84%d8%a7-%d8%a3%d9%88%d9%81-%d9%85%d8%a7%d9%8a%d8%b3-%d9%85%d8%a7%d8%ac%d9%8a%d9%83-%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3-%d8%ac%d9%8a%d9%85-%d8%a8%d8%a7%d8%b3/",
@@ -5063,6 +5250,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/game-aeterna-lucis-obj.jpg",
+          "source_url": "https://store.steampowered.com/app/2710920/Aeterna_Lucis/",
+          "source_name": "اللعبة على Steam",
+          "credit": "لقطة شاشة: قناص الجديد — اللعبة على Steam",
+          "caption": "صفحة المادة نفسها: اللعبة على Steam كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/game-aeterna-lucis-1.jpg",
           "source_url": "https://regameit.com/aeterna-lucis-review/",
@@ -5208,6 +5403,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/car-mg-zs-2026-obj.jpg",
+          "source_url": "https://www.mgmotor.com.eg/model/all-new-zs/?lang=ar",
+          "source_name": "MG ZS الجديدة — الصفحة الرسمية",
+          "credit": "لقطة شاشة: قناص الجديد — MG ZS الجديدة — الصفحة الرسمية",
+          "caption": "صفحة المادة نفسها: MG ZS الجديدة — الصفحة الرسمية كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/car-mg-zs-2026-1.jpg",
           "source_url": "https://www.masrawy.com/autos/autos_news/details/2026/11/25/3084354",
           "credit": "لقطة شاشة: قناص الجديد",
@@ -5316,12 +5519,7 @@
         "checked": "2026-12-02"
       }
     ],
-    "sources": [
-      {
-        "name": "اليوم السابع — ألبوم سميرة سعيد «ماذا ولو»، 15 نوفمبر 2026",
-        "url": "https://www.youm7.com/story/2026/11/15/%D8%B3%D9%85%D9%8A%D8%B1%D8%A9-%D8%B3%D8%B9%D9%8A%D8%AF-%D8%AA%D8%B7%D8%B1%D8%AD-%D8%A3%D9%84%D8%A8%D9%88%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%C2%AB%D9%85%D8%A7%D8%B0%D8%A7-%D9%88%D9%84%D9%88%C2%BB/7619638"
-      }
-    ],
+    "sources": [],
     "tags": [
       "سميرة سعيد",
       "ألبوم",
@@ -5349,6 +5547,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/music-samira-matha-walaw-obj.jpg",
+          "source_url": "https://music.apple.com/eg/album/maza-w-law/6834822183",
+          "source_name": "الجزء الأول على آبل ميوزك (مصر)",
+          "credit": "لقطة شاشة: قناص الجديد — الجزء الأول على آبل ميوزك (مصر)",
+          "caption": "صفحة المادة نفسها: الجزء الأول على آبل ميوزك (مصر) كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/music-samira-matha-walaw-1.jpg",
           "source_url": "https://www.youm7.com/story/2026/11/15/%D8%B3%D9%85%D9%8A%D8%B1%D8%A9-%D8%B3%D8%B9%D9%8A%D8%AF-%D8%AA%D8%B7%D8%B1%D8%AD-%D8%A3%D9%84%D8%A8%D9%88%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%C2%AB%D9%85%D8%A7%D8%B0%D8%A7-%D9%88%D9%84%D9%88%C2%BB/7619638",
@@ -5466,12 +5672,7 @@
         "checked": "2026-12-02"
       }
     ],
-    "sources": [
-      {
-        "name": "Rolling Stone — مراجعة Carnaval de Luz، 8 نوفمبر 2026",
-        "url": "https://www.rollingstone.com/music/music-album-reviews/u2-carnaval-de-luz-album-review-1235645569/"
-      }
-    ],
+    "sources": [],
     "tags": [
       "U2",
       "ألبوم",
@@ -5499,6 +5700,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/music-u2-carnaval-de-luz-obj.jpg",
+          "source_url": "https://carnavaldeluz.u2.com/",
+          "source_name": "الموقع الرسمي للألبوم",
+          "credit": "لقطة شاشة: قناص الجديد — الموقع الرسمي للألبوم",
+          "caption": "صفحة المادة نفسها: الموقع الرسمي للألبوم كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/music-u2-carnaval-de-luz-1.jpg",
           "source_url": "https://www.rollingstone.com/music/music-album-reviews/u2-carnaval-de-luz-album-review-1235645569/",
@@ -5631,12 +5840,7 @@
         "checked": "2026-12-02"
       }
     ],
-    "sources": [
-      {
-        "name": "Pitchfork — مراجعة Legendary Love، 17 نوفمبر 2026",
-        "url": "https://pitchfork.com/reviews/albums/snoh-aalegra-legendary-love/"
-      }
-    ],
+    "sources": [],
     "tags": [
       "R&B",
       "ألبوم",
@@ -5664,6 +5868,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/music-snoh-aalegra-legendary-love-obj.jpg",
+          "source_url": "https://open.spotify.com/album/74ExA1UleSA3kSC0TyNObv",
+          "source_name": "الألبوم على سبوتيفاي",
+          "credit": "لقطة شاشة: قناص الجديد — الألبوم على سبوتيفاي",
+          "caption": "صفحة المادة نفسها: الألبوم على سبوتيفاي كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/music-snoh-aalegra-legendary-love-1.jpg",
           "source_url": "https://pitchfork.com/reviews/albums/snoh-aalegra-legendary-love/",
@@ -5826,6 +6038,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/car-toyota-egypt-5-obj.jpg",
+          "source_url": "https://toyota.com.eg/en",
+          "source_name": "موقع تويوتا إيجيبت",
+          "credit": "لقطة شاشة: قناص الجديد — موقع تويوتا إيجيبت",
+          "caption": "صفحة المادة نفسها: موقع تويوتا إيجيبت كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/car-toyota-egypt-5-1.jpg",
           "source_url": "https://www.egypttelegraph.com/article/300374/%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%87%D8%A7%D9%8A%D9%84%D9%83%D8%B3-%D9%88%D9%84%D8%A7%D9%86%D8%AF-%D9%83%D8%B1%D9%88%D8%B2%D8%B1-FJ-%D8%AA%D9%88%D9%8A%D9%88%D8%AA%D8%A7-%D8%A5%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA",
           "source_name": "الخبر — تليجراف مصر",
@@ -5940,12 +6160,7 @@
         "checked": "2026-12-02"
       }
     ],
-    "sources": [
-      {
-        "name": "المصري اليوم — ألبوم أميمة طالب O3، 19 نوفمبر 2026",
-        "url": "https://www.almasryalyoum.com/news/details/4414327"
-      }
-    ],
+    "sources": [],
     "tags": [
       "أميمة طالب",
       "ألبوم",
@@ -5974,6 +6189,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/music-omaima-talib-o3-obj.jpg",
+          "source_url": "https://open.spotify.com/album/4JAa6OvP2dKM93qyZ1W7Ag",
+          "source_name": "الجزء الأول على سبوتيفاي",
+          "credit": "لقطة شاشة: قناص الجديد — الجزء الأول على سبوتيفاي",
+          "caption": "صفحة المادة نفسها: الجزء الأول على سبوتيفاي كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/music-omaima-talib-o3-1.jpg",
           "source_url": "https://www.almasryalyoum.com/news/details/4414327",
@@ -6129,6 +6352,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/coupon-kheir-zaman-obj.jpg",
+          "source_url": "https://www.kheirzaman.com/en/deals",
+          "source_name": "صفحة العروض على موقع خير زمان",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة العروض على موقع خير زمان",
+          "caption": "صفحة المادة نفسها: صفحة العروض على موقع خير زمان كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/coupon-kheir-zaman-1.jpg",
           "source_url": "https://www.wowdeals.me/ar/blog/kheir-zaman-year-end-savings-egypt-december-2026-7394",
           "source_name": "الكتالوج كما نشره WoWDeals",
@@ -6157,7 +6388,7 @@
       },
       {
         "k": "أعلى خصم",
-        "v": "المسلى البلدى 48%، ويليه الخس الكابوتشا 41%"
+        "v": "الخصم الأعلى: المسلى البلدى 48%، ثم الخس الكابوتشا 41%"
       },
       {
         "k": "اللحوم الكندوز",
@@ -6268,6 +6499,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/coupon-hyper-panda-obj.jpg",
+          "source_url": "https://www.wowdeals.me/eg/hyper-panda/catalogs/super-saver-2-to-15-december",
+          "source_name": "كتالوج هايبر بنده 2 — 15 ديسمبر",
+          "credit": "لقطة شاشة: قناص الجديد — كتالوج هايبر بنده 2 — 15 ديسمبر",
+          "caption": "صفحة المادة نفسها: كتالوج هايبر بنده 2 — 15 ديسمبر كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/coupon-hyper-panda-1.jpg",
           "source_url": "https://www.wowdeals.me/ar/blog/hyper-panda-super-saver-offers-egypt-2-15-december-2026-7043",
@@ -6399,6 +6638,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/product-huawei-freebuds-neo-obj.jpg",
+          "source_url": "https://consumer.huawei.com/eg/headphones/freebuds-neo/",
+          "source_name": "صفحة المنتج على هواوي مصر",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة المنتج على هواوي مصر",
+          "caption": "صفحة المادة نفسها: صفحة المنتج على هواوي مصر كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/product-huawei-freebuds-neo-1.jpg",
           "source_url": "https://www.fintechgate.net/258854",
@@ -6557,6 +6804,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/trend-claude-apple-watch-obj.jpg",
+          "source_url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+          "source_name": "صفحة الدعم الرسمية — Claude for Apple Watch",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة الدعم الرسمية — Claude for Apple Watch",
+          "caption": "صفحة المادة نفسها: صفحة الدعم الرسمية — Claude for Apple Watch كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/trend-claude-apple-watch-1.jpg",
           "source_url": "https://www.arageek.com/tech/claude-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-apple-watch-anthropic-%d8%aa%d8%b7%d9%84%d9%82-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d9%8b-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7%d9%8b-%d9%84%d8%b3%d8%a7%d8%b9",
           "source_name": "الخبر — عربي جيك",
@@ -6700,6 +6955,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/trend-google-cell-model-obj.jpg",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "source_name": "إعلان Google DeepMind — CellGemma",
+          "credit": "لقطة شاشة: قناص الجديد — إعلان Google DeepMind — CellGemma",
+          "caption": "صفحة المادة نفسها: إعلان Google DeepMind — CellGemma كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/trend-google-cell-model-1.jpg",
           "source_url": "https://ajel.sa/international/unzasz6r5",
@@ -6882,7 +7145,8 @@
             }
           ]
         }
-      ]
+      ],
+      "object_capture_note": "لقطة الصفحة نفسها غير ممكنة: تيك توك يمنع عرض الريل لبرنامج آلي — الصفحة تفتح عندنا لكن المشغل لا يعمل والمحتوى لا يُرسم. اللقطة المرفقة هي صفحة التريند التي تسرد الريل بأرقامه، والرابط المباشر للريل في «الشيء نفسه» أعلى المادة."
     },
     "primary": [
       {
@@ -6893,11 +7157,6 @@
       {
         "label": "مثال ثانٍ — @camilla على تيك توك (675K)",
         "url": "https://www.tiktok.com/@camilla/video/7710026361401937165",
-        "checked": "2026-12-02"
-      },
-      {
-        "label": "صفحة التريند — Virlo",
-        "url": "https://virlo.ai/trends/go-to-color-candy-game",
         "checked": "2026-12-02"
       }
     ],
@@ -7070,7 +7329,8 @@
             }
           ]
         }
-      ]
+      ],
+      "object_capture_note": "لقطة الصفحة نفسها غير ممكنة: تيك توك يمنع عرض الريل لبرنامج آلي — الصفحة تفتح عندنا لكن المشغل لا يعمل والمحتوى لا يُرسم. اللقطة المرفقة هي صفحة التريند التي تسرد الريل بأرقامه، والرابط المباشر للريل في «الشيء نفسه» أعلى المادة."
     },
     "primary": [
       {
@@ -7081,11 +7341,6 @@
       {
         "label": "فيديو ثانٍ — @lacy على تيك توك",
         "url": "https://www.tiktok.com/@lacy/video/7709527233437650190",
-        "checked": "2026-12-02"
-      },
-      {
-        "label": "صفحة التريند — Virlo",
-        "url": "https://virlo.ai/trends/while-theyre-out-partying-btw",
         "checked": "2026-12-02"
       }
     ],
@@ -7258,7 +7513,8 @@
             }
           ]
         }
-      ]
+      ],
+      "object_capture_note": "لقطة الصفحة نفسها غير ممكنة: تيك توك يمنع عرض الريل لبرنامج آلي — الصفحة تفتح عندنا لكن المشغل لا يعمل والمحتوى لا يُرسم. اللقطة المرفقة هي صفحة التريند التي تسرد الريل بأرقامه، والرابط المباشر للريل في «الشيء نفسه» أعلى المادة."
     },
     "primary": [
       {
@@ -7269,11 +7525,6 @@
       {
         "label": "فيديو ثانٍ — @pivotxofficial على تيك توك",
         "url": "https://www.tiktok.com/@pivotxofficial/video/7710238631511821599",
-        "checked": "2026-12-02"
-      },
-      {
-        "label": "صفحة التريند — Virlo",
-        "url": "https://virlo.ai/trends/dont-let-a-fanatic-see-this",
         "checked": "2026-12-02"
       }
     ],
@@ -7415,6 +7666,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/app-luxmeter-obj.jpg",
+          "source_url": "https://f-droid.org/en/packages/com.nsheremet.luxmeter/",
+          "source_name": "التطبيق على F-Droid",
+          "credit": "لقطة شاشة: قناص الجديد — التطبيق على F-Droid",
+          "caption": "صفحة المادة نفسها: التطبيق على F-Droid كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/app-luxmeter-1.jpg",
           "source_url": "https://f-droid.org/packages/com.nsheremet.luxmeter/",
@@ -7579,6 +7838,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/medicine-frehemgo-obj.jpg",
+          "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/frehemgo",
+          "source_name": "صفحة المستحضر — وكالة الأدوية الأوروبية (EMA)",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة المستحضر — وكالة الأدوية الأوروبية (EMA)",
+          "caption": "صفحة المادة نفسها: صفحة المستحضر — وكالة الأدوية الأوروبية (EMA) كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/medicine-frehemgo-1.jpg",
           "source_url": "https://alsaudiday.com/news/2765",
           "source_name": "الخبر — السعودية داي",
@@ -7694,6 +7961,10 @@
       {
         "name": "يورونيوز عربية — تطبيقات الذكاء الاصطناعي وسرطان الجلد، 1 ديسمبر 2026",
         "url": "https://arabic.euronews.com/2026/12/01/ai-powered-apps-often-fail-to-detect-skin-cancer-study-finds"
+      },
+      {
+        "name": "بيان جامعة نورث وسترن عن الدراسة",
+        "url": "https://news.northwestern.edu/stories/2026/11/ai-apps-that-analyze-photos-for-skin-cancer-fall-short-on-accuracy"
       }
     ],
     "tags": [
@@ -7732,7 +8003,8 @@
           "caption": "صفحة الخبر — يورونيوز عربية كما ظهرت عند رصد المادة في 2026-12-02.",
           "captured_at": "2026-12-02"
         }
-      ]
+      ],
+      "object_capture_note": "لقطة صفحة الدراسة نفسها غير ممكنة: jamanetwork.com يعرض صفحة تحقق Cloudflare بدل المقال لأي متصفح آلي، واللقطة التي حصلنا عليها كانت صفحة التحقق لا المقال، فأسقطناها ولم ننشرها. اللقطة المرفقة هي صفحة المصدر التي قرأنا منها الأرقام، ورابط الدراسة نفسه في «الشيء نفسه» أعلى المادة."
     },
     "primary": [
       {
@@ -7740,11 +8012,6 @@
         "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/2846489",
         "checked": "2026-12-02",
         "blocked_note": "شبكة JAMA تحجب الزوار الآليين وتعيد 403؛ الصفحة مفتوحة في المتصفح وتخص المراجعة نفسها"
-      },
-      {
-        "label": "بيان جامعة نورث وسترن عن الدراسة",
-        "url": "https://news.northwestern.edu/stories/2026/11/ai-apps-that-analyze-photos-for-skin-cancer-fall-short-on-accuracy",
-        "checked": "2026-12-02"
       }
     ],
     "value": [
@@ -7841,6 +8108,10 @@
       {
         "name": "اليوم السابع — جينات اكتئاب المراهقين، 1 ديسمبر 2026",
         "url": "https://www.youm7.com/story/2026/12/1/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D9%88%D8%AC%D9%88%D8%AF-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%A8%D8%B7%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D9%83%D8%AA%D8%A6%D8%A7%D8%A8-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%82%D9%8A%D9%86/7638749"
+      },
+      {
+        "name": "بيان معهد QIMR بيرغهوفر",
+        "url": "https://www.qimrb.edu.au/whats-on/news/new-genetic-clues-into-teenage-depression"
       }
     ],
     "tags": [
@@ -7873,6 +8144,14 @@
       "checked_at": "2026-12-02",
       "shots": [
         {
+          "file": "assets/ev/medicine-teen-depression-obj.jpg",
+          "source_url": "https://www.nature.com/articles/s41588-026-02849-8",
+          "source_name": "الدراسة نفسها — Nature Genetics",
+          "credit": "لقطة شاشة: قناص الجديد — الدراسة نفسها — Nature Genetics",
+          "caption": "صفحة المادة نفسها: الدراسة نفسها — Nature Genetics كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
+        {
           "file": "assets/ev/medicine-teen-depression-1.jpg",
           "source_url": "https://www.youm7.com/story/2026/12/1/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D9%88%D8%AC%D9%88%D8%AF-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%A8%D8%B7%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D9%83%D8%AA%D8%A6%D8%A7%D8%A8-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%82%D9%8A%D9%86/7638749",
           "source_name": "الخبر — اليوم السابع",
@@ -7886,11 +8165,6 @@
       {
         "label": "الدراسة نفسها — Nature Genetics",
         "url": "https://www.nature.com/articles/s41588-026-02849-8",
-        "checked": "2026-12-02"
-      },
-      {
-        "label": "بيان معهد QIMR بيرغهوفر",
-        "url": "https://www.qimrb.edu.au/whats-on/news/new-genetic-clues-into-teenage-depression",
         "checked": "2026-12-02"
       }
     ],
@@ -8018,6 +8292,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/product-yasmine-yango-obj.jpg",
+          "source_url": "https://yasmina.yango.com/?geo=eg",
+          "source_name": "ياسمينة — الصفحة الرسمية (مصر)",
+          "credit": "لقطة شاشة: قناص الجديد — ياسمينة — الصفحة الرسمية (مصر)",
+          "caption": "صفحة المادة نفسها: ياسمينة — الصفحة الرسمية (مصر) كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/product-yasmine-yango-1.jpg",
           "source_url": "https://ictbusiness.org/%d9%8a%d8%a7%d9%86%d8%ba%d9%88-%d8%a8%d9%84%d8%a7%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86%d8%a9-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d9%85%d8%b3%d8%a7/",
@@ -8177,7 +8459,8 @@
           "caption": "صفحة صفحة التريند — Virlo كما ظهرت عند رصد المادة في 2026-12-02.",
           "captured_at": "2026-12-02"
         }
-      ]
+      ],
+      "object_capture_note": "لقطة الصفحة نفسها غير ممكنة: تيك توك يمنع عرض الريل لبرنامج آلي — الصفحة تفتح عندنا لكن المشغل لا يعمل والمحتوى لا يُرسم. اللقطة المرفقة هي صفحة التريند التي تسرد الريل بأرقامه، والرابط المباشر للريل في «الشيء نفسه» أعلى المادة."
     },
     "primary": [
       {
@@ -8188,11 +8471,6 @@
       {
         "label": "منشور ثانٍ — @sleepy.eepy على تيك توك",
         "url": "https://www.tiktok.com/@sleepy.eepy/photo/7712526193987194151",
-        "checked": "2026-12-02"
-      },
-      {
-        "label": "صفحة التريند — Virlo",
-        "url": "https://virlo.ai/trends/my-moon-my-meow-cat",
         "checked": "2026-12-02"
       }
     ],
@@ -8320,6 +8598,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/place-floating-cups-obj.jpg",
+          "source_url": "https://www.google.com/maps/search/?api=1&query=Floating+Cups+Cairo+La+Viennoise",
+          "source_name": "الموقع على خرائط جوجل — وسط البلد",
+          "credit": "لقطة شاشة: قناص الجديد — الموقع على خرائط جوجل — وسط البلد",
+          "caption": "صفحة المادة نفسها: الموقع على خرائط جوجل — وسط البلد كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/place-floating-cups-1.jpg",
           "source_url": "https://enterpriseam.com/egypt-ar/2026/12/01/floating-cups-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d9%82%d9%87%d9%88%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%af%d8%a7%d8%ae%d9%84-%d9%85%d8%a8%d9%86%d9%89-%d9%84%d8%a7-%D9%81%D9%8A%D9%8A%D9%86%D9%88/",
@@ -8456,6 +8742,14 @@
     "evidence": {
       "checked_at": "2026-12-02",
       "shots": [
+        {
+          "file": "assets/ev/book-zahrat-alnar-obj.jpg",
+          "source_url": "https://www.samawy.com/i/1031347/%D8%B2%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B1",
+          "source_name": "صفحة الكتاب — سماوي (الناشر والمؤلف)",
+          "credit": "لقطة شاشة: قناص الجديد — صفحة الكتاب — سماوي (الناشر والمؤلف)",
+          "caption": "صفحة المادة نفسها: صفحة الكتاب — سماوي (الناشر والمؤلف) كما ظهرت عند الرصد في 2026-12-02.",
+          "captured_at": "2026-12-02"
+        },
         {
           "file": "assets/ev/book-zahrat-alnar-1.jpg",
           "source_url": "https://www.almasryalyoum.com/news/details/4426324",

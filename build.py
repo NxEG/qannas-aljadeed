@@ -21,6 +21,15 @@ for it in items:
 items.sort(key=lambda x: x["date"], reverse=True)
 
 AR_MONTHS = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"]
+import re as _re
+_NUM = _re.compile(r'[-\u2212]?\d[\d,\.]*(?:\s?%|\s?٪)?')
+
+def num_iso(text):
+    """Escape text and isolate numeric tokens so signs and percents keep their order in RTL."""
+    out = esc(text)
+    return _NUM.sub(lambda m: f'<bdi dir="ltr">{m.group(0)}</bdi>', out)
+
+
 def ar_date(iso):
     y, m, d = iso.split("-")
     return f"{int(d)} {AR_MONTHS[int(m)-1]} {int(y)}"
@@ -160,6 +169,72 @@ def badges(it):
             f'<span class="badge kind">{esc(it["kind"])}</span>'
             f'<span class="badge date">{ar_date(it.get("event_date") or it["date"])}</span>')
 
+_DIRECT = [
+    ("store.steampowered.com", "صفحة ستيم"),
+    ("steampowered.com", "صفحة ستيم"),
+    ("playstation.com", "صفحة بلايستيشن"),
+    ("xbox.com", "صفحة إكس بوكس"),
+    ("play.google.com", "جوجل بلاي"),
+    ("apps.apple.com", "أبل ستور"),
+    ("music.apple.com", "أبل ميوزك"),
+    ("open.spotify.com", "سبوتيفاي"),
+    ("youtube.com", "يوتيوب"),
+    ("soundcloud.com", "ساوند كلاود"),
+    ("anghami.com", "أنغامي"),
+    ("f-droid.org", "F-Droid"),
+    ("github.com", "جيت هَب"),
+    ("instagram.com", "إنستجرام"),
+    ("facebook.com", "فيسبوك"),
+    ("tiktok.com", "تيك توك"),
+    ("google.com/maps", "الخريطة"),
+    ("maps.google.com", "الخريطة"),
+    ("bandcamp.com", "باند كامب"),
+    ("shoroukbookstores.com", "صفحة الكتاب"),
+    ("diwanegypt.com", "صفحة الكتاب"),
+    ("egbookfair.com", "صفحة الكتاب"),
+    ("samawy.com", "صفحة الكتاب"),
+    ("docker.com", "موقع دوكر"),
+    ("microsoft.com", "موقع مايكروسوفت"),
+    ("amazon.com", "موقع أمازون"),
+    ("aws.amazon.com", "موقع AWS"),
+    ("anthropic.com", "موقع Anthropic"),
+    ("claude.com", "موقع Claude"),
+    ("openai.com", "موقع OpenAI"),
+    ("cursor.com", "موقع كرسر"),
+    ("grok.com", "موقع Grok"),
+    ("blog.google", "مدونة جوجل"),
+    ("nature.com", "الورقة العلمية"),
+    ("jamanetwork.com", "الورقة العلمية"),
+    ("ema.europa.eu", "صفحة الدواء"),
+    ("sfda.gov.sa", "قرار التسجيل"),
+    ("cbe.org.eg", "البنك المركزي"),
+    ("isagha.com", "أسعار السوق"),
+]
+
+def direct_info(it):
+    pl = it.get("primary") or []
+    if not pl:
+        return None
+    url = pl[0]["url"]
+    label = it.get("cta") or ""
+    if not label:
+        low = url.lower()
+        for frag, lab in _DIRECT:
+            if frag in low:
+                label = lab
+                break
+        else:
+            label = "موقع الشركة"
+    return {"url": url, "label": label}
+
+def direct_btn(it):
+    d = direct_info(it)
+    if not d:
+        return '<span class="btn-direct is-empty" aria-hidden="true"></span>'
+    return (f'<a class="btn-direct" href="{esc(d["url"])}" target="_blank" rel="noopener">'
+            f'{esc(d["label"])} <span class="ext" aria-hidden="true">↗</span></a>')
+
+
 def card(it, depth):
     p = prefix(depth)
     return f"""<article class="card">
@@ -167,14 +242,15 @@ def card(it, depth):
 <div class="pad">
 <div class="badges">{badges(it)}</div>
 <h3><a href="{p}item/{it['slug']}/">{esc(it['title'])}</a></h3>
-<p class="excerpt">{esc(it['excerpt'])}</p>
-<a class="btn-detail" href="{p}item/{it['slug']}/">التفاصيل <span class="arrow">◂</span></a>
+<p class="excerpt">{num_iso(it['excerpt'])}</p>
+<div class="card-actions"><a class="btn-detail" href="{p}item/{it['slug']}/">التفاصيل <span class="arrow">◂</span></a>{direct_btn(it)}</div>
 </div></article>"""
 
 def data_script():
     lite = [{k: it[k] for k in ("slug","title","excerpt","category","subcategory","kind","date","color","catname","tags")}
             | {"event_date": it.get("event_date") or it["date"],
-               "image": {"file": it["image"]["file"], "alt": it["image"]["alt"], "credit": it["image"]["credit"]}} for it in items]
+               "image": {"file": it["image"]["file"], "alt": it["image"]["alt"], "credit": it["image"]["credit"]},
+               "direct": direct_info(it)} for it in items]
     return '<script>window.QANNAS_ITEMS = ' + json.dumps(lite, ensure_ascii=False) + ';</script>'
 
 def filters_html(depth, in_category=False, floating=False):
@@ -363,7 +439,7 @@ def build_item(it):
     value = ""
     vl = it.get("value") or []
     if vl:
-        rows = "".join(f'<div class="v-row"><dt>{esc(v["k"])}</dt><dd>{esc(v["v"])}</dd></div>' for v in vl)
+        rows = "".join(f'<div class="v-row"><dt>{esc(v["k"])}</dt><dd>{num_iso(v["v"])}</dd></div>' for v in vl)
         value = f'<section class="value-block"><h2>ما يضيفه قناص الجديد</h2><dl>{rows}</dl></section>'
     news = ""
     nl = it.get("news") or []
@@ -420,7 +496,7 @@ def build_item(it):
 <article class="article">
 <div class="meta-row"><span class="badge cat" style="--c:{it["color"]}">{esc(it["catname"])}</span><span class="badge kind">{esc(it["kind"])}</span><span class="badge date">نُشر: {ar_date(it.get('published', it['date']))}</span>{('<span class="badge date">تاريخ الحدث: ' + ar_date(it['event_date']) + '</span>') if it.get('event_date') and it['event_date'] != it.get('published', it['date']) else ''}{'<span class="badge warn">تحقق جزئي</span>' if it.get('status') == 'جزئي' else ''}</div>
 <h1>{esc(it['title'])}</h1>
-<p class="lead">{esc(it['excerpt'])}</p>
+<p class="lead">{num_iso(it['excerpt'])}</p>
 {primary}
 {value}
 <figure class="article-hero"><img class="hero-img" src="{p}{it['image']['file']}" alt="{esc(it['image']['alt'])}" width="1200" height="630"><figcaption class="credit">{esc(it['image']['credit'])} · <a href="{esc(it['image']['source_page'])}" rel="nofollow noopener" target="_blank">صفحة المصدر</a></figcaption></figure>

@@ -51,6 +51,10 @@
   "checked_at": "2026-12-02",
   "status": 200
  },
+ "https://pitchfork.com/reviews/albums/snoh-aalegra-legendary-love/": {
+  "checked_at": "2026-12-02",
+  "status": 200
+ },
  "https://platform.openai.com/docs/deprecations": {
   "checked_at": "2026-12-02",
   "status": 200
@@ -92,6 +96,10 @@
   "status": 200
  },
  "https://www.almasraf.news/gold_prices/egypt/": {
+  "checked_at": "2026-12-02",
+  "status": 200
+ },
+ "https://www.almasryalyoum.com/news/details/4414327": {
   "checked_at": "2026-12-02",
   "status": 200
  },
@@ -139,6 +147,10 @@
   "checked_at": "2026-12-02",
   "status": 200
  },
+ "https://www.egypttelegraph.com/article/300374/%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%87%D8%A7%D9%8A%D9%84%D9%83%D8%B3-%D9%88%D9%84%D8%A7%D9%86%D8%AF-%D9%83%D8%B1%D9%88%D8%B2%D8%B1-FJ-%D8%AA%D9%88%D9%8A%D9%88%D8%AA%D8%A7-%D8%A5%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA": {
+  "checked_at": "2026-12-02",
+  "status": 200
+ },
  "https://www.fintechgate.net/258936": {
   "checked_at": "2026-12-02",
   "status": 200
@@ -168,6 +180,10 @@
   "status": 200
  },
  "https://www.nature.com/articles/s42003-026-10848-y": {
+  "checked_at": "2026-12-02",
+  "status": 200
+ },
+ "https://www.rollingstone.com/music/music-album-reviews/u2-carnaval-de-luz-album-review-1235645569/": {
   "checked_at": "2026-12-02",
   "status": 200
  },

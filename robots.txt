@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://ahmedashour3020.github.io/qannas-aljadeed/sitemap.xml

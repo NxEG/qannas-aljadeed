@@ -257,7 +257,7 @@ ul.plain-list li{margin:2px 0}
 .value-block .v-row{display:grid;grid-template-columns:1fr;gap:2px}
 .value-block bdi{unicode-bidi:isolate;direction:ltr}
 @media(min-width:720px){
-  .value-block{padding:18px 22px}
+  .value-block{padding:18px 22px;max-width:680px}
   .value-block .v-row{grid-template-columns:minmax(120px,190px) minmax(0,1fr);gap:16px;align-items:start}
   .value-block dt{text-align:start}
   .value-block dd{text-align:start}

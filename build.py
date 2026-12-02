@@ -365,6 +365,26 @@ def build_item(it):
     if vl:
         rows = "".join(f'<div class="v-row"><dt>{esc(v["k"])}</dt><dd>{esc(v["v"])}</dd></div>' for v in vl)
         value = f'<section class="value-block"><h2>ما يضيفه قناص الجديد</h2><dl>{rows}</dl></section>'
+    news = ""
+    nl = it.get("news") or []
+    about = it.get("about") or ""
+    if nl or about or it.get("news_note"):
+        parts = ""
+        if about:
+            parts += "".join(f"<p>{esc(x)}</p>" for x in ([about] if isinstance(about, str) else about))
+        for n in nl:
+            img = ""
+            im = n.get("image") or {}
+            if im.get("file"):
+                img = (f'<figure class="news-img"><img src="{p}{esc(im["file"])}" alt="{esc(im.get("alt") or n["headline"])}" loading="lazy" width="800">'
+                       f'<figcaption class="credit">{esc(im.get("credit") or n["outlet"])} · '
+                       f'<a href="{esc(im.get("source_url") or n["url"])}" rel="nofollow noopener" target="_blank">المصدر</a></figcaption></figure>')
+            parts += (f'<article class="news-item"><h3><a href="{esc(n["url"])}" rel="nofollow noopener" target="_blank">{esc(n["headline"])}</a></h3>'
+                      f'<p class="news-meta">{esc(n["outlet"])} · {ar_date(n["date"])}</p>{img}'
+                      f'<p class="news-sum">{esc(n["summary"])}</p></article>')
+        if not nl and it.get("news_note"):
+            parts += f'<p class="news-none">{esc(it["news_note"])}</p>'
+        news = f'<section class="news-block"><h2>أخبار ومعلومات</h2>{parts}</section>'
     srcs = "".join(f'<li><a href="{esc(s["url"])}" rel="noopener" target="_blank">{esc(s["name"])}</a></li>' for s in it["sources"])
     note = ""
     if it.get("notes"):
@@ -407,6 +427,7 @@ def build_item(it):
 {sections}
 {facts}
 {claims}
+{news}
 {links}
 {note}
 {ev_html}

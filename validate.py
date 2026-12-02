@@ -61,6 +61,37 @@ for it in items:
             errors.append(f"{ref}: non-https source {s['url']}")
     if it.get("status") not in ("موثق", "جزئي"):
         errors.append(f"{ref}: status must be موثق or جزئي, got {it.get('status')!r}")
+    if "primary" not in it:
+        errors.append(f"{ref}: no 'primary' block (the link to the thing itself)")
+    else:
+        pl = it.get("primary") or []
+        if not isinstance(pl, list):
+            errors.append(f"{ref}: primary must be a list")
+        elif not pl:
+            if len(str(it.get("no_primary") or "")) < 20:
+                errors.append(f"{ref}: empty primary needs a 'no_primary' reason of 20+ chars")
+        else:
+            for x in pl:
+                if not str(x.get("label") or ""):
+                    errors.append(f"{ref}: primary link without a label")
+                try:
+                    datetime.date.fromisoformat(str(x.get("checked") or ""))
+                except Exception:
+                    errors.append(f"{ref}: primary link without a checked date: {x.get('url')}")
+                u = str(x.get("url") or "")
+                if not u.startswith("https://"):
+                    errors.append(f"{ref}: primary link is not https: {u}")
+                    continue
+                ok, code = evidence.quick_resolve(u, x.get("blocked_note", ""))
+                if not ok:
+                    errors.append(f"{ref}: primary link does not resolve ({code}) {u}")
+    vl = it.get("value") or []
+    if not vl:
+        errors.append(f"{ref}: no added-value block")
+    else:
+        for v in vl:
+            if not str(v.get("k") or "").strip() or not str(v.get("v") or "").strip():
+                errors.append(f"{ref}: added-value row with an empty side")
     if it.get("status") == "جزئي":
         cl = it.get("claims") or []
         if not cl:

@@ -181,3 +181,20 @@ def check_pages(items, site, errors):
             for x in t["examples"]:
                 if x["file"].split("/")[-1] not in txt:
                     errors.append(f"item/{it['slug']}/: example frame {x['file']} not shown on the page")
+
+
+def quick_resolve(url, blocked_note=""):
+    """Live status check for a single URL, no cache. Used for primary links."""
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ar,en;q=0.8"})
+    try:
+        with urllib.request.urlopen(req, timeout=15) as r:
+            code = r.status
+    except urllib.error.HTTPError as e:
+        code = e.code
+    except Exception:
+        code = 0
+    if 200 <= code < 400:
+        return True, code
+    if code in (403, 429, 999) and blocked_note:
+        return True, code
+    return False, code

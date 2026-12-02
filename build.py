@@ -347,7 +347,24 @@ def build_item(it):
     links = ""
     if it.get("links"):
         lis = "".join(f'<li><a href="{esc(l["url"])}" rel="noopener" target="_blank">{esc(l.get("label") or l.get("name"))}</a></li>' for l in it["links"])
-        links = f'<h2>روابط مباشرة</h2><ul class="link-list">{lis}</ul>'
+        links = f'<h2>مراجع ثانوية</h2><ul class="link-list">{lis}</ul>'
+    primary = ""
+    pl = it.get("primary") or []
+    if pl:
+        first, rest = pl[0], pl[1:]
+        main_a = f'<a class="pb-main" href="{esc(first["url"])}" rel="noopener" target="_blank">{esc(first["label"])}</a>'
+        rest_lis = "".join(f'<li><a href="{esc(x["url"])}" rel="noopener" target="_blank">{esc(x["label"])}</a></li>' for x in rest)
+        rest_html = f'<ul class="pb-more">{rest_lis}</ul>' if rest else ""
+        primary = ('<section class="primary-block"><p class="pb-eyebrow">الشيء نفسه — اضغط للوصول إليه</p>'
+                   f'{main_a}{rest_html}</section>')
+    else:
+        why = esc(it.get("no_primary") or "لا يوجد للشيء صفحة رسمية تفتحه مباشرة.")
+        primary = f'<section class="primary-block pb-none"><p class="pb-eyebrow">بلا رابط مباشر</p><p>{why}</p></section>'
+    value = ""
+    vl = it.get("value") or []
+    if vl:
+        rows = "".join(f'<div class="v-row"><dt>{esc(v["k"])}</dt><dd>{esc(v["v"])}</dd></div>' for v in vl)
+        value = f'<section class="value-block"><h2>ما يضيفه قناص الجديد</h2><dl>{rows}</dl></section>'
     srcs = "".join(f'<li><a href="{esc(s["url"])}" rel="noopener" target="_blank">{esc(s["name"])}</a></li>' for s in it["sources"])
     note = ""
     if it.get("notes"):
@@ -384,6 +401,8 @@ def build_item(it):
 <div class="meta-row"><span class="badge cat" style="--c:{it["color"]}">{esc(it["catname"])}</span><span class="badge kind">{esc(it["kind"])}</span><span class="badge date">نُشر: {ar_date(it.get('published', it['date']))}</span>{('<span class="badge date">تاريخ الحدث: ' + ar_date(it['event_date']) + '</span>') if it.get('event_date') and it['event_date'] != it.get('published', it['date']) else ''}{'<span class="badge warn">تحقق جزئي</span>' if it.get('status') == 'جزئي' else ''}</div>
 <h1>{esc(it['title'])}</h1>
 <p class="lead">{esc(it['excerpt'])}</p>
+{primary}
+{value}
 <figure class="article-hero"><img class="hero-img" src="{p}{it['image']['file']}" alt="{esc(it['image']['alt'])}" width="1200" height="630"><figcaption class="credit">{esc(it['image']['credit'])} · <a href="{esc(it['image']['source_page'])}" rel="nofollow noopener" target="_blank">صفحة المصدر</a></figcaption></figure>
 {sections}
 {facts}

@@ -666,7 +666,13 @@
         "headline": "Cursor is now Grok Build",
         "date": "2026-12-01",
         "url": "https://grok.com/news/cursor-is-now-grok-build",
-        "summary": "الإعلان الرسمي يعلن تغيير الاسم والعلامة، ولا يعلن تغييراً في المنتج نفسه. وهذا الفارق مهم: من يقرأ عنوان «كرسر أصبح Grok Build» يتوقع محرراً جديداً، والإعلان يقول إنه الاسم."
+        "summary": "الإعلان الرسمي يعلن تغيير الاسم والعلامة، ولا يعلن تغييراً في المنتج نفسه. وهذا الفارق مهم: من يقرأ عنوان «كرسر أصبح Grok Build» يتوقع محرراً جديداً، والإعلان يقول إنه الاسم.",
+        "image": {
+          "file": "assets/news/cursor-becomes-grok-build.jpg",
+          "alt": "بانر إعلان Grok Build",
+          "credit": "Grok (إعلان رسمي)",
+          "source_url": "https://grok.com/news/cursor-is-now-grok-build"
+        }
       }
     ]
   },
@@ -1536,7 +1542,13 @@
         "headline": "مرسيــدس-بنز إيجيبت تطلــق GLB الجــديدة كليًا بخيارين لمنظــومة الدفـــع",
         "date": "2026-11-26",
         "url": "https://www.almasryalyoum.com/news/details/4420882",
-        "summary": "الخبر يعلن إطلاق الوكيل للجيل الجديد ويشرح خياري منظومة الدفع. ولم ينشر أسعاراً رسمية على موقع مرسيدس مصر، فبقيت المادة بلا رقم، وهذا ما نبّهنا إليه فيها."
+        "summary": "الخبر يعلن إطلاق الوكيل للجيل الجديد ويشرح خياري منظومة الدفع. ولم ينشر أسعاراً رسمية على موقع مرسيدس مصر، فبقيت المادة بلا رقم، وهذا ما نبّهنا إليه فيها.",
+        "image": {
+          "file": "assets/news/mercedes-glb-egypt-launch.jpg",
+          "alt": "سيارتا مرسيدس GLB الجديدة",
+          "credit": "المصري اليوم",
+          "source_url": "https://www.almasryalyoum.com/news/details/4420882"
+        }
       }
     ]
   },
@@ -1699,7 +1711,13 @@
         "headline": "Carrefour Egypt Buy More, Save More Offers: 2–12 December 2026",
         "date": "2026-12-01",
         "url": "https://www.wowdeals.me/blog/carrefour-egypt-buy-more-save-more-offers-2-12-december-2026-7364",
-        "summary": "المقال ينشر تفاصيل العرض وفترته ويشرح شرط الخصم المتزايد. وهو موقع يجمع الكتالوجات لا كارفور نفسها، ولهذا وضعنا كتالوج كارفور نفسه كرابط أساسي والعرض هنا كتفصيل."
+        "summary": "المقال ينشر تفاصيل العرض وفترته ويشرح شرط الخصم المتزايد. وهو موقع يجمع الكتالوجات لا كارفور نفسها، ولهذا وضعنا كتالوج كارفور نفسه كرابط أساسي والعرض هنا كتفصيل.",
+        "image": {
+          "file": "assets/news/carrefour-buy-more-save-more-december.jpg",
+          "alt": "سوق كارفور داخل عرض Buy More Save More",
+          "credit": "WoWDeals",
+          "source_url": "https://www.wowdeals.me/blog/carrefour-egypt-buy-more-save-more-offers-2-12-december-2026-7364"
+        }
       }
     ]
   },
@@ -3786,7 +3804,13 @@
         "headline": "I found 9 Windows 11 changes coming in December, and Microsoft is finally fixing some everyday annoyances",
         "date": "2026-11-29",
         "url": "https://www.windowscentral.com/microsoft/windows-11/i-found-9-changes-coming-to-windows-11-in-december-including-a-new-search",
-        "summary": "الكاتب يرصد تسعة تغييرات قادمة في تحديث ديسمبر، ويصفها بأنها إصلاح لإزعاجات يومية لا ميزات كبيرة. وأهم ما يقدمه أنه يجمع التغييرات في قائمة واحدة بدل متابعتها في مدونات مايكروسوفت المتفرقة."
+        "summary": "الكاتب يرصد تسعة تغييرات قادمة في تحديث ديسمبر، ويصفها بأنها إصلاح لإزعاجات يومية لا ميزات كبيرة. وأهم ما يقدمه أنه يجمع التغييرات في قائمة واحدة بدل متابعتها في مدونات مايكروسوفت المتفرقة.",
+        "image": {
+          "file": "assets/news/win11-kb5132057.jpg",
+          "alt": "لقطة من واجهة ويندوز 11 بعد التحديث",
+          "credit": "Windows Central",
+          "source_url": "https://www.windowscentral.com/microsoft/windows-11/i-found-9-changes-coming-to-windows-11-in-december-including-a-new-search"
+        }
       }
     ]
   },
@@ -4268,7 +4292,13 @@
         "headline": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
         "date": "2026-12-01",
         "url": "https://www.aboutamazon.com/amazon-ergo",
-        "summary": "الإعلان يعرّف بالنموذج ويصفه بالسرعة وقلة التكلفة وفتح الأوزان. وهو بيان الشركة عن نموذجها، فلا يتضمن مقارنة مستقلة ولا نتائج من جهة ثالثة."
+        "summary": "الإعلان يعرّف بالنموذج ويصفه بالسرعة وقلة التكلفة وفتح الأوزان. وهو بيان الشركة عن نموذجها، فلا يتضمن مقارنة مستقلة ولا نتائج من جهة ثالثة.",
+        "image": {
+          "file": "assets/news/amazon-ergo.jpg",
+          "alt": "بانر إعلان أمازون عن نموذج Ergo",
+          "credit": "About Amazon",
+          "source_url": "https://www.aboutamazon.com/amazon-ergo"
+        }
       }
     ]
   },
@@ -5863,7 +5893,13 @@
         "headline": "وكيل إم جي يطلق ZS الجديدة كليًا في السوق المصرية.. التفاصيل",
         "date": "2026-11-25",
         "url": "https://www.masrawy.com/autos/autos_news/details/2026/11/25/3084354",
-        "summary": "الخبر يعلن إطلاق الوكيل للجيل الجديد في مصر، ويعرض التفاصيل التي أعلنها الوكيل عن الفئات والتجهيزات. ولم ينشر سعراً رسمياً واضحاً لكل فئة، فبقي السعر في المادة بلا رقم مؤكد."
+        "summary": "الخبر يعلن إطلاق الوكيل للجيل الجديد في مصر، ويعرض التفاصيل التي أعلنها الوكيل عن الفئات والتجهيزات. ولم ينشر سعراً رسمياً واضحاً لكل فئة، فبقي السعر في المادة بلا رقم مؤكد.",
+        "image": {
+          "file": "assets/news/car-mg-zs-2026.jpg",
+          "alt": "سيارة MG ZS الجديدة",
+          "credit": "مصراوي",
+          "source_url": "https://www.masrawy.com/autos/autos_news/details/2026/11/25/3084354"
+        }
       }
     ]
   },
@@ -6532,7 +6568,13 @@
         "headline": "بينها هايلكس ولاند كروزر FJ .. تويوتا إيجيبت تطرح 5 طرازات في مصر",
         "date": "2026-11-30",
         "url": "https://www.egypttelegraph.com/article/300374/%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%87%D8%A7%D9%8A%D9%84%D9%83%D8%B3-%D9%88%D9%84%D8%A7%D9%86%D8%AF-%D9%83%D8%B1%D9%88%D8%B2%D8%B1-FJ-%D8%AA%D9%88%D9%8A%D9%88%D8%AA%D8%A7-%D8%A5%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA",
-        "summary": "الخبر يعدد الطرازات الخمسة التي طرحها الوكيل ويسمي اثنين منها في العنوان: هايلكس ولاند كروزر FJ. وهو المصدر الذي يجمع الطرح في قائمة واحدة، لكنه لا ينشر أسعاراً لكل طراز."
+        "summary": "الخبر يعدد الطرازات الخمسة التي طرحها الوكيل ويسمي اثنين منها في العنوان: هايلكس ولاند كروزر FJ. وهو المصدر الذي يجمع الطرح في قائمة واحدة، لكنه لا ينشر أسعاراً لكل طراز.",
+        "image": {
+          "file": "assets/news/car-toyota-egypt-5.jpg",
+          "alt": "منصة إطلاق تويوتا إيجيبت للطرازات الخمسة",
+          "credit": "تليجراف مصر",
+          "source_url": "https://www.egypttelegraph.com/article/300374/%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%87%D8%A7%D9%8A%D9%84%D9%83%D8%B3-%D9%88%D9%84%D8%A7%D9%86%D8%AF-%D9%83%D8%B1%D9%88%D8%B2%D8%B1-FJ-%D8%AA%D9%88%D9%8A%D9%88%D8%AA%D8%A7-%D8%A5%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA"
+        }
       }
     ]
   },
@@ -6859,7 +6901,13 @@
         "headline": "خير زمان عروض نهاية السنة في مصر من 1 إلى 15 ديسمبر 2026",
         "date": "2026-11-30",
         "url": "https://www.wowdeals.me/ar/blog/kheir-zaman-year-end-savings-egypt-december-2026-7394",
-        "summary": "المقال يعرض أصناف العرض وفترته ويجمع الصفحات في مقال واحد. وهو تجميع لكتالوج السلسلة، ولذلك رابطنا صفحة عروض خير زمان نفسها في الأعلى."
+        "summary": "المقال يعرض أصناف العرض وفترته ويجمع الصفحات في مقال واحد. وهو تجميع لكتالوج السلسلة، ولذلك رابطنا صفحة عروض خير زمان نفسها في الأعلى.",
+        "image": {
+          "file": "assets/news/coupon-kheir-zaman.jpg",
+          "alt": "أرفف خير زمان داخل العرض",
+          "credit": "WoWDeals",
+          "source_url": "https://www.wowdeals.me/ar/blog/kheir-zaman-year-end-savings-egypt-december-2026-7394"
+        }
       }
     ]
   },
@@ -7011,7 +7059,13 @@
         "headline": "عروض هايبر بنده مصر: التوفير غير من ٢ إلى ١٥ ديسمبر ٢٠٢٦",
         "date": "2026-12-01",
         "url": "https://www.wowdeals.me/ar/blog/hyper-panda-super-saver-offers-egypt-2-15-december-2026-7043",
-        "summary": "المقال ينشر أصناف العرض وفترته بالأرقام العربية. وهو المصدر الوحيد المتاح للكتالوج، لأن هايبر بنده لا تنشر صفحة عروض مصرية على موقعها."
+        "summary": "المقال ينشر أصناف العرض وفترته بالأرقام العربية. وهو المصدر الوحيد المتاح للكتالوج، لأن هايبر بنده لا تنشر صفحة عروض مصرية على موقعها.",
+        "image": {
+          "file": "assets/news/coupon-hyper-panda.jpg",
+          "alt": "أرفف هايبر بنده داخل عرض التوفير",
+          "credit": "WoWDeals",
+          "source_url": "https://www.wowdeals.me/ar/blog/hyper-panda-super-saver-offers-egypt-2-15-december-2026-7043"
+        }
       }
     ]
   },
@@ -8955,7 +9009,13 @@
         "headline": "«يانغو بلاي» تطلق «ياسمينة» في مصر.. مساعد ذكي يتحدث العربية ويفهم الثقافة المحلية",
         "date": "2026-12-01",
         "url": "https://ictbusiness.org/%d9%8a%d8%a7%d9%86%d8%ba%d9%88-%d8%a8%d9%84%d8%a7%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86%d8%a9-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d9%85%d8%b3%d8%a7/",
-        "summary": "الخبر يعلن الإطلاق في مصر ويصف المساعد بأنه يفهم الثقافة المحلية، ويعرض الإمكانات التي أعلنتها الشركة: تذكيرات ووصفات وقصص أطفال ومواقيت صلاة. ولم ينشر أسعار الجهازين، ولذلك لم نضع سعراً في المادة."
+        "summary": "الخبر يعلن الإطلاق في مصر ويصف المساعد بأنه يفهم الثقافة المحلية، ويعرض الإمكانات التي أعلنتها الشركة: تذكيرات ووصفات وقصص أطفال ومواقيت صلاة. ولم ينشر أسعار الجهازين، ولذلك لم نضع سعراً في المادة.",
+        "image": {
+          "file": "assets/news/product-yasmine-yango.jpg",
+          "alt": "جهاز ياسمينة الصوتي من يانغو بلاي",
+          "credit": "ICT Business",
+          "source_url": "https://ictbusiness.org/%d9%8a%d8%a7%d9%86%d8%ba%d9%88-%d8%a8%d9%84%d8%a7%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86%d8%a9-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d9%85%d8%b3%d8%a7/"
+        }
       }
     ]
   },
@@ -9600,7 +9660,13 @@
         "headline": "Celebrating the Opening of Its New Store at Tanta Mall, HUAWEI Offers Exclusive Discounts on a Wide Range of Smart Devices",
         "date": "2026-11-27",
         "url": "https://en.arqam.news/601247/",
-        "summary": "الخبر ينشر قائمة أسعار الافتتاح بالأرقام قبل الخصم وبعده لعدد من الأجهزة: تابلت وساعات وسماعات وهواتف. وهو المصدر الوحيد للأرقام، إذ لا صفحة رسمية للفرع على موقع هواوي مصر."
+        "summary": "الخبر ينشر قائمة أسعار الافتتاح بالأرقام قبل الخصم وبعده لعدد من الأجهزة: تابلت وساعات وسماعات وهواتف. وهو المصدر الوحيد للأرقام، إذ لا صفحة رسمية للفرع على موقع هواوي مصر.",
+        "image": {
+          "file": "assets/news/shop-huawei-tanta.jpg",
+          "alt": "افتتاح متجر هواوي في مول طنطا",
+          "credit": "Arqam Magazine",
+          "source_url": "https://en.arqam.news/601247/"
+        }
       }
     ]
   }

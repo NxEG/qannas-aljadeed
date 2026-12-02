@@ -81,7 +81,13 @@ for it in items:
 from hashlib import sha256
 from PIL import Image as PILImage
 
-IMG_KINDS = {"photo", "screenshot", "graphic", "typographic"}
+# The owner's image standard: only four kinds may appear. Anything that is a
+# stock photo or stock illustration of a concept is banned outright.
+IMG_KINDS = {"source", "screenshot", "chart", "typographic"}
+STOCK_TERMS = ["stock", "shutterstock", "istock", "getty", "alamy", "dreamstime",
+               "depositphotos", "freepik", "unsplash", "pexels", "pixabay",
+               "adobe stock", "stockphoto", "stock photo", "stock image",
+               "رويترز/صور", "صورة تعبيرية", "صور تعبيرية", "ستوك"]
 IMG_MAX_BYTES = 400 * 1024
 IMG_MIN_BYTES = 12 * 1024
 BANNED_IMG_TERMS = ["عاري", "عري", "إباحي", "اباحي", "جنسي", "مثيرة جنسيا", "nude", "nudity",
@@ -114,6 +120,15 @@ for it in items:
             hit = bad in blob
         if hit:
             errors.append(f"{ref}: image rejected by the indecency rule (term '{bad}')")
+    for bad in STOCK_TERMS:
+        if bad in blob:
+            errors.append(f"{ref}: image rejected by the no-stock rule (term '{bad}')")
+    if kind == "chart":
+        # a chart is ours only if we drew it and it names the reading it came from
+        if "قناص الجديد" not in (img.get("credit") or ""):
+            errors.append(f"{ref}: chart image must credit our own drawing in the credit line")
+        if "رسم أصلي" not in (img.get("license") or ""):
+            errors.append(f"{ref}: chart image license must record that we drew it")
     if kind == "typographic":
         if not (img.get("fallback_reason") or "").strip():
             errors.append(f"{ref}: typographic cover without a recorded fallback reason")

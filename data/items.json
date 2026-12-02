@@ -93,14 +93,14 @@
     "published": "2026-12-02",
     "status": "موثق",
     "image": {
-      "kind": "graphic",
-      "src_url": "https://www.almasraf.news/gold-page-images/egypt/gold-prices-egypt-d38a80d5812a3c89.png",
+      "kind": "chart",
+      "src_url": "https://www.almasraf.news/gold_prices/egypt/",
       "referer": "https://www.almasraf.news/gold_prices/egypt/",
       "source_page": "https://www.almasraf.news/gold_prices/egypt/",
-      "source_name": "المصرف نيوز",
-      "credit": "صورة: المصرف نيوز",
-      "license": "رسم منشور على صفحة المصدر، مستخدم مع الإسناد",
-      "alt": "رسم تعريفي من المصرف نيوز لأسعار الذهب في مصر: سبائك ذهبية وقطع نقدية ومخطط سعري",
+      "source_name": "المصرف نيوز — أسعار الذهب في مصر",
+      "credit": "رسم: قناص الجديد — أرقام من المصرف نيوز",
+      "license": "رسم أصلي أنشأناه من الأرقام المنشورة في المادة نفسها",
+      "alt": "رسم بياني بأعمدة لعيارات الذهب في مصر: عيار 24 عند 6,370.52 وعيار 21 عند 5,574.21 وعيار 18 عند 4,777.89 وعيار 14 عند 3,716.14 جنيه للجرام",
       "crop": "asis",
       "file": "assets/img/gold-prices-2026-12-02.jpg"
     }
@@ -180,14 +180,14 @@
     "published": "2026-12-02",
     "status": "موثق",
     "image": {
-      "kind": "photo",
-      "src_url": "https://img.youm7.com/xlarge/202610080728402840_420.jpg",
+      "kind": "chart",
+      "src_url": "https://www.youm7.com/story/2026/12/2/x/7639686",
       "referer": "https://www.youm7.com/",
       "source_page": "https://www.youm7.com/story/2026/12/2/x/7639686",
-      "source_name": "اليوم السابع",
-      "credit": "صورة: اليوم السابع",
-      "license": "صورة من المصدر، مستخدمة مع الإسناد",
-      "alt": "يد تمسك حزمة من أوراق الدولار الأمريكي فئة المئة",
+      "source_name": "اليوم السابع — سعر الدولار في البنوك",
+      "credit": "رسم: قناص الجديد — أرقام من اليوم السابع",
+      "license": "رسم أصلي أنشأناه من الأرقام المنشورة في المادة نفسها",
+      "alt": "رسم بياني بأعمدة لسعر شراء الدولار في أربعة بنوك مصرية: المركزي 53.94 والأهلي 53.97 وبنك مصر 53.97 وبنك القاهرة 53.98 جنيه",
       "crop": "cover",
       "file": "assets/img/dollar-price-2026-12-02.jpg"
     }
@@ -281,14 +281,14 @@
     "published": "2026-12-02",
     "status": "موثق",
     "image": {
-      "kind": "photo",
-      "src_url": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/02/2145219.webp",
+      "kind": "chart",
+      "src_url": "https://www.almasryalyoum.com/news/details/4426223",
       "referer": "https://www.almasryalyoum.com/",
       "source_page": "https://www.almasryalyoum.com/news/details/4426223",
-      "source_name": "المصري اليوم",
-      "credit": "صورة: المصري اليوم",
-      "license": "صورة من المصدر، مستخدمة مع الإسناد",
-      "alt": "مضخات بنزين وسولار بألوان مختلفة ومسدس تعبئة أخضر وأسطوانتا غاز أمام محطة وقود",
+      "source_name": "المصري اليوم — أسعار البنزين والسولار",
+      "credit": "رسم: قناص الجديد — أرقام من المصري اليوم",
+      "license": "رسم أصلي أنشأناه من الأرقام المنشورة في المادة نفسها",
+      "alt": "رسم بياني بأعمدة لأسعار الوقود في مصر: بنزين 95 بـ24 جنيهاً و92 بـ22.25 و80 بـ20.75 والسولار والكيروسين بـ20.50 جنيه لكل لتر",
       "crop": "cover",
       "file": "assets/img/fuel-prices-2026-12-02.jpg"
     }
@@ -478,7 +478,7 @@
     "published": "2026-12-02",
     "status": "موثق",
     "image": {
-      "kind": "photo",
+      "kind": "source",
       "src_url": "https://www.androidauthority.com/wp-content/uploads/2026/12/omnitext-android-app-2.jpg",
       "referer": "https://www.androidauthority.com/",
       "source_page": "https://www.androidauthority.com/best-new-android-apps-games-december-2026-3741700/",
@@ -589,7 +589,7 @@
       }
     ],
     "image": {
-      "kind": "photo",
+      "kind": "source",
       "src_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3296060/f2b9121af8dc60bf47aa02092798081fa26ff034/ss_f2b9121af8dc60bf47aa02092798081fa26ff034.1920x1080.jpg?t=1794957620",
       "referer": "https://store.steampowered.com/",
       "source_page": "https://store.steampowered.com/app/3296060/",
@@ -689,7 +689,7 @@
     "published": "2026-12-02",
     "status": "موثق",
     "image": {
-      "kind": "photo",
+      "kind": "source",
       "src_url": "https://media.cnn.com/api/v1/images/stellar/prod/349078.jpg?c=16x9&q=w_1600,c_fill",
       "referer": "https://arabic.cnn.com/",
       "source_page": "https://arabic.cnn.com/entertainment/article/2026/11/05/lebanon-elissa-releases-her-14th-album-alissar",
@@ -783,7 +783,7 @@
     "published": "2026-12-02",
     "status": "موثق",
     "image": {
-      "kind": "photo",
+      "kind": "source",
       "src_url": "https://images.euronews.com/articles/stories/10/00/99/57/1200x675_cmsv2_9ed2b790-a237-5436-b09d-a290803e5436-10009957.jpg",
       "referer": "https://arabic.euronews.com/",
       "source_page": "https://arabic.euronews.com/2026/11/26/discovery-of-a-biological-pathway-that-enables-muscles-to-absorb-glucose-without-insulin",
@@ -887,7 +887,7 @@
     "published": "2026-12-02",
     "status": "موثق",
     "image": {
-      "kind": "photo",
+      "kind": "source",
       "src_url": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/11/26/2134244.webp",
       "referer": "https://www.almasryalyoum.com/",
       "source_page": "https://www.almasryalyoum.com/news/details/4420882",
@@ -980,7 +980,7 @@
     "published": "2026-12-02",
     "status": "موثق",
     "image": {
-      "kind": "photo",
+      "kind": "source",
       "src_url": "https://cdn.wowdeals.me/uploads/images/articles/carrefour-egypt-buy-more-save-more-offers-2-12-december-2026-7364/870x400/image.jpg",
       "referer": "https://www.wowdeals.me/",
       "source_page": "https://www.wowdeals.me/blog/carrefour-egypt-buy-more-save-more-offers-2-12-december-2026-7364",
@@ -1079,7 +1079,7 @@
     "published": "2026-12-02",
     "status": "موثق",
     "image": {
-      "kind": "graphic",
+      "kind": "source",
       "src_url": "https://cdn.fintechgate.net/UploadCache/libfiles/7/5/800x450o/431.webp",
       "referer": "https://www.fintechgate.net/",
       "source_page": "https://www.fintechgate.net/258936",
@@ -1282,7 +1282,7 @@
     "published": "2026-12-02",
     "status": "موثق",
     "image": {
-      "kind": "graphic",
+      "kind": "source",
       "src_url": "https://virlo.ai/og/pages/category/instagram-trends-v1.jpg",
       "referer": "https://virlo.ai/instagram-trends",
       "source_page": "https://virlo.ai/instagram-trends",
@@ -1373,7 +1373,7 @@
     "published": "2026-12-02",
     "status": "موثق",
     "image": {
-      "kind": "photo",
+      "kind": "source",
       "src_url": "https://haqjqurmoxbbctfutwhr.supabase.co/storage/v1/object/public/thumbnails/4d60889c5e027f2d835e69a5ff9dc5933f30438a659fdee930c8350ab58f2786.jpg",
       "referer": "https://virlo.ai/instagram-trends",
       "source_page": "https://virlo.ai/instagram-trends",
@@ -1479,7 +1479,7 @@
     "published": "2026-12-02",
     "status": "موثق",
     "image": {
-      "kind": "graphic",
+      "kind": "source",
       "src_url": "https://www.billboard.com/wp-content/uploads/2026/11/gta-6-score-cover-billboard-1800.jpg",
       "referer": "https://www.billboard.com/",
       "source_page": "https://www.billboard.com/lists/new-albums-2026-calendar-new-music-releases-this-year/",

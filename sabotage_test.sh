@@ -143,8 +143,9 @@ run_case "19 credit line stripped from a card" bash -c \
 import re
 p='site/index.html'
 s=open(p,encoding='utf-8').read()
-s=s.replace('<span class=\"credit\">صورة: المصرف نيوز</span>','',1)
-open(p,'w',encoding='utf-8').write(s)
+s2=re.sub(r'<span class=\"credit\">[^<]*</span>','',s,count=1)
+assert s2!=s, 'no credit line found to strip'
+open(p,'w',encoding='utf-8').write(s2)
 PY"
 
 run_case "20 og:image points at another item" bash -c \
@@ -161,10 +162,31 @@ run_case "21 card alt text no longer matches the item" bash -c \
 import re
 p='site/index.html'
 s=open(p,encoding='utf-8').read()
-s=s.replace('alt=\"رسم تعريفي من المصرف نيوز','alt=\"صورة عامة عن الذهب',1)
-open(p,'w',encoding='utf-8').write(s)
+s2=re.sub(r'alt=\"[^\"]{25,}\"','alt=\"صورة عامة لا تصف المادة ولا صورتها الحقيقية\"',s,count=1)
+assert s2!=s, 'no card alt found to change'
+open(p,'w',encoding='utf-8').write(s2)
 PY"
 
 echo
 echo "caught $pass of $((pass+fail))"
+[ "$fail" -eq 0 ]
+
+# ---- image standard (three kinds only, no stock) -------------------------
+mut () { python3 - "$@" <<'PY'
+import json,sys
+p='data/items.json'; d=json.load(open(p,encoding='utf-8'))
+which=sys.argv[1]
+tgt=[i for i in d if i['slug']=='gold-prices-2026-12-02'][0]
+if which=='kind-photo': tgt['image']['kind']='photo'
+if which=='stock-credit': tgt['image']['credit']='صورة ستوك من Shutterstock'
+if which=='chart-no-credit': tgt['image']['credit']='صورة: المصرف نيوز'
+if which=='chart-no-license': tgt['image']['license']='صورة من المصدر'
+json.dump(d,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=2)
+PY
+}
+run_case "image kind is a stock photo kind" mut kind-photo
+run_case "image credit admits a stock library" mut stock-credit
+run_case "our chart loses its own credit" mut chart-no-credit
+run_case "our chart loses its original-drawing license" mut chart-no-license
+printf '\nTOTAL: %d caught, %d missed\n' "$pass" "$fail"
 [ "$fail" -eq 0 ]

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اتجاه 3 — حديث داكن | قناص الجديد</title>
+<style>
+@import url("../fonts/Cairo.css");
+@import url("../fonts/IBM_Plex_Sans_Arabic.css");
+:root{
+  --bg:#0d1210; --surface:#151c18; --ink:#f1efe9; --muted:#9fa8a1;
+  --accent:#45d99b; --accent2:#f2b45c; --border:#26302b;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;font-size:16px;line-height:1.75}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* header: translucent dark, emerald accent only */
+.topbar{position:sticky;top:0;z-index:5;background:rgba(13,18,16,.86);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--border)}
+.topbar .wrap{display:flex;align-items:center;gap:24px;padding:13px 24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.06rem}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(69,217,155,.14)}
+.topbar nav{display:flex;gap:20px;font-size:.84rem;color:var(--muted)}
+.topbar nav a:hover{color:var(--ink)}
+.live{margin-inline-start:auto;display:inline-flex;align-items:center;gap:7px;font-size:.72rem;color:var(--accent);
+  border:1px solid rgba(69,217,155,.3);border-radius:999px;padding:5px 11px}
+.live i{width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block}
+
+/* hero: leads with the newest item, glass edge over the image */
+.hero{padding:26px 0 0}
+.hero-card{position:relative;border:1px solid var(--border);border-radius:18px;overflow:hidden;
+  background:var(--surface);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.hero-card .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.26}
+.hero-card .scrim{position:absolute;inset:0;background:linear-gradient(270deg,rgba(13,18,16,.97) 38%,rgba(13,18,16,.72) 66%,rgba(13,18,16,.32) 100%)}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:26px;padding:34px 34px 30px;align-items:end}
+.chip{display:inline-flex;align-items:center;gap:7px;background:rgba(69,217,155,.12);color:var(--accent);
+  border:1px solid rgba(69,217,155,.28);font-size:.72rem;padding:5px 11px;border-radius:999px}
+.hero h1{font-family:Cairo,sans-serif;font-weight:900;font-size:2.5rem;line-height:1.32;margin:15px 0 10px;letter-spacing:-.01em}
+.hero p.stand{font-size:.98rem;color:#c9cfc9;margin:0 0 18px;max-width:52ch}
+.hero-actions{display:flex;gap:10px;align-items:center}
+.cta{background:var(--accent);color:#08120d;font-weight:700;font-size:.88rem;padding:11px 19px;border-radius:11px}
+.ghost{border:1px solid var(--border);color:var(--muted);font-size:.84rem;padding:11px 16px;border-radius:11px}
+.tiles{display:grid;gap:10px}
+.tile{background:rgba(21,28,24,.72);border:1px solid var(--border);border-radius:13px;padding:12px 14px;backdrop-filter:blur(6px)}
+.tile .k{font-size:.7rem;color:var(--muted)}
+.tile .v{font-family:Cairo,sans-serif;font-weight:700;font-size:1.3rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.tile .v small{font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:400;font-size:.7rem;color:var(--muted);margin-inline-start:4px}
+.tile .d{font-size:.7rem;color:var(--accent2)}
+
+/* filters */
+.filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:26px 0 10px}
+.filters input{flex:1 1 300px;padding:11px 14px;border:1px solid var(--border);border-radius:11px;
+  background:var(--surface);color:var(--ink);font:inherit;font-size:.9rem}
+.filters select{padding:11px 12px;border:1px solid var(--border);border-radius:11px;background:var(--surface);
+  color:var(--muted);font:inherit;font-size:.84rem}
+.filters .count{margin-inline-start:auto;font-size:.78rem;color:var(--muted)}
+
+/* cards: elevation + glass edges, category as accent text */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:16px 0 48px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.card .media{position:relative;display:block;margin:8px 8px 0;border-radius:11px;overflow:hidden}
+.card .media img{width:100%;display:block;aspect-ratio:1200/630;object-fit:cover}
+.card .credit{position:absolute;inset-inline-start:7px;bottom:7px;background:rgba(8,14,11,.78);color:#dfe6e0;
+  font-size:.62rem;padding:2px 7px;border-radius:999px;max-width:calc(100% - 14px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .body{padding:12px 15px 16px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card .meta{display:flex;justify-content:space-between;font-size:.69rem}
+.card .cat{color:var(--accent);font-weight:600}
+.card .date{color:var(--muted);font-variant-numeric:tabular-nums}
+.card h3{font-family:Cairo,sans-serif;font-weight:700;font-size:1.02rem;line-height:1.55;margin:0}
+.card .excerpt{font-size:.82rem;color:#a9b2ac;margin:0;flex:1}
+.card .more{font-size:.78rem;font-weight:600;color:var(--accent2)}
+
+/* footer: darker ground, emerald hairline */
+footer{background:#080c0a;border-top:1px solid rgba(69,217,155,.22)}
+footer .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px;padding:38px 24px 22px}
+footer h4{font-family:Cairo,sans-serif;font-size:.98rem;margin:0 0 10px;color:var(--ink)}
+footer p{margin:0;font-size:.83rem;color:var(--muted);max-width:44ch;line-height:1.85}
+footer ul{list-style:none;margin:0;padding:0;font-size:.83rem;color:var(--muted)}
+footer li{padding:4px 0}
+footer .fine{border-top:1px solid var(--border);padding:13px 24px 26px;font-size:.73rem;color:#6f7a73;
+  display:flex;justify-content:space-between;max-width:1180px;margin:0 auto}
+
+@media (max-width:860px){
+  .wrap{padding:0 16px}
+  .topbar .wrap{padding:11px 16px;gap:12px}
+  .topbar nav{display:none}
+  .brand{font-size:.98rem}
+  .hero{padding:16px 0 0}
+  .hero-inner{grid-template-columns:1fr;padding:22px 18px 20px;gap:18px}
+  .hero h1{font-size:1.62rem;line-height:1.44}
+  .hero p.stand{font-size:.9rem}
+  .tiles{grid-template-columns:1fr 1fr}
+  .tile:first-child{grid-column:1/-1}
+  .filters{padding:18px 0 8px}
+  .filters input{flex:1 1 100%}
+  .grid{grid-template-columns:1fr;gap:16px;padding:12px 0 34px}
+  footer .wrap{grid-template-columns:1fr;gap:20px;padding:26px 16px 16px}
+  footer .fine{flex-direction:column;gap:6px;padding:12px 16px 22px}
+}
+</style></head><body>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="#"><span class="dot"></span>قناص الجديد</a>
+  <nav><a href="#">الرئيسية</a><a href="#">كل الأقسام</a><a href="#">أسعار اليوم</a><a href="#">تريندات ريلز</a><a href="#">كوبونات وعروض</a></nav>
+  <span class="live"><i></i> محدّث الآن</span>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div class="hero-card">
+    <img class="bg" src="../../assets/img/gold-prices-2026-12-02.jpg" alt="">
+    <div class="scrim"></div>
+    <div class="hero-inner">
+      <div>
+        <span class="chip"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i> أحدث مادة · أسعار اليوم</span>
+        <h1>سعر الذهب اليوم في مصر: عيار 21 عند 5,574 جنيهاً</h1>
+        <p class="stand">تراجع في سوق الذهب المصري صباح اليوم: جرام عيار 21 عند 5,574 جنيهاً بانخفاض 89.84 جنيهاً عن الأمس (-1.59%)، وعيار 24 عند 6,370 جنيهاً. الأرق…</p>
+        <div class="hero-actions"><a class="cta" href="#">التفاصيل</a><a class="ghost" href="#">كل مواد أسعار اليوم</a></div>
+      </div>
+      <div class="tiles">
+        <div class="tile"><div class="k">عيار 21</div><div class="v">5,574<small>جنيه/جرام</small></div><div class="d">-89.84 (-1.59%)</div></div>
+        <div class="tile"><div class="k">الدولار · المركزي</div><div class="v">53.94<small>جنيه</small></div><div class="d">مستقر</div></div>
+        <div class="tile"><div class="k">بنزين 92</div><div class="v">22.25<small>جنيه/لتر</small></div><div class="d">بلا تغيير</div></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+<div class="wrap">
+  <div class="filters">
+    <input placeholder="ابحث في كل الجديد… (مثال: ذهب، كارفور، ريلز)">
+    <select><option>كل الأقسام</option></select>
+    <select><option>كل الأنواع</option></select>
+    <select><option>كل التواريخ</option></select>
+    <span class="count">15 نتيجة</span>
+  </div>
+  <div class="grid">
+<article class="card">
+  <a class="media" href="#"><img src="../../assets/img/gold-prices-2026-12-02.jpg" alt="رسم تعريفي من المصرف نيوز لأسعار الذهب في مصر: سبائك ذهبية وقطع نقدية ومخطط سعري"><span class="credit">صورة: المصرف نيوز</span></a>
+  <div class="body">
+    <div class="meta"><span class="cat">أسعار اليوم: ذهب ومعادن وعملات</span><span class="date">2 ديسمبر</span></div>
+    <h3><a href="#">سعر الذهب اليوم في مصر: عيار 21 عند 5,574 جنيهاً</a></h3>
+    <p class="excerpt">تراجع في سوق الذهب المصري صباح اليوم: جرام عيار 21 عند 5,574 جنيهاً بانخفاض 89.84 جنيهاً عن الأمس (-1.59%)، وعيار 24…</p>
+    <a class="more" href="#">التفاصيل</a>
+  </div>
+</article>
+<article class="card">
+  <a class="media" href="#"><img src="../../assets/img/dollar-price-2026-12-02.jpg" alt="يد تمسك حزمة من أوراق الدولار الأمريكي فئة المئة"><span class="credit">صورة: اليوم السابع</span></a>
+  <div class="body">
+    <div class="meta"><span class="cat">أسعار اليوم: ذهب ومعادن وعملات</span><span class="date">2 ديسمبر</span></div>
+    <h3><a href="#">سعر الدولار اليوم في البنوك المصرية: استقرار قرب 54 جنيهاً</a></h3>
+    <p class="excerpt">لا جديد في سعر الصرف صباح اليوم: الدولار مستقر عند 53.94 جنيه للشراء في البنك المركزي، وقرب 53.97 جنيه في البنك الأه…</p>
+    <a class="more" href="#">التفاصيل</a>
+  </div>
+</article>
+<article class="card">
+  <a class="media" href="#"><img src="../../assets/img/fuel-prices-2026-12-02.jpg" alt="مضخات بنزين وسولار بألوان مختلفة ومسدس تعبئة أخضر وأسطوانتا غاز أمام محطة وقود"><span class="credit">صورة: المصري اليوم</span></a>
+  <div class="body">
+    <div class="meta"><span class="cat">أسعار اليوم: سلع وخدمات ومنتجات</span><span class="date">2 ديسمبر</span></div>
+    <h3><a href="#">أسعار البنزين والسولار اليوم: استقرار كامل بعد قرار لجنة التسعير</a></h3>
+    <p class="excerpt">لا تغيير في محطات الوقود اليوم: لجنة التسعير التلقائي أبقت الأسعار عند مستويات آخر مراجعة، وبنزين 92 مستقر عند 22.25…</p>
+    <a class="more" href="#">التفاصيل</a>
+  </div>
+</article>
+<article class="card">
+  <a class="media" href="#"><img src="../../assets/img/cursor-becomes-grok-build.jpg" alt="لقطة من صفحة Grok Build الرسمية بعنوان «Build your AI software factory» ولوحة أدوات أسفلها"><span class="credit">لقطة شاشة: قناص الجديد من صفحة المنتج الرسمية</span></a>
+  <div class="body">
+    <div class="meta"><span class="cat">أدوات وتطبيقات الذكاء الاصطناعي</span><span class="date">30 ديسمبر</span></div>
+    <h3><a href="#">كرسر يتحول إلى «Grok Build»: الاسم الجديد وما تغيّر للمستخدمين</a></h3>
+    <p class="excerpt">اسم جديد على خريطة أدوات البرمجة: «كرسر» أصبح «Grok Build» بعد استحواذ سبيس إكس في أغسطس. البيئة والوكلاء والنماذج ت…</p>
+    <a class="more" href="#">التفاصيل</a>
+  </div>
+</article>
+<article class="card">
+  <a class="media" href="#"><img src="../../assets/img/omnitext-android-app.jpg" alt="لقطة من تطبيق Omnitext تعرض جدول بيانات بأعمدة وصفوف وأزرار إضافة صفوف وأعمدة"><span class="credit">لقطة من التطبيق: Android Authority</span></a>
+  <div class="body">
+    <div class="meta"><span class="cat">تطبيقات الموبايل</span><span class="date">1 ديسمبر</span></div>
+    <h3><a href="#">Omnitext: تطبيق أندرويد مجاني مفتوح المصدر يعدل المستندات والجداول دون حسابات كبرى</a></h3>
+    <p class="excerpt">ظهر ضمن اختيارات ديسمبر لأفضل تطبيقات أندرويد الجديدة: Omnitext يفتح ملفات المكتب والجداول وPDF ويعدلها، مع مشاركة ت…</p>
+    <a class="more" href="#">التفاصيل</a>
+  </div>
+</article>
+<article class="card">
+  <a class="media" href="#"><img src="../../assets/img/escape-academy-2-back-2-school.jpg" alt="مشهد من داخل Escape Academy 2: مطبخ بمقاعد وطاولات ورفوف في غرفة ألغاز"><span class="credit">صورة: Coin Crew Games — Steam</span></a>
+  <div class="body">
+    <div class="meta"><span class="cat">ألعاب</span><span class="date">5 ديسمبر</span></div>
+    <h3><a href="#">Escape Academy 2: Back 2 School — الجزء الثاني من لعبة الغرف والألغاز صدر في نوفمبر</a></h3>
+    <p class="excerpt">ضمن أبرز إصدارات ألعاب نوفمبر: الجزء الثاني من سلسلة ألغاز الهروب من الغرف Escape Academy، بعنوان Back 2 School، من …</p>
+    <a class="more" href="#">التفاصيل</a>
+  </div>
+</article>
+  </div>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div><h4>قناص الجديد</h4><p>رصد يومي لكل جديد يستحق الذكر: أدوات وتطبيقات، ألعاب، موسيقى، أسعار اليوم، عروض، واكتشافات طبية — بمحتوى عربي أصيل ومصادر موثّقة.</p></div>
+    <div><h4>الأقسام</h4><ul><li>أسعار اليوم</li><li>تريندات ريلز</li><li>كوبونات وعروض</li><li>أدوات الذكاء الاصطناعي</li><li>ألعاب</li></ul></div>
+    <div><h4>المزيد</h4><ul><li>محلات ومولات</li><li>أماكن جديدة</li><li>أفكار بدون وجه</li><li>موسيقى عربية</li></ul></div>
+  </div>
+  <div class="fine"><span>© 2026 قناص الجديد — كل الروابط الداخلية نسبية والمصادر منسوبة لأصحابها.</span><span>آخر تحديث: 2 ديسمبر 2026</span></div>
+</footer>
+</body></html>

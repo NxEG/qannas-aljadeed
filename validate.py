@@ -92,6 +92,7 @@ for it in items:
             if not str(v.get("k") or "").strip() or not str(v.get("v") or "").strip():
                 errors.append(f"{ref}: added-value row with an empty side")
         errors.extend(primary_gate.check_value(it, ref))
+        errors.extend(primary_gate.check_news(it, ref))
     if it.get("status") == "جزئي":
         cl = it.get("claims") or []
         if not cl:

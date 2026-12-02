@@ -135,6 +135,50 @@ def check_link(url, entry, ref):
     return errs
 
 
+def check_news(it, ref):
+    """News section: real entries or an honest note, credited images, and no
+    outlet that also sits in primary."""
+    errs = []
+    nl = it.get("news") or []
+    note = str(it.get("news_note") or "").strip()
+    if not isinstance(nl, list):
+        return [f"{ref}: news must be a list"]
+    if not nl:
+        if len(note) < 20:
+            errs.append(f"{ref}: empty news section without an explanatory news_note")
+        return errs
+    if note:
+        errs.append(f"{ref}: has both news items and a news_note")
+    def norm_url(u):
+        u = str(u or "").split("#")[0].rstrip("/")
+        return u[4:] if u.startswith("www.") else u
+    prim_urls = {norm_url(e.get("url")) for e in (it.get("primary") or [])}
+    for i, n in enumerate(nl):
+        n = n or {}
+        for k in ("outlet", "headline", "url", "date", "summary"):
+            if not str(n.get(k) or "").strip():
+                errs.append(f"{ref}: news[{i}] missing {k}")
+        if len(str(n.get("summary") or "").strip()) < 40:
+            errs.append(f"{ref}: news[{i}] summary too short")
+        # The same page may not sit in primary and in the news section at once.
+        # The same publisher on a different page is allowed: a vendor's own
+        # product page is the object, and its own announcement is coverage.
+        nu = norm_url(n.get("url"))
+        if nu and any(nu == pu or nu.split("?")[0] == pu.split("?")[0] for pu in prim_urls if pu):
+            errs.append(f"{ref}: news[{i}] is the same page as a primary link ({nu})")
+        im = n.get("image") or {}
+        if im:
+            for k in ("file", "source_url", "credit", "alt"):
+                if not str(im.get(k) or "").strip():
+                    errs.append(f"{ref}: news[{i}] image missing {k}")
+            credit = _norm(im.get("credit"))
+            outlet_tokens = [t for t in _norm(n.get("outlet")).split() if len(t) >= 4]
+            if credit and outlet_tokens and not any(t in credit for t in outlet_tokens):
+                errs.append(f"{ref}: news[{i}] image credit does not name the card's outlet "
+                            f"({n.get('outlet')}): {im.get('credit')!r}")
+    return errs
+
+
 def _norm(s):
     s = re.sub(r"[\u064B-\u0652]", "", str(s or ""))
     s = re.sub(r"[^\w\u0600-\u06FF ]+", " ", s)

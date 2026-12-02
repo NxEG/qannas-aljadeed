@@ -30,7 +30,7 @@ def prefix(depth): return "../" * depth
 def head(title, desc, depth, canonical_path, extra_head="", og_image=None, og_type="website", base_href=""):
     p = prefix(depth)
     canonical = BASE + canonical_path
-    og_img = og_image or (BASE + "/assets/thumbs/" + (items[0]["slug"] if items else "") + ".png")
+    og_img = og_image or (BASE + "/" + (items[0]["image"]["file"] if items else "assets/img/cover.jpg"))
     return f"""<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -78,7 +78,7 @@ def footer(depth):
     return f"""<footer class="site-footer"><div class="wrap">
 <div class="cols">
 <div><h4>{SITE_NAME}</h4><p>{esc(SITE_DESC)}</p>
-<p style="margin-top:10px">نكتب محتوانا بأنفسنا، نوثق مصادرنا، ونلتزم بمحتوى نظيف: بلا صور أشخاص، وبلا محتوى مخالف.</p></div>
+<p style="margin-top:10px">نكتب محتوانا بأنفسنا ونوثّق مصادرنا. ونستبعد من الصور والمحتوى: العُري أو الإيحاء الجنسي، ورموز الأديان الأخرى، والقمار، والتمويل بالفوائد أو التداول بالهامش.</p></div>
 <div><h4>الأقسام</h4><ul>{cols}</ul></div>
 <div><h4>المزيد</h4><ul>{cols2}</ul></div>
 </div>
@@ -93,7 +93,7 @@ def badges(it):
 def card(it, depth):
     p = prefix(depth)
     return f"""<article class="card">
-<a href="{p}item/{it['slug']}/"><img class="thumb" loading="lazy" src="{p}assets/thumbs/{it['slug']}.png" alt="{esc(it['title'])}" width="1200" height="630"></a>
+<figure class="card-media"><a href="{p}item/{it['slug']}/"><img class="thumb" loading="lazy" src="{p}{it['image']['file']}" alt="{esc(it['image']['alt'])}" width="1200" height="630"></a><span class="credit">{esc(it['image']['credit'])}</span></figure>
 <div class="pad">
 <div class="badges">{badges(it)}</div>
 <h3><a href="{p}item/{it['slug']}/">{esc(it['title'])}</a></h3>
@@ -102,7 +102,9 @@ def card(it, depth):
 </div></article>"""
 
 def data_script():
-    lite = [{k: it[k] for k in ("slug","title","excerpt","category","subcategory","kind","date","color","catname","tags")} | {"event_date": it.get("event_date") or it["date"]} for it in items]
+    lite = [{k: it[k] for k in ("slug","title","excerpt","category","subcategory","kind","date","color","catname","tags")}
+            | {"event_date": it.get("event_date") or it["date"],
+               "image": {"file": it["image"]["file"], "alt": it["image"]["alt"], "credit": it["image"]["credit"]}} for it in items]
     return '<script>window.QANNAS_ITEMS = ' + json.dumps(lite, ensure_ascii=False) + ';</script>'
 
 def filters_html(depth, in_category=False, floating=False):
@@ -159,7 +161,8 @@ def reset_out():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT, exist_ok=True)
-    shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"), dirs_exist_ok=True)
+    shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"), dirs_exist_ok=True,
+                    ignore=shutil.ignore_patterns("img-src"))
 
 # ---------- home ----------
 def build_home():
@@ -292,7 +295,7 @@ def build_item(it):
             if x["slug"] != it["slug"] and x not in related:
                 related.append(x)
     rel_html = "".join(card(x, 2) for x in related)
-    og_img = f"{BASE}/assets/thumbs/{it['slug']}.png"
+    og_img = f"{BASE}/{it['image']['file']}"
     ld_article = {"@context": "https://schema.org", "@type": "Article",
                   "headline": it["title"], "description": it["seo_desc"],
                   "image": og_img, "inLanguage": "ar",
@@ -310,7 +313,7 @@ def build_item(it):
 <div class="meta-row"><span class="badge cat" style="--c:{it["color"]}">{esc(it["catname"])}</span><span class="badge kind">{esc(it["kind"])}</span><span class="badge date">نُشر: {ar_date(it.get('published', it['date']))}</span>{('<span class="badge date">تاريخ الحدث: ' + ar_date(it['event_date']) + '</span>') if it.get('event_date') and it['event_date'] != it.get('published', it['date']) else ''}{'<span class="badge warn">تحقق جزئي</span>' if it.get('status') == 'جزئي' else ''}</div>
 <h1>{esc(it['title'])}</h1>
 <p class="lead">{esc(it['excerpt'])}</p>
-<img class="hero-img" src="{p}assets/thumbs/{it['slug']}.png" alt="{esc(it['title'])}" width="1200" height="630">
+<figure class="article-hero"><img class="hero-img" src="{p}{it['image']['file']}" alt="{esc(it['image']['alt'])}" width="1200" height="630"><figcaption class="credit">{esc(it['image']['credit'])} · <a href="{esc(it['image']['source_page'])}" rel="nofollow noopener" target="_blank">صفحة المصدر</a></figcaption></figure>
 {sections}
 {facts}
 {claims}

@@ -40,10 +40,14 @@
   }
 
   function cardHTML(it) {
-    var thumb = (document.body.dataset.prefix || "") + "assets/thumbs/" + it.slug + ".png";
-    var url = (document.body.dataset.prefix || "") + "item/" + it.slug + "/";
+    var p = document.body.dataset.prefix || "";
+    var img = it.image || {};
+    var src = p + (img.file || "");
+    var alt = (img.alt || it.title).replace(/"/g, "&quot;");
+    var credit = img.credit ? '<span class="credit">' + img.credit + '</span>' : "";
+    var url = p + "item/" + it.slug + "/";
     return '<article class="card" data-slug="' + it.slug + '">' +
-      '<a href="' + url + '"><img class="thumb" loading="lazy" src="' + thumb + '" alt="' + it.title.replace(/"/g, "&quot;") + '" width="1200" height="630"></a>' +
+      '<figure class="card-media"><a href="' + url + '"><img class="thumb" loading="lazy" src="' + src + '" alt="' + alt + '" width="1200" height="630"></a>' + credit + '</figure>' +
       '<div class="pad"><div class="badges">' +
       '<span class="badge cat" style="--c:' + it.color + '">' + it.catname + '</span>' +
       '<span class="badge kind">' + it.kind + '</span>' +

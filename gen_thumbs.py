@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Typographic cover images (1200x630 PNG) for every item in data/items.json.
+"""FALLBACK typographic covers (1200x630 PNG) for items with no usable real image.
 
-Rules: no people, no faces, no borrowed artwork. Colour field from the category,
+Every item normally carries a real image from its own source (see gen_images.py).
+Use this only when no compliant real image exists, and record the reason in the
+item's image.fallback_reason. Colour field from the category,
 Arabic typography only (the Noto Arabic faces here carry no Latin glyphs, so every
 cover string must be Arabic + digits only), a short two-line cover phrase per item,
 the item kind chip, the site mark and the Arabic date.

@@ -53,9 +53,6 @@ for it in items:
             datetime.date.fromisoformat(it[dfield])
         except Exception:
             errors.append(f"{ref}: bad {dfield} '{it.get(dfield)}'")
-    thumb = os.path.join(SITE, "assets", "thumbs", it["slug"] + ".png")
-    if not os.path.exists(thumb):
-        errors.append(f"{ref}: missing thumbnail {thumb}")
     if not it.get("sources"):
         errors.append(f"{ref}: no sources")
     for s in it.get("sources", []):
@@ -80,12 +77,82 @@ for it in items:
         if bad in blob:
             errors.append(f"{ref}: forbidden term '{bad}' in content")
 
+# --------------------------------------------------------------- image checks
+from hashlib import sha256
+from PIL import Image as PILImage
+
+IMG_KINDS = {"photo", "screenshot", "graphic", "typographic"}
+IMG_MAX_BYTES = 400 * 1024
+IMG_MIN_BYTES = 12 * 1024
+BANNED_IMG_TERMS = ["عاري", "عري", "إباحي", "اباحي", "جنسي", "مثيرة جنسيا", "nude", "nudity",
+                    "explicit", "sexual", "porn"]
+
+img_hashes, img_alts = {}, {}
+for it in items:
+    ref = it.get("slug", "?")
+    img = it.get("image")
+    if not isinstance(img, dict):
+        errors.append(f"{ref}: no image block")
+        continue
+    kind = img.get("kind")
+    if kind not in IMG_KINDS:
+        errors.append(f"{ref}: image kind {kind!r} not in {sorted(IMG_KINDS)}")
+    alt = (img.get("alt") or "").strip()
+    if not (25 <= len(alt) <= 190):
+        errors.append(f"{ref}: image alt length {len(alt)} outside 25-190")
+    if alt and alt in (it.get("title"), it.get("catname"), it.get("excerpt")):
+        errors.append(f"{ref}: image alt repeats the title/category instead of describing the picture")
+    if alt and alt in img_alts:
+        errors.append(f"{ref}: image alt identical to {img_alts[alt]}")
+    img_alts[alt] = ref
+    blob = " ".join(str(img.get(k, "")) for k in ("alt", "credit", "license", "notes")).lower()
+    for bad in BANNED_IMG_TERMS:
+        if re.search(r"[\u0621-\u064A]", bad):
+            # Arabic terms match as whole words only: "عري" must not fire inside "تعريفي"
+            hit = re.search(r"(?<![\u0621-\u064A])" + re.escape(bad) + r"(?![\u0621-\u064A])", blob)
+        else:
+            hit = bad in blob
+        if hit:
+            errors.append(f"{ref}: image rejected by the indecency rule (term '{bad}')")
+    if kind == "typographic":
+        if not (img.get("fallback_reason") or "").strip():
+            errors.append(f"{ref}: typographic cover without a recorded fallback reason")
+        continue
+    for f in ("credit", "license", "source_page", "src_url"):
+        if not (img.get(f) or "").strip():
+            errors.append(f"{ref}: image missing '{f}'")
+    for f in ("source_page", "src_url"):
+        if img.get(f) and not str(img[f]).startswith("https://"):
+            errors.append(f"{ref}: image {f} is not https")
+    rel = img.get("file") or ""
+    if not rel.startswith("assets/img/"):
+        errors.append(f"{ref}: image file must live under assets/img/, got {rel!r}")
+    for base_dir in (ROOT, SITE):
+        full = os.path.join(base_dir, rel)
+        if not os.path.exists(full):
+            errors.append(f"{ref}: image file missing at {rel}")
+            continue
+        size = os.path.getsize(full)
+        if not (IMG_MIN_BYTES <= size <= IMG_MAX_BYTES):
+            errors.append(f"{ref}: image {rel} is {size // 1024} KB (must be 12-400 KB)")
+        try:
+            dim = PILImage.open(full).size
+            if dim != (1200, 630):
+                errors.append(f"{ref}: image {rel} is {dim}, must be 1200x630")
+        except Exception as e:
+            errors.append(f"{ref}: image {rel} unreadable ({e})")
+        if base_dir == ROOT:
+            h = sha256(open(full, "rb").read()).hexdigest()
+            if h in img_hashes:
+                errors.append(f"{ref}: image identical to {img_hashes[h]}")
+            img_hashes[h] = ref
+
 # ------------------------------------------------------- generated-site checks
 if not os.path.isdir(SITE):
     print("QUALITY GATE FAILED — site/ was not built")
     sys.exit(1)
 
-forbidden_at_root = ["build.py", "validate.py", "gen_thumbs.py", "PLAN.md", "data",
+forbidden_at_root = ["build.py", "validate.py", "gen_thumbs.py", "gen_images.py", "PLAN.md", "data",
                      "qa-screenshots", "patch_items.py", "patch_build.py", "patch_build2.py"]
 for name in forbidden_at_root:
     if os.path.exists(os.path.join(SITE, name)):
@@ -264,6 +331,47 @@ for full in pages:
                 dest = os.path.join(dest, "index.html")
             if not os.path.exists(dest):
                 errors.append(f"{rel}: broken {attr} {u}")
+
+# --------------------------------------------------- image usage in the output
+import html as htmlmod
+
+item_by_file = {it["image"]["file"]: it for it in items if isinstance(it.get("image"), dict)}
+by_slug = {it["slug"]: it for it in items}
+for full in pages:
+    txt = open(full, encoding="utf-8").read()
+    rel = os.path.relpath(full, SITE).replace(os.sep, "/")
+    path = page_path(full)
+    # credit lines must be real credit elements on the page, not a string that
+    # happens to sit in the embedded JSON
+    credit_lines = [re.sub(r"<[^>]+>", "", m.group(1)).strip()
+                    for m in re.finditer(r'class="credit"[^>]*>(.*?)</(?:span|figcaption)>', txt, re.S)]
+    for m in re.finditer(r'<img class="(thumb|hero-img)"[^>]*?src="([^"]+)"[^>]*?alt="([^"]*)"', txt):
+        cls, src, alt = m.group(1), m.group(2), m.group(3)
+        f = re.sub(r"^(\.\./)+", "", src)
+        it = item_by_file.get(f)
+        if not it:
+            errors.append(f"{rel}: {cls} points at an unknown image {src}")
+            continue
+        if htmlmod.unescape(alt) != it["image"]["alt"]:
+            errors.append(f"{rel}: {cls} alt does not match the item's recorded alt text")
+        want_credit = htmlmod.unescape(it["image"]["credit"])
+        if it["image"]["kind"] != "typographic" and not any(c.startswith(want_credit) for c in credit_lines):
+            errors.append(f"{rel}: {cls} has no visible credit line")
+    if "assets/thumbs/" in txt:
+        errors.append(f"{rel}: still references the retired assets/thumbs/")
+    if path.startswith("/item/") and path != "/item/":
+        slug = path.strip("/").split("/")[1]
+        it = by_slug.get(slug)
+        if it:
+            m = re.search(r'<meta property="og:image" content="([^"]+)"', txt)
+            want = BASE + "/" + it["image"]["file"]
+            if not m:
+                errors.append(f"{rel}: missing og:image")
+            elif m.group(1) != want:
+                errors.append(f"{rel}: og:image {m.group(1)} != {want}")
+
+if os.path.exists(os.path.join(SITE, "assets", "img-src")):
+    errors.append("site/: image sources (assets/img-src) must not ship")
 
 # --------------------------------------------------------------- sitemap checks
 sm_path = os.path.join(SITE, "sitemap.xml")

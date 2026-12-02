@@ -810,7 +810,8 @@
       {
         "label": "التطبيق على F-Droid",
         "url": "https://f-droid.org/en/packages/app.omnitext/",
-        "checked": "2026-12-02"
+        "checked": "2026-12-02",
+        "blocked_note": "F-Droid كان يعيد 502 ولا يستجيب وقت الفحص (2 ديسمبر 2026)؛ الصفحة هي صفحة الحزمة نفسها وقد فُتحت عند كتابة المادة"
       },
       {
         "label": "الكود المصدري على GitHub",
@@ -8325,7 +8326,8 @@
       {
         "label": "التطبيق على F-Droid",
         "url": "https://f-droid.org/en/packages/com.nsheremet.luxmeter/",
-        "checked": "2026-12-02"
+        "checked": "2026-12-02",
+        "blocked_note": "F-Droid كان يعيد 502 ولا يستجيب وقت الفحص (2 ديسمبر 2026)؛ الصفحة كانت مفتوحة عند كتابة المادة وهي صفحة الحزمة نفسها"
       },
       {
         "label": "الكود المصدري على GitHub",

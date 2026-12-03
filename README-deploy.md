@@ -1,7 +1,7 @@
 # النشر — قناص الجديد
 
-الريبو: https://github.com/ahmedashour3020/qannas-aljadeed
-الموقع: https://ahmedashour3020.github.io/qannas-aljadeed/
+الريبو: https://github.com/NxEG/qannas-aljadeed
+الموقع: https://NxEG.github.io/qannas-aljadeed/
 
 ## الفرعان
 - `main` — الكود والمصدر: `data/` (قاعدة البيانات)، `build.py`، `validate.py`، `gen_thumbs.py`، `PLAN.md`، `assets/`. لا يحتوي أي صفحة منشورة.

@@ -8,7 +8,7 @@ import evidence
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "site")   # the only directory that ships
-BASE = "https://ahmedashour3020.github.io/qannas-aljadeed"
+BASE = "https://nxeg.github.io/qannas-aljadeed"
 SITE_NAME = "قناص الجديد"
 SITE_DESC = "رصد يومي لكل جديد يستحق الذكر: أدوات وتطبيقات، ألعاب، موسيقى، اكتشافات طبية، سيارات، عروض، وأسعار اليوم — بمحتوى عربي أصيل ومصادر موثقة."
 

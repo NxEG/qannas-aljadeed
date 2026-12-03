@@ -2,7 +2,7 @@
 # Publish the generated site to the gh-pages branch.
 # Source stays on main; only site/ output ever reaches Pages.
 set -euo pipefail
-REPO="${REPO:-https://github.com/ahmedashour3020/qannas-aljadeed.git}"
+REPO="${REPO:-https://github.com/NxEG/qannas-aljadeed.git}"
 cd "$(dirname "$0")"
 
 python3 build.py

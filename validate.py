@@ -15,7 +15,7 @@ from urllib.parse import urljoin, unquote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(ROOT, "site")
-BASE = "https://ahmedashour3020.github.io/qannas-aljadeed"
+BASE = "https://nxeg.github.io/qannas-aljadeed"
 
 errors, warnings = [], []
 

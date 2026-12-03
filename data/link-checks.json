@@ -59,6 +59,10 @@
   "checked_at": "2026-12-02",
   "status": 200
  },
+ "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai": {
+  "checked_at": "2026-12-03",
+  "status": 200
+ },
  "https://en.arqam.news/601247/": {
   "checked_at": "2026-12-02",
   "status": 200
@@ -270,6 +274,10 @@
  "https://www.cairo24.com/2539488": {
   "checked_at": "2026-12-02",
   "status": 200
+ },
+ "https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html": {
+  "checked_at": "2026-12-03",
+  "status": 0
  },
  "https://www.carrefouregypt.com/mafegy/en/n/c/clp_carrefour-deals": {
   "checked_at": "2026-12-02",

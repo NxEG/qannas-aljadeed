@@ -8,7 +8,7 @@ Wired into validate.py. Two failure modes are checked per link:
 And the added-value block must carry at least two real pairs and must not
 restate the excerpt.
 """
-import json, re, urllib.error, urllib.parse, urllib.request
+import json, re, socket, subprocess, urllib.error, urllib.parse, urllib.request
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
@@ -115,6 +115,20 @@ def _force_ipv4():
     socket.getaddrinfo = ipv4
 
 
+def _curl(u):
+    """Second client for hosts that refuse urllib: same rule, different transport."""
+    try:
+        r = subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "%{http_code} %{url_effective}",
+                            "-m", "20", "-L", "-A", UA, u],
+                           capture_output=True, text=True, timeout=30)
+        parts = r.stdout.strip().split(" ", 1)
+        code = int(parts[0]) if parts and parts[0].isdigit() else 0
+        final = parts[1] if len(parts) > 1 else u
+        return (200 <= code < 400, code, final)
+    except Exception:
+        return (False, 0, u)
+
+
 def _resolve(u):
     if u in _CACHE:
         return _CACHE[u]
@@ -133,6 +147,8 @@ def _resolve(u):
             out = (False, 0, u)
             if attempt == 0:
                 _force_ipv4()
+    if not out[0] and out[1] == 0:
+        out = _curl(u)
     _CACHE[u] = out
     return out
 

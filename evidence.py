@@ -1,3 +1,5 @@
+import subprocess
+import socket
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Evidence standard for قناص الجديد: rendering and the quality-gate checks.
@@ -59,9 +61,19 @@ def check_items(items, root, errors):
     seen = {}
 
     def live_status(url):
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ar,en;q=0.8"})
+        """curl first: it is what reaches the hosts that stall urllib, and it is fast."""
         try:
-            with urllib.request.urlopen(req, timeout=15) as r:
+            r = subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
+                                "-m", "15", "-L", "-A", UA, url],
+                               capture_output=True, text=True, timeout=20)
+            code = int((r.stdout or "0").strip() or 0)
+            if code:
+                return code
+        except Exception:
+            pass
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ar,en;q=0.8"})
+            with urllib.request.urlopen(req, timeout=10) as r:
                 return r.status
         except urllib.error.HTTPError as e:
             return e.code
@@ -198,3 +210,12 @@ def quick_resolve(url, blocked_note=""):
     if code in (403, 429, 999) and blocked_note:
         return True, code
     return False, code
+
+
+def _ipv4_only(orig):
+    def f(host, port, family=0, type=0, proto=0, flags=0):
+        try:
+            return orig(host, port, socket.AF_INET, type, proto, flags)
+        except Exception:
+            return orig(host, port, family, type, proto, flags)
+    return f

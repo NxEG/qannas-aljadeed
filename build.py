@@ -563,6 +563,10 @@ def build_sitemap():
     write("sitemap.xml", "\n".join(xml))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
     write(".nojekyll", "")
+    # files that must survive a rebuild (search-console verification, etc.)
+    st = os.path.join(ROOT, "static")
+    if os.path.isdir(st):
+        shutil.copytree(st, OUT, dirs_exist_ok=True)
 
 reset_out()
 build_home()

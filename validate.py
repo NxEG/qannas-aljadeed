@@ -206,10 +206,21 @@ for name in forbidden_at_root:
     if os.path.exists(os.path.join(SITE, name)):
         errors.append(f"site/: build input '{name}' must not ship")
 
+# files copied verbatim from static/ (search-console verification, etc.) are not content pages
+STATIC = os.path.join(ROOT, "static")
+passthrough = set()
+if os.path.isdir(STATIC):
+    for dp, _, fs in os.walk(STATIC):
+        for f in fs:
+            passthrough.add(os.path.relpath(os.path.join(dp, f), STATIC).replace(os.sep, "/"))
+
 pages = []
 for dirpath, _, files in os.walk(SITE):
     for fn in files:
         if fn.endswith(".html"):
+            rel_p = os.path.relpath(os.path.join(dirpath, fn), SITE).replace(os.sep, "/")
+            if rel_p in passthrough:
+                continue
             pages.append(os.path.join(dirpath, fn))
 
 def page_path(full):

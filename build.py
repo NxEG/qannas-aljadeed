@@ -104,7 +104,42 @@ def hero_art():
     return f'<svg class="hero-sprite" aria-hidden="true" focusable="false" width="0" height="0">{syms}</svg><div class="hero-art" aria-hidden="true">{uses}</div>'
 
 
+def _clip(s, limit):
+    """Trim to <= limit chars at a word boundary, marking the cut with an ellipsis."""
+    s = s.strip()
+    if len(s) <= limit:
+        return s
+    cut = s[:limit - 1]
+    sp = cut.rfind(" ")
+    if sp > limit // 2:
+        cut = cut[:sp]
+    cut = cut.rstrip(" ،:؛-—.,")
+    for conj in (" و", " أو", " في", " من", " على"):
+        if cut.endswith(conj):
+            cut = cut[: -len(conj)]
+    return cut.rstrip(" ،:؛-—.,") + "…"
+
+
+def fit_title(s, limit=60):
+    """Keep the site suffix when the title is too long, trim the part before it."""
+    s = s.strip()
+    if len(s) <= limit:
+        return s
+    if " | " in s:
+        base, tail = s.rsplit(" | ", 1)
+        suffix = " | " + tail
+        if len(suffix) < limit // 2:
+            return _clip(base, limit - len(suffix)) + suffix
+    return _clip(s, limit)
+
+
+def fit_desc(s, limit=160):
+    return _clip(s, limit)
+
+
 def head(title, desc, depth, canonical_path, extra_head="", og_image=None, og_type="website", base_href=""):
+    title = fit_title(title)
+    desc = fit_desc(desc)
     p = prefix(depth)
     canonical = BASE + canonical_path
     og_img = og_image or (BASE + "/assets/og-brand.jpg")

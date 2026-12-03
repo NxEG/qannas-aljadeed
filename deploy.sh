@@ -17,4 +17,8 @@ git -c user.name="qannas-deploy" -c user.email="deploy@localhost" \
     commit -qm "deploy $(date -u +%Y-%m-%dT%H:%M:%SZ)"
 git remote add origin "$REPO"
 git push -f origin gh-pages
-echo "published to $REPO (gh-pages)"
+cd /
+rm -rf "$tmp"
+# never print credentials: strip anything before @ in the URL
+safe_repo="$(printf '%s' "$REPO" | sed -E 's#//[^@/]*@#//***@#')"
+echo "published to $safe_repo (gh-pages)"

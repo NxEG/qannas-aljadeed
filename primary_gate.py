@@ -95,18 +95,44 @@ def is_news(u):
     return _matches(h, NEWS_DOMAINS)
 
 
+_IPV4_ONLY = [False]
+
+
+def _force_ipv4():
+    """Some hosts here blackhole IPv6: the first attempt stalls until timeout while
+    the IPv4 address answers in under a second. Retry once over IPv4 only."""
+    if _IPV4_ONLY[0]:
+        return
+    _IPV4_ONLY[0] = True
+    orig = socket.getaddrinfo
+
+    def ipv4(host, port, family=0, type=0, proto=0, flags=0):
+        try:
+            return orig(host, port, socket.AF_INET, type, proto, flags)
+        except Exception:
+            return orig(host, port, family, type, proto, flags)
+
+    socket.getaddrinfo = ipv4
+
+
 def _resolve(u):
     if u in _CACHE:
         return _CACHE[u]
-    req = urllib.request.Request(u, headers={"User-Agent": UA,
-                                             "Accept-Language": "ar,en;q=0.8"})
-    try:
-        with urllib.request.urlopen(req, timeout=20) as r:
-            out = (True, r.status, r.geturl())
-    except urllib.error.HTTPError as e:
-        out = (False, e.code, u)
-    except Exception:
-        out = (False, 0, u)
+    out = (False, 0, u)
+    for attempt in (0, 1):
+        req = urllib.request.Request(u, headers={"User-Agent": UA,
+                                                 "Accept-Language": "ar,en;q=0.8"})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                out = (True, r.status, r.geturl())
+                break
+        except urllib.error.HTTPError as e:
+            out = (False, e.code, u)
+            break
+        except Exception:
+            out = (False, 0, u)
+            if attempt == 0:
+                _force_ipv4()
     _CACHE[u] = out
     return out
 

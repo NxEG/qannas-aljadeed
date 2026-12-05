@@ -97,7 +97,7 @@ def check_items(items, root, errors):
             seen[url] = (code, note)
         if 200 <= code < 400:
             return True, code
-        if code in (403, 429, 999) and note:
+        if code in (403, 406, 429, 999) and note:
             return True, code
         return False, code
 
@@ -137,7 +137,7 @@ def check_items(items, root, errors):
                 datetime.date.fromisoformat(str(s.get("captured_at")))
             except Exception:
                 errors.append(f"{ref}: evidence shot captured_at must be a date")
-            ok, code = resolve(str(s.get("source_url", "")), "browser-blocked page")
+            ok, code = resolve(str(s.get("source_url", "")), str(s.get("blocked_note") or "browser-blocked page"))
             if not ok:
                 errors.append(f"{ref}: screenshot source does not resolve ({code}) {s.get('source_url')}")
         links = it.get("links") or []
@@ -207,7 +207,7 @@ def quick_resolve(url, blocked_note=""):
         code = 0
     if 200 <= code < 400:
         return True, code
-    if code in (403, 429, 999) and blocked_note:
+    if code in (403, 406, 429, 999) and blocked_note:
         return True, code
     return False, code
 

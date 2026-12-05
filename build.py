@@ -500,6 +500,13 @@ def build_item(it):
     note = ""
     if it.get("notes"):
         note = f'<div class="note-box"><b>ملاحظة تحقق</b>{esc(it["notes"])}</div>'
+    _bn = []
+    for _e in (it.get("primary") or []) + (it.get("links") or []) + ((it.get("evidence") or {}).get("shots") or []):
+        _t = str((_e or {}).get("blocked_note") or "").strip()
+        if _t and _t not in _bn:
+            _bn.append(_t)
+    if _bn:
+        note += '<div class="note-box nb-blocked"><b>ملاحظات على الوصول</b>' + "".join(f"<p>{esc(t)}</p>" for t in _bn) + '</div>'
     claims = ""
     if it.get("claims"):
         rows = "".join(

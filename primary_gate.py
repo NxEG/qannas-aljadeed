@@ -162,7 +162,7 @@ def check_link(url, entry, ref):
     ok, code, final = _resolve(url)
     note = str((entry or {}).get("blocked_note") or "").strip()
     if not ok:
-        if code in (403, 429, 999) or code == 0:
+        if code in (403, 406, 429, 999) or code == 0:
             if not note:
                 errs.append(f"{ref}: primary does not resolve ({code}) and has no blocked_note: {url}")
             elif len(note) < 15 or WEAK_NOTE.search(note):

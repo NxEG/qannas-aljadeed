@@ -137,7 +137,7 @@ def check_items(items, root, errors):
                 datetime.date.fromisoformat(str(s.get("captured_at")))
             except Exception:
                 errors.append(f"{ref}: evidence shot captured_at must be a date")
-            ok, code = resolve(str(s.get("source_url", "")), str(s.get("blocked_note") or "browser-blocked page"))
+            ok, code = resolve(str(s.get("source_url", "")), str(s.get("blocked_note") or ""))
             if not ok:
                 errors.append(f"{ref}: screenshot source does not resolve ({code}) {s.get('source_url')}")
         links = it.get("links") or []

@@ -9,6 +9,7 @@ And the added-value block must carry at least two real pairs and must not
 restate the excerpt.
 """
 import json, re, socket, subprocess, urllib.error, urllib.parse, urllib.request
+from notes import note_records_obstacle, missing as note_missing
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
@@ -167,6 +168,8 @@ def check_link(url, entry, ref):
                 errs.append(f"{ref}: primary does not resolve ({code}) and has no blocked_note: {url}")
             elif len(note) < 15 or WEAK_NOTE.search(note):
                 errs.append(f"{ref}: blocked_note does not name the obstacle: {note!r}")
+            elif not note_records_obstacle(note):
+                errs.append(f"{ref}: blocked_note missing {', '.join(note_missing(note))}: {note!r}")
         else:
             errs.append(f"{ref}: primary does not resolve ({code}) {url}")
         return errs

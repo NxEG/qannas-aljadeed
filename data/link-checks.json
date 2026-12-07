@@ -16,7 +16,7 @@
   "status": 403
  },
  "https://allenai.org/blog/molmo3": {
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-07",
   "status": 200
  },
  "https://alsaudiday.com/news/2765": {
@@ -112,7 +112,7 @@
   "status": 200
  },
  "https://huggingface.co/allenai/Molmo3-8B": {
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-07",
   "status": 200
  },
  "https://huggingface.co/blog/qwen4": {
@@ -120,7 +120,7 @@
   "status": 200
  },
  "https://huggingface.co/google/medgemma-2-26B-A4B-it": {
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-07",
   "status": 200
  },
  "https://ictbusiness.org/%d9%8a%d8%a7%d9%86%d8%ba%d9%88-%d8%a8%d9%84%d8%a7%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86%d8%a9-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d9%85%d8%b3%d8%a7/": {
@@ -184,7 +184,7 @@
   "status": 200
  },
  "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/": {
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-07",
   "status": 200
  },
  "https://sharmax.com/eg_en/blog/sharmax-debuts-in-egypt-with-big-showroom-opening-in-cairo/": {

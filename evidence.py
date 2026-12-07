@@ -11,6 +11,7 @@ roundup - two or three real examples per trend with creator, number and frame.
 Kept in its own module so build.py and validate.py only need two lines each.
 """
 import datetime, json, os, re, urllib.error, urllib.request
+from notes import note_records_obstacle
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
@@ -97,7 +98,7 @@ def check_items(items, root, errors):
             seen[url] = (code, note)
         if 200 <= code < 400:
             return True, code
-        if code in (403, 406, 429, 999) and note:
+        if code in (403, 406, 429, 999) and note and note_records_obstacle(note):
             return True, code
         return False, code
 
@@ -207,7 +208,7 @@ def quick_resolve(url, blocked_note=""):
         code = 0
     if 200 <= code < 400:
         return True, code
-    if code in (403, 406, 429, 999) and blocked_note:
+    if code in (403, 406, 429, 999) and blocked_note and note_records_obstacle(blocked_note):
         return True, code
     return False, code
 

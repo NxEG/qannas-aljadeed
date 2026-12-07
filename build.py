@@ -596,7 +596,7 @@ def build_sitemap():
             continue  # empty categories stay out of the sitemap until they hold an item
         urls.append((f"{BASE}/category/{c['slug']}/", max(own)))
     for it in items:
-        urls.append((f"{BASE}/item/{it['slug']}/", it["date"]))
+        urls.append((f"{BASE}/item/{it['slug']}/", it.get("published", it["date"])))
     xml = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for loc, lastmod in urls:

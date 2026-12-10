@@ -156,8 +156,8 @@
   "status": 200
  },
  "https://music.apple.com/eg/album/hala-rani-fihaa-single/6844212136": {
-  "checked_at": "2026-12-09",
-  "status": 200
+  "checked_at": "2026-12-10",
+  "status": 404
  },
  "https://music.apple.com/eg/album/live-from-yt-music-nights/6843804387": {
   "checked_at": "2026-12-09",
@@ -292,7 +292,7 @@
   "status": 200
  },
  "https://www.almasraf.news/gold_prices/egypt/": {
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-10",
   "status": 200
  },
  "https://www.almasryalyoum.com/news/details/4414327": {

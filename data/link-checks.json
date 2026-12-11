@@ -39,6 +39,10 @@
   "checked_at": "2026-12-09",
   "status": 200
  },
+ "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": {
+  "checked_at": "2026-12-11",
+  "status": 200
+ },
  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": {
   "checked_at": "2026-12-10",
   "status": 200
@@ -119,8 +123,20 @@
   "checked_at": "2026-12-09",
   "status": 200
  },
+ "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
+  "checked_at": "2026-12-11",
+  "status": 200
+ },
  "https://huggingface.co/blog/qwen4": {
   "checked_at": "2026-12-09",
+  "status": 200
+ },
+ "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets": {
+  "checked_at": "2026-12-11",
+  "status": 200
+ },
+ "https://huggingface.co/collections/nvidia/nemotron-pre-training-datasets": {
+  "checked_at": "2026-12-11",
   "status": 200
  },
  "https://huggingface.co/google/medgemma-2-26B-A4B-it": {
@@ -193,6 +209,10 @@
  },
  "https://openai.com/index/mazda-openai-automotive-design-astra/": {
   "checked_at": "2026-12-10",
+  "status": 200
+ },
+ "https://openai.com/index/reconstructing-molecular-structures-with-ai/": {
+  "checked_at": "2026-12-11",
   "status": 200
  },
  "https://openai.com/index/violence-interventions-in-chatgpt": {

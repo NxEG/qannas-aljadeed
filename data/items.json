@@ -5507,15 +5507,15 @@
   ],
   "links": [
    {
-    "label": "الخبر — Big-N (بالعربية)",
-    "url": "https://big-n.fr/ar/%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3/72915-%d9%87%d9%8a%d9%84%d8%a7-%d8%a3%d9%88%d9%81-%d9%85%d8%a7%d9%8a%d8%b3-%d9%85%d8%a7%d8%ac%d9%8a%d9%83-%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3-%d8%ac%d9%8a%d9%85-%d8%a8%d8%a7%d8%b3/",
-    "checked": "2026-12-02"
+    "label": "اللعبة على Steam — صفحة المتجر",
+    "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/",
+    "checked_at": "2026-12-12"
    }
   ],
   "sources": [
    {
-    "name": "Big-N — Hela: of Mice & Magic، 1 ديسمبر 2026",
-    "url": "https://big-n.fr/ar/%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3/72915-%d9%87%d9%8a%d9%84%d8%a7-%d8%a3%d9%88%d9%81-%d9%85%d8%a7%d9%8a%d8%b3-%d9%85%d8%a7%d8%ac%d9%8a%d9%83-%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3-%d8%ac%d9%8a%d9%85-%d8%a8%d8%a7%d8%b3/"
+    "name": "Steam — Hela: of Mice & Magic (صفحة اللعبة)",
+    "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/"
    }
   ],
   "tags": [
@@ -5531,20 +5531,19 @@
   "published": "2026-12-02",
   "status": "موثق",
   "image": {
-   "kind": "screenshot",
-   "src_url": "https://big-n.fr/ar/%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3/72915-%d9%87%d9%8a%d9%84%d8%a7-%d8%a3%d9%88%d9%81-%d9%85%d8%a7%d9%8a%d8%b3-%d9%85%d8%a7%d8%ac%d9%8a%d9%83-%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3-%d8%ac%d9%8a%d9%85-%d8%a8%d8%a7%d8%b3/",
-   "referer": "https://big-n.fr/",
-   "source_page": "https://big-n.fr/ar/%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3/72915-%d9%87%d9%8a%d9%84%d8%a7-%d8%a3%d9%88%d9%81-%d9%85%d8%a7%d9%8a%d8%b3-%d9%85%d8%a7%d8%ac%d9%8a%d9%83-%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3-%d8%ac%d9%8a%d9%85-%d8%a8%d8%a7%d8%b3/",
-   "source_name": "Big-N",
-   "credit": "لقطة شاشة: قناص الجديد من صفحة الخبر",
-   "license": "لقطة أخذناها بأنفسنا من الصفحة المصدر بتاريخ 2 ديسمبر 2026",
-   "captured": "2026-12-02",
-   "alt": "لقطة من صفحة خبر لعبة Hela of Mice and Magic تظهر عنوان الخبر وصورة من عالم اللعبة",
-   "crop": "cover",
+   "kind": "source",
+   "src_url": "https://cdn.akamai.steamstatic.com/steam/apps/3161310/library_hero.jpg",
+   "referer": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/",
+   "source_page": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/",
+   "source_name": "Steam — صفحة اللعبة",
+   "credit": "صورة: Steam — صفحة اللعبة",
+   "license": "صورة من المصدر، مستخدمة مع الإسناد",
+   "alt": "صورة اللعبة الأفقية من صفحتها على Steam",
+   "crop": "asis",
    "file": "assets/img/game-hela-mice-magic.jpg"
   },
   "evidence": {
-   "checked_at": "2026-12-02",
+   "checked_at": "2026-12-12",
    "shots": [
     {
      "file": "assets/ev/game-hela-mice-magic-obj.jpg",
@@ -5552,13 +5551,6 @@
      "source_name": "اللعبة على Steam",
      "credit": "لقطة شاشة: قناص الجديد — اللعبة على Steam",
      "caption": "صفحة المادة نفسها: اللعبة على Steam كما ظهرت عند الرصد في 2026-12-02.",
-     "captured_at": "2026-12-02"
-    },
-    {
-     "file": "assets/ev/game-hela-mice-magic-1.jpg",
-     "source_url": "https://big-n.fr/ar/%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3/72915-%d9%87%d9%8a%d9%84%d8%a7-%d8%a3%d9%88%d9%81-%d9%85%d8%a7%d9%8a%d8%b3-%d9%85%d8%a7%d8%ac%d9%8a%d9%83-%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3-%d8%ac%d9%8a%d9%85-%d8%a8%d8%a7%d8%b3/",
-     "credit": "لقطة شاشة: قناص الجديد",
-     "caption": "صفحة خبر Hela: of Mice & Magic كما ظهرت في المتصفح وقت الرصد",
      "captured_at": "2026-12-02"
     }
    ]
@@ -5613,7 +5605,8 @@
     "url": "https://big-n.fr/ar/%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3/72915-%d9%87%d9%8a%d9%84%d8%a7-%d8%a3%d9%88%d9%81-%d9%85%d8%a7%d9%8a%d8%b3-%d9%85%d8%a7%d8%ac%d9%8a%d9%83-%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3-%d8%ac%d9%8a%d9%85-%d8%a8%d8%a7%d8%b3/",
     "summary": "الخبر يجمع أمرين: استقبال النقاد للعبة، وتوفرها على Game Pass من يوم الإصدار. وأهم ما يضيفه أن التوفر على الخدمة يعني أن سعرها لم يعد عائقاً لمن يشترك أصلاً."
    }
-  ]
+  ],
+  "internal_note": "12 ديسمبر 2026: موقع big-n.fr صار يرد 503 على كل مساراته (الجذر أيضاً) ومفيش نسخة محفوظة على web.archive.org، فاستبدلنا رابط الخبر بمصدر شغال (صفحة اللعبة على Steam) واستبدلنا صورة الغلاف التي كانت لقطة من صفحته بغلاف اللعبة من Steam، وشلنا لقطة الإيفيدنس الخاصة بالصفحة الميتة. المادة نفسها سليمة: صفحة Steam والموقع الرسمي يعملان 200."
  },
  {
   "id": "game-aeterna-lucis",

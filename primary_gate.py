@@ -8,7 +8,7 @@ Wired into validate.py. Two failure modes are checked per link:
 And the added-value block must carry at least two real pairs and must not
 restate the excerpt.
 """
-import json, re, socket, subprocess, urllib.error, urllib.parse, urllib.request
+import json, re, socket, time, subprocess, urllib.error, urllib.parse, urllib.request
 from notes import note_records_obstacle, missing as note_missing
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -130,6 +130,9 @@ def _curl(u):
         return (False, 0, u)
 
 
+RETRY_CODES = (429,)
+
+
 def _resolve(u):
     if u in _CACHE:
         return _CACHE[u]
@@ -149,6 +152,11 @@ def _resolve(u):
             if attempt == 0:
                 _force_ipv4()
     if not out[0] and out[1] == 0:
+        out = _curl(u)
+    tries = 0
+    while not out[0] and out[1] in RETRY_CODES and tries < 3:
+        tries += 1
+        time.sleep(2 * tries)
         out = _curl(u)
     _CACHE[u] = out
     return out

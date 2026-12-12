@@ -44,7 +44,7 @@ d.text((pts[-1][0], pts[-1][1] - 28), f'{vals[-1]:,.2f}', font=f_num, fill=(240,
 for i, dd in enumerate(days):
     d.text((x(i), B + 26), dd, font=f_num, fill=(150, 200, 170), anchor='ma')
 
-d.text((W - 60, H - 60), 'المصدر بوابة المصرف — 12 ديسمبر 2026 الساعة 6 و54 دقيقة صباحا', font=f_small, fill=(120, 160, 135), anchor='ra')
+d.text((W - 60, H - 60), 'المصدر بوابة المصرف، 12 ديسمبر 2026، الساعة 6 و54 دقيقة صباحا', font=f_small, fill=(120, 160, 135), anchor='ra')
 d.text((60, 50), 'قناص الجديد', font=f_small, fill=(120, 160, 135))
 
 im.save('assets/img/gold-prices-2026-12-12.jpg', quality=90)

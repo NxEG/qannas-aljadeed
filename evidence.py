@@ -140,7 +140,11 @@ def check_items(items, root, errors):
                 errors.append(f"{ref}: evidence shot captured_at must be a date")
             ok, code = resolve(str(s.get("source_url", "")), str(s.get("blocked_note") or ""))
             if not ok:
-                errors.append(f"{ref}: screenshot source does not resolve ({code}) {s.get('source_url')}")
+                ex = s.get("archive_exception") or {}
+                if code in (404, 410) and len(str(ex.get("reason") or "")) >= 40 and os.path.exists(os.path.join(root, str(ex.get("evidence") or ""))):
+                    print(f"ARCHIVAL EXCEPTION: {ref}: screenshot source gone ({code}), our dated shot kept")
+                else:
+                    errors.append(f"{ref}: screenshot source does not resolve ({code}) {s.get('source_url')}")
         links = it.get("links") or []
         if not links:
             errors.append(f"{ref}: no direct links to the things it names")
@@ -150,7 +154,11 @@ def check_items(items, root, errors):
                 continue
             ok, code = resolve(l["url"], l.get("blocked_note", ""))
             if not ok:
-                errors.append(f"{ref}: direct link does not resolve ({code}) {l['url']}")
+                ex = l.get("archive_exception") or {}
+                if code in (404, 410) and len(str(ex.get("reason") or "")) >= 40 and os.path.exists(os.path.join(root, str(ex.get("evidence") or ""))):
+                    print(f"ARCHIVAL EXCEPTION: {ref}: direct link gone ({code}), documented")
+                else:
+                    errors.append(f"{ref}: direct link does not resolve ({code}) {l['url']}")
         for t in ev.get("trends") or []:
             exs = t.get("examples") or []
             if len(exs) < 2:

@@ -8,7 +8,7 @@ Wired into validate.py. Two failure modes are checked per link:
 And the added-value block must carry at least two real pairs and must not
 restate the excerpt.
 """
-import json, re, socket, time, subprocess, urllib.error, urllib.parse, urllib.request
+import json, os, re, socket, time, subprocess, urllib.error, urllib.parse, urllib.request
 from notes import note_records_obstacle, missing as note_missing
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -162,6 +162,22 @@ def _resolve(u):
     return out
 
 
+ARCHIVE_EXCEPTION = 'archive_exception'
+
+
+def _archival_exception(entry):
+    """An old item whose source vanished: accepted only with a recorded reason and our own
+    dated screenshot of the page taken while it was live."""
+    ex = (entry or {}).get(ARCHIVE_EXCEPTION)
+    if not isinstance(ex, dict):
+        return None
+    reason = str(ex.get('reason') or '').strip()
+    ev = str(ex.get('evidence') or '').strip()
+    if len(reason) < 40 or not ev or not os.path.exists(ev):
+        return None
+    return reason
+
+
 def check_link(url, entry, ref):
     """Errors for one primary entry. The https rule stays in validate.py."""
     errs = []
@@ -179,7 +195,11 @@ def check_link(url, entry, ref):
             elif not note_records_obstacle(note):
                 errs.append(f"{ref}: blocked_note missing {', '.join(note_missing(note))}: {note!r}")
         else:
-            errs.append(f"{ref}: primary does not resolve ({code}) {url}")
+            arch = _archival_exception(entry) if code in (404, 410) else None
+            if arch:
+                print(f"ARCHIVAL EXCEPTION: {ref}: source gone ({code}), evidence kept: {arch[:80]}")
+            else:
+                errs.append(f"{ref}: primary does not resolve ({code}) {url}")
         return errs
     if is_news(final):
         errs.append(f"{ref}: primary redirects to a news domain ({host(final)}) {final}")

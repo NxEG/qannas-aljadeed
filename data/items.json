@@ -70,7 +70,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف نيوز",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-02",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-02-obj.jpg",
+     "evidence_captured": "2026-12-02"
+    }
    }
   ],
   "sources": [
@@ -86,7 +92,7 @@
    "اقتصاد"
   ],
   "verified": true,
-  "notes": "حيث تتابع الرقم بنفسك: صفحة آي صاغة تُحدّث أسعار الذهب في مصر على مدار اليوم، وهي المرجع الذي يتعامل به السوق.",
+  "notes": "الأرقام تاريخية ليوم 2026-12-02 كما قرأناها من لوحة أسعار بوابة المصرف وقتها. رابط المصدر الأصلي (لوحة أسعار الذهب في مصر) توقف عن العمل وأصبح يعيد 404 اعتباراً من 13 ديسمبر 2026، ولا توجد نسخة محفوظة له في web.archive.org، فلم نتمكن من مراجعة الأرقام من مصدر مستقل. هذه ليست أسعار اليوم.",
   "cover": [
    "الذهب",
    "عيار 21"
@@ -122,7 +128,13 @@
      "source_name": "المصرف نيوز",
      "credit": "لقطة شاشة: قناص الجديد — المصرف نيوز",
      "caption": "لوحة أسعار الذهب في مصر كما ظهرت في 2 ديسمبر 2026 عند قراءتنا، وعليها وقت آخر تحديث للمصدر.",
-     "captured_at": "2026-12-02"
+     "captured_at": "2026-12-02",
+     "archive_exception": {
+      "recorded": "2026-12-13",
+      "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+      "evidence": "assets/ev/gold-prices-2026-12-02-obj.jpg",
+      "evidence_captured": "2026-12-02"
+     }
     }
    ],
    "read_at": "2 ديسمبر 2026، وقت القراءة مثبت في لقطة الصفحة وفي جدول الحقائق"
@@ -131,12 +143,24 @@
    {
     "label": "أسعار الذهب لحظة بلحظة — آي صاغة",
     "url": "https://market.isagha.com/prices",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-02-obj.jpg",
+     "evidence_captured": "2026-12-02"
+    }
    },
    {
     "label": "صفحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-02-obj.jpg",
+     "evidence_captured": "2026-12-02"
+    }
    }
   ],
   "value": [
@@ -9615,7 +9639,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف نيوز",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked_at": "2026-12-03"
+    "checked_at": "2026-12-03",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-03-obj.jpg",
+     "evidence_captured": "2026-12-03"
+    }
    }
   ],
   "sources": [
@@ -9631,7 +9661,7 @@
    "اقتصاد"
   ],
   "verified": true,
-  "notes": "حيث تتابع الرقم بنفسك: صفحة آي صاغة تُحدّث أسعار الذهب في مصر على مدار اليوم، وتظهر فيها الأرقام أعلى من رقم المصرف بهامش المنصة.",
+  "notes": "الأرقام تاريخية ليوم 2026-12-03 كما قرأناها من لوحة أسعار بوابة المصرف وقتها. رابط المصدر الأصلي (لوحة أسعار الذهب في مصر) توقف عن العمل وأصبح يعيد 404 اعتباراً من 13 ديسمبر 2026، ولا توجد نسخة محفوظة له في web.archive.org، فلم نتمكن من مراجعة الأرقام من مصدر مستقل. هذه ليست أسعار اليوم.",
   "cover": [
    "الذهب",
    "عيار 21"
@@ -9667,7 +9697,13 @@
      "source_name": "المصرف نيوز",
      "credit": "لقطة شاشة: قناص الجديد — المصرف نيوز",
      "caption": "لوحة أسعار الذهب في مصر كما ظهرت في 3 ديسمبر 2026 عند قراءتنا، وعليها وقت آخر تحديث للمصدر.",
-     "captured_at": "2026-12-03"
+     "captured_at": "2026-12-03",
+     "archive_exception": {
+      "recorded": "2026-12-13",
+      "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+      "evidence": "assets/ev/gold-prices-2026-12-03-obj.jpg",
+      "evidence_captured": "2026-12-03"
+     }
     }
    ],
    "read_at": "3 ديسمبر 2026، وقت القراءة مثبت في لقطة الصفحة وفي جدول الحقائق"
@@ -9676,12 +9712,24 @@
    {
     "label": "أسعار الذهب لحظة بلحظة — آي صاغة",
     "url": "https://market.isagha.com/prices",
-    "checked": "2026-12-03"
+    "checked": "2026-12-03",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-03-obj.jpg",
+     "evidence_captured": "2026-12-03"
+    }
    },
    {
     "label": "صفحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked": "2026-12-03"
+    "checked": "2026-12-03",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-03-obj.jpg",
+     "evidence_captured": "2026-12-03"
+    }
    }
   ],
   "value": [
@@ -10226,7 +10274,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف نيوز",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-04",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-04-obj.jpg",
+     "evidence_captured": "2026-12-04"
+    }
    }
   ],
   "sources": [
@@ -10242,7 +10296,7 @@
    "اقتصاد"
   ],
   "verified": true,
-  "notes": "الأرقام من صفحة المصرف نيوز وقت القراءة. التغير اليومي كما تنشره الصفحة، وقراءة أمس من قراءتنا نحن.",
+  "notes": "الأرقام تاريخية ليوم 2026-12-04 كما قرأناها من لوحة أسعار بوابة المصرف وقتها. رابط المصدر الأصلي (لوحة أسعار الذهب في مصر) توقف عن العمل وأصبح يعيد 404 اعتباراً من 13 ديسمبر 2026، ولا توجد نسخة محفوظة له في web.archive.org، فلم نتمكن من مراجعة الأرقام من مصدر مستقل. هذه ليست أسعار اليوم.",
   "cover": [
    "الذهب",
    "عيار 21"
@@ -10270,7 +10324,13 @@
      "source_name": "المصرف نيوز",
      "credit": "لقطة شاشة: قناص الجديد — المصرف نيوز",
      "caption": "لوحة أسعار الذهب في مصر كما ظهرت في 4 ديسمبر 2026 عند قراءتنا، وعليها وقت آخر تحديث للمصدر.",
-     "captured_at": "2026-12-04"
+     "captured_at": "2026-12-04",
+     "archive_exception": {
+      "recorded": "2026-12-13",
+      "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+      "evidence": "assets/ev/gold-prices-2026-12-04-obj.jpg",
+      "evidence_captured": "2026-12-04"
+     }
     }
    ],
    "read_at": "4 ديسمبر 2026، وقت القراءة مثبت في لقطة الصفحة"
@@ -10279,7 +10339,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف نيوز",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked": "2026-12-04"
+    "checked": "2026-12-04",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-04-obj.jpg",
+     "evidence_captured": "2026-12-04"
+    }
    }
   ],
   "value": [
@@ -10873,7 +10939,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-05",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-05-obj.jpg",
+     "evidence_captured": "2026-12-05"
+    }
    }
   ],
   "sources": [
@@ -10889,7 +10961,7 @@
    "اقتصاد"
   ],
   "verified": true,
-  "notes": "الأرقام من لوحة الصفحة وقت القراءة، والصفحة تُحدَّث خلال اليوم فتتغير أرقامها بعد ذلك.",
+  "notes": "الأرقام تاريخية ليوم 2026-12-05 كما قرأناها من لوحة أسعار بوابة المصرف وقتها. رابط المصدر الأصلي (لوحة أسعار الذهب في مصر) توقف عن العمل وأصبح يعيد 404 اعتباراً من 13 ديسمبر 2026، ولا توجد نسخة محفوظة له في web.archive.org، فلم نتمكن من مراجعة الأرقام من مصدر مستقل. هذه ليست أسعار اليوم.",
   "cover": [
    "ذهب",
    "أسعار"
@@ -10900,7 +10972,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked": "2026-12-05"
+    "checked": "2026-12-05",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-05-obj.jpg",
+     "evidence_captured": "2026-12-05"
+    }
    }
   ],
   "news": [
@@ -10951,7 +11029,13 @@
      "source_name": "المصرف — أسعار الذهب في مصر",
      "credit": "لقطة شاشة: قناص الجديد — المصرف — أسعار الذهب",
      "caption": "لوحة الأسعار كما ظهرت عند الرصد صباح 5 ديسمبر 2026.",
-     "captured_at": "2026-12-05"
+     "captured_at": "2026-12-05",
+     "archive_exception": {
+      "recorded": "2026-12-13",
+      "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+      "evidence": "assets/ev/gold-prices-2026-12-05-obj.jpg",
+      "evidence_captured": "2026-12-05"
+     }
     }
    ],
    "read_at": "5 ديسمبر 2026، 7:02 صباحاً بتوقيت القاهرة"
@@ -11351,7 +11435,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked_at": "2026-12-06"
+    "checked_at": "2026-12-06",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-06-obj.jpg",
+     "evidence_captured": "2026-12-06"
+    }
    }
   ],
   "sources": [
@@ -11367,7 +11457,7 @@
    "اقتصاد"
   ],
   "verified": true,
-  "notes": "الأرقام من لوحة الصفحة وقت القراءة، والصفحة تُحدَّث خلال اليوم فتتغير أرقامها بعد ذلك.",
+  "notes": "الأرقام تاريخية ليوم 2026-12-06 كما قرأناها من لوحة أسعار بوابة المصرف وقتها. رابط المصدر الأصلي (لوحة أسعار الذهب في مصر) توقف عن العمل وأصبح يعيد 404 اعتباراً من 13 ديسمبر 2026، ولا توجد نسخة محفوظة له في web.archive.org، فلم نتمكن من مراجعة الأرقام من مصدر مستقل. هذه ليست أسعار اليوم.",
   "cover": [
    "ذهب",
    "أسعار"
@@ -11378,7 +11468,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-06",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-06-obj.jpg",
+     "evidence_captured": "2026-12-06"
+    }
    }
   ],
   "news": [
@@ -11429,7 +11525,13 @@
      "source_name": "المصرف — أسعار الذهب في مصر",
      "credit": "لقطة شاشة: قناص الجديد — المصرف — أسعار الذهب",
      "caption": "لوحة الأسعار كما ظهرت عند الرصد صباح 6 ديسمبر 2026.",
-     "captured_at": "2026-12-06"
+     "captured_at": "2026-12-06",
+     "archive_exception": {
+      "recorded": "2026-12-13",
+      "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+      "evidence": "assets/ev/gold-prices-2026-12-06-obj.jpg",
+      "evidence_captured": "2026-12-06"
+     }
     }
    ],
    "read_at": "6 ديسمبر 2026، 7:01 صباحاً بتوقيت القاهرة"
@@ -11509,7 +11611,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked_at": "2026-12-07"
+    "checked_at": "2026-12-07",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-07-obj.jpg",
+     "evidence_captured": "2026-12-07"
+    }
    }
   ],
   "sources": [
@@ -11525,7 +11633,7 @@
    "اقتصاد"
   ],
   "verified": true,
-  "notes": "الأرقام من لوحة الصفحة وقت القراءة، والصفحة تُحدَّث خلال اليوم فتتغير أرقامها بعد ذلك. سعر الجرام هنا بلا مصنعية ولا ضريبة.",
+  "notes": "الأرقام تاريخية ليوم 2026-12-07 كما قرأناها من لوحة أسعار بوابة المصرف وقتها. رابط المصدر الأصلي (لوحة أسعار الذهب في مصر) توقف عن العمل وأصبح يعيد 404 اعتباراً من 13 ديسمبر 2026، ولا توجد نسخة محفوظة له في web.archive.org، فلم نتمكن من مراجعة الأرقام من مصدر مستقل. هذه ليست أسعار اليوم.",
   "cover": [
    "ذهب",
    "أسعار"
@@ -11536,7 +11644,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked": "2026-12-07"
+    "checked": "2026-12-07",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-07-obj.jpg",
+     "evidence_captured": "2026-12-07"
+    }
    }
   ],
   "news": [
@@ -11591,7 +11705,13 @@
      "source_name": "المصرف — أسعار الذهب في مصر",
      "credit": "لقطة شاشة: قناص الجديد — المصرف — أسعار الذهب",
      "caption": "لوحة الأسعار كما ظهرت عند الرصد صباح 7 ديسمبر 2026.",
-     "captured_at": "2026-12-07"
+     "captured_at": "2026-12-07",
+     "archive_exception": {
+      "recorded": "2026-12-13",
+      "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+      "evidence": "assets/ev/gold-prices-2026-12-07-obj.jpg",
+      "evidence_captured": "2026-12-07"
+     }
     }
    ],
    "read_at": "7 ديسمبر 2026، 07:05 صباحاً بتوقيت القاهرة"
@@ -11665,7 +11785,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-08",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-08-obj.jpg",
+     "evidence_captured": "2026-12-08"
+    }
    }
   ],
   "sources": [
@@ -11681,7 +11807,7 @@
    "اقتصاد"
   ],
   "verified": true,
-  "notes": "الأرقام من لوحة الصفحة وقت القراءة، والصفحة تُحدَّث خلال اليوم فتتغير أرقامها بعد ذلك. سعر الجرام هنا بلا مصنعية ولا ضريبة.",
+  "notes": "الأرقام تاريخية ليوم 2026-12-08 كما قرأناها من لوحة أسعار بوابة المصرف وقتها. رابط المصدر الأصلي (لوحة أسعار الذهب في مصر) توقف عن العمل وأصبح يعيد 404 اعتباراً من 13 ديسمبر 2026، ولا توجد نسخة محفوظة له في web.archive.org، فلم نتمكن من مراجعة الأرقام من مصدر مستقل. هذه ليست أسعار اليوم.",
   "cover": [
    "ذهب",
    "أسعار"
@@ -11692,7 +11818,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked": "2026-12-08"
+    "checked": "2026-12-08",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-08-obj.jpg",
+     "evidence_captured": "2026-12-08"
+    }
    }
   ],
   "news": [],
@@ -11739,7 +11871,13 @@
      "source_name": "المصرف — أسعار الذهب في مصر",
      "credit": "لقطة شاشة: قناص الجديد — المصرف — أسعار الذهب",
      "caption": "لوحة الأسعار كما ظهرت عند الرصد صباح 8 ديسمبر 2026.",
-     "captured_at": "2026-12-08"
+     "captured_at": "2026-12-08",
+     "archive_exception": {
+      "recorded": "2026-12-13",
+      "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+      "evidence": "assets/ev/gold-prices-2026-12-08-obj.jpg",
+      "evidence_captured": "2026-12-08"
+     }
     }
    ],
    "read_at": "8 ديسمبر 2026، 07:01 صباحاً بتوقيت القاهرة"
@@ -12102,7 +12240,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked_at": "2026-12-09"
+    "checked_at": "2026-12-09",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-09-obj.jpg",
+     "evidence_captured": "2026-12-09"
+    }
    }
   ],
   "sources": [
@@ -12118,7 +12262,7 @@
    "اقتصاد"
   ],
   "verified": true,
-  "notes": "الأرقام من لوحة الصفحة وقت القراءة، والصفحة تُحدَّث خلال اليوم فتتغير أرقامها بعد ذلك. سعر الجرام هنا بلا مصنعية ولا ضريبة.",
+  "notes": "الأرقام تاريخية ليوم 2026-12-09 كما قرأناها من لوحة أسعار بوابة المصرف وقتها. رابط المصدر الأصلي (لوحة أسعار الذهب في مصر) توقف عن العمل وأصبح يعيد 404 اعتباراً من 13 ديسمبر 2026، ولا توجد نسخة محفوظة له في web.archive.org، فلم نتمكن من مراجعة الأرقام من مصدر مستقل. هذه ليست أسعار اليوم.",
   "cover": [
    "ذهب",
    "أسعار"
@@ -12129,7 +12273,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-09-obj.jpg",
+     "evidence_captured": "2026-12-09"
+    }
    }
   ],
   "news": [],
@@ -12176,7 +12326,13 @@
      "source_name": "المصرف — أسعار الذهب في مصر",
      "credit": "لقطة شاشة: قناص الجديد — المصرف — أسعار الذهب",
      "caption": "لوحة الأسعار كما ظهرت عند الرصد صباح 9 ديسمبر 2026.",
-     "captured_at": "2026-12-09"
+     "captured_at": "2026-12-09",
+     "archive_exception": {
+      "recorded": "2026-12-13",
+      "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+      "evidence": "assets/ev/gold-prices-2026-12-09-obj.jpg",
+      "evidence_captured": "2026-12-09"
+     }
     }
    ],
    "read_at": "9 ديسمبر 2026، 07:01 صباحاً بتوقيت القاهرة"
@@ -12393,7 +12549,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked_at": "2026-12-10"
+    "checked_at": "2026-12-10",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-10-obj.jpg",
+     "evidence_captured": "2026-12-10"
+    }
    }
   ],
   "sources": [
@@ -12409,7 +12571,7 @@
    "اقتصاد"
   ],
   "verified": true,
-  "notes": "أرقام اللوحة كما ظهرت وقت القراءة؛ اللوحة تُحدَّث خلال اليوم فتتحرك الأرقام بعد ذلك.",
+  "notes": "الأرقام تاريخية ليوم 2026-12-10 كما قرأناها من لوحة أسعار بوابة المصرف وقتها. رابط المصدر الأصلي (لوحة أسعار الذهب في مصر) توقف عن العمل وأصبح يعيد 404 اعتباراً من 13 ديسمبر 2026، ولا توجد نسخة محفوظة له في web.archive.org، فلم نتمكن من مراجعة الأرقام من مصدر مستقل. هذه ليست أسعار اليوم.",
   "cover": [
    "ذهب",
    "أسعار"
@@ -12420,7 +12582,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked": "2026-12-10"
+    "checked": "2026-12-10",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-10-obj.jpg",
+     "evidence_captured": "2026-12-10"
+    }
    }
   ],
   "news": [],
@@ -12471,7 +12639,13 @@
      "source_name": "المصرف — أسعار الذهب في مصر",
      "credit": "لقطة شاشة: قناص الجديد — المصرف — أسعار الذهب",
      "caption": "لوحة الأسعار كما ظهرت عند الرصد صباح 10 ديسمبر 2026.",
-     "captured_at": "2026-12-10"
+     "captured_at": "2026-12-10",
+     "archive_exception": {
+      "recorded": "2026-12-13",
+      "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+      "evidence": "assets/ev/gold-prices-2026-12-10-obj.jpg",
+      "evidence_captured": "2026-12-10"
+     }
     }
    ],
    "read_at": "10 ديسمبر 2026، 07:01 صباحاً بتوقيت القاهرة"
@@ -13023,7 +13197,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked_at": "2026-12-11"
+    "checked_at": "2026-12-11",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-11-obj.jpg",
+     "evidence_captured": "2026-12-11"
+    }
    }
   ],
   "sources": [
@@ -13039,7 +13219,7 @@
    "اقتصاد"
   ],
   "verified": true,
-  "notes": "أرقام اللوحة كما ظهرت وقت القراءة، ومربع التغير فيها تعارض مع جدول آخر 7 أيام، فلم نعتمد رقم التغير.",
+  "notes": "الأرقام تاريخية ليوم 2026-12-11 كما قرأناها من لوحة أسعار بوابة المصرف وقتها. رابط المصدر الأصلي (لوحة أسعار الذهب في مصر) توقف عن العمل وأصبح يعيد 404 اعتباراً من 13 ديسمبر 2026، ولا توجد نسخة محفوظة له في web.archive.org، فلم نتمكن من مراجعة الأرقام من مصدر مستقل. هذه ليست أسعار اليوم.",
   "cover": [
    "ذهب",
    "أسعار"
@@ -13050,7 +13230,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-11",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-11-obj.jpg",
+     "evidence_captured": "2026-12-11"
+    }
    }
   ],
   "news": [],
@@ -13101,7 +13287,13 @@
      "source_name": "المصرف — أسعار الذهب في مصر",
      "credit": "لقطة شاشة: قناص الجديد — المصرف — أسعار الذهب",
      "caption": "لوحة الأسعار كما ظهرت عند الرصد صباح 11 ديسمبر 2026.",
-     "captured_at": "2026-12-11"
+     "captured_at": "2026-12-11",
+     "archive_exception": {
+      "recorded": "2026-12-13",
+      "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+      "evidence": "assets/ev/gold-prices-2026-12-11-obj.jpg",
+      "evidence_captured": "2026-12-11"
+     }
     }
    ],
    "read_at": "11 ديسمبر 2026، 07:01 صباحاً بتوقيت القاهرة"
@@ -13646,7 +13838,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked_at": "2026-12-12"
+    "checked_at": "2026-12-12",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-12-obj.jpg",
+     "evidence_captured": "2026-12-12"
+    }
    }
   ],
   "sources": [
@@ -13662,7 +13860,7 @@
    "مصر"
   ],
   "verified": true,
-  "notes": "الأرقام من لوحة المصرف وقت القراءة 7:02 صباح 12 ديسمبر 2026، وآخر تحديث معلن في الصفحة 6:54. لم نقارن بمصدر ثانٍ ولم نتحقق من الأسعار في محلات الصاغة.",
+  "notes": "الأرقام تاريخية ليوم 2026-12-12 كما قرأناها من لوحة أسعار بوابة المصرف وقتها. رابط المصدر الأصلي (لوحة أسعار الذهب في مصر) توقف عن العمل وأصبح يعيد 404 اعتباراً من 13 ديسمبر 2026، ولا توجد نسخة محفوظة له في web.archive.org، فلم نتمكن من مراجعة الأرقام من مصدر مستقل. هذه ليست أسعار اليوم.",
   "cover": [
    "ذهب",
    "أسعار"
@@ -13673,7 +13871,13 @@
    {
     "label": "لوحة أسعار الذهب في مصر — المصرف",
     "url": "https://www.almasraf.news/gold_prices/egypt/",
-    "checked": "2026-12-12"
+    "checked": "2026-12-12",
+    "archive_exception": {
+     "recorded": "2026-12-13",
+     "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+     "evidence": "assets/ev/gold-prices-2026-12-12-obj.jpg",
+     "evidence_captured": "2026-12-12"
+    }
    }
   ],
   "news": [],
@@ -13716,7 +13920,13 @@
      "source_name": "المصرف — أسعار الذهب في مصر",
      "credit": "لقطة شاشة: قناص الجديد — المصرف — أسعار الذهب",
      "caption": "لوحة الأسعار كما ظهرت عند الرصد صباح 12 ديسمبر 2026، وفيها تاريخ اليوم.",
-     "captured_at": "2026-12-12"
+     "captured_at": "2026-12-12",
+     "archive_exception": {
+      "recorded": "2026-12-13",
+      "reason": "المصدر الأصلي https://www.almasraf.news/gold_prices/egypt/ صار يعيد 404 في 13 ديسمبر 2026 ولا توجد نسخة على web.archive.org؛ أبقينا الرابط لأنه مفهرس، ومعنا لقطة شاشة لنا من الصفحة وقت قراءتها.",
+      "evidence": "assets/ev/gold-prices-2026-12-12-obj.jpg",
+      "evidence_captured": "2026-12-12"
+     }
     }
    ],
    "read_at": "12 ديسمبر 2026، 07:02 صباحاً بتوقيت القاهرة"
@@ -14021,5 +14231,444 @@
    "read_at": "12 ديسمبر 2026، 07:04 صباحاً بتوقيت القاهرة"
   },
   "news_note": "لا نضيف تغطية صحفية هنا؛ المادة مبنية على المراجعة المنشورة على مدونة جوجل."
+ },
+ {
+  "id": "games-halo-firefight-2026-12-12",
+  "slug": "games-halo-firefight-2026-12-12",
+  "kind": "خبر",
+  "title": "Firefight يرجع لهالو مجاناً: 9 أنماط و10 خرائط في تحديث الشتاء",
+  "seo_title": "هالو كامبين إيفولفد: Firefight مجاناً في تحديث الشتاء | قناص الجديد",
+  "seo_desc": "تحديث الشتاء المجاني في Halo: Campaign Evolved يعيد Firefight بـ9 أنماط و10 خرائط وماتش-م لأربعة لاعبين، بحسب حلقة Official Xbox Podcast في 12 ديسمبر 2026.",
+  "excerpt": "Firefight راجع لهالو في تحديث شتوي مجاني: تسعة أنماط وخمس خرائط معادة التصميم وأخرى جديدة، نظام مطابقة اللاعبين لأربعة لاعبين، ونظام تحديات ومكافآت بكسوات، بحسب فريق التطوير في حلقة Xbox Podcast.",
+  "category": "games",
+  "subcategory": "كمبيوتر وكونسول",
+  "date": "2026-12-12",
+  "event_date": "2026-12-12",
+  "body": [
+   {
+    "h": "ما أُعلن",
+    "p": [
+     "في حلقة Official Xbox Podcast المنشورة على Xbox Wire في 12 ديسمبر 2026، استضاف الفريق ثلاثة من مطوري Halo: Campaign Evolved — كات كبيرة مصممي طريقة اللعب، وتشيس منتجاً، ودانا مهندسة برمجيات أولى — للحديث عن Firefight كنجم تحديث الشتاء المجاني للعبة.",
+     "وقال الفريق إن التحديث يضم تسعة أنماط لعب و10 خرائط، وإن أنماط Firefight الكلاسيكية تعود بمواقع مألوفة حُوّلت إلى ساحات جديدة، مع تحديات ومكافآت ونظام كسوات يتقدم مع اللاعب."
+    ]
+   },
+   {
+    "h": "ما الجديد في هذا الإصدار",
+    "p": [
+     "أكبر إضافة عملية هي الماتش-م: كان Firefight تاريخياً يعتمد على اللعب مع أصدقاء أو منفرداً، وصار بإمكان اللاعب الدخول وحده أو مع ثلاثة آخرين ليجد مجموعة تكمل معه أطول مدة صمود.",
+     "الفريق وصف المشروع بأنه «شغف» جماعي: جزء من الفريق عمل على تحديث Firefight في ODST داخل The Master Chief Collection، وجزء على نمط Gauntlet في Halo Infinite، وجزء على Spartan Ops، وهي خبرات ظهر أثرها في بناء الأنماط العشرة."
+    ]
+   },
+   {
+    "h": "لماذا يهم",
+    "p": [
+     "Firefight نمط صمود بموجات لا تنتهي من الأعداء يتصاعد صعوبتها، ووجوده مجاناً في تحديث شتوي يعني أن من اشترى Campaign Evolved الصيف الماضي يحصل على محتوى جماعي متكرر بلا دفع إضافي، وهو ما يطيل عمر اللعبة بين الإصدارات."
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "k": "تاريخ الإعلان",
+    "v": "12 ديسمبر 2026"
+   },
+   {
+    "k": "عدد الأنماط",
+    "v": "9 أنماط"
+   },
+   {
+    "k": "عدد الخرائط",
+    "v": "10 خرائط"
+   },
+   {
+    "k": "نظام مطابقة اللاعبين",
+    "v": "حتى أربعة لاعبين"
+   },
+   {
+    "k": "السعر",
+    "v": "مجاني ضمن تحديث الشتاء"
+   }
+  ],
+  "links": [
+   {
+    "label": "الحلقة — Xbox Wire، 12 ديسمبر 2026",
+    "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
+    "checked_at": "2026-12-13"
+   },
+   {
+    "label": "اللعبة على Xbox",
+    "url": "https://www.xbox.com/en-us/games/halo-campaign-evolved",
+    "checked_at": "2026-12-13"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Xbox Wire — Firefight Returns in a Free Update to Halo: Campaign Evolved (12 ديسمبر 2026)",
+    "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/"
+   },
+   {
+    "name": "Xbox — Halo: Campaign Evolved",
+    "url": "https://www.xbox.com/en-us/games/halo-campaign-evolved"
+   }
+  ],
+  "tags": [
+   "هالو",
+   "Xbox",
+   "ألعاب",
+   "Firefight"
+  ],
+  "verified": true,
+  "notes": "التفاصيل من حلقة البودكاست الرسمية على Xbox Wire؛ لم نجرّب التحديث ولم نتحقق من موعد إتاحته الفعلي خارج ما ورد في الحلقة.",
+  "cover": [
+   "ألعاب",
+   "Xbox"
+  ],
+  "published": "2026-12-13",
+  "status": "موثق",
+  "primary": [
+   {
+    "label": "اللعبة — Halo: Campaign Evolved على Xbox",
+    "url": "https://www.xbox.com/en-us/games/halo-campaign-evolved",
+    "checked": "2026-12-13"
+   }
+  ],
+  "news": [],
+  "value": [
+   {
+    "k": "ما يتغيّر للاعب",
+    "v": "لعب جماعي بنظام مطابقة اللاعبين بدل الاعتماد على الأصدقاء"
+   },
+   {
+    "k": "مصدر الأنماط",
+    "v": "خبرة الفريق في ODST وGauntlet وSpartan Ops"
+   },
+   {
+    "k": "التكلفة",
+    "v": "لا شيء لمن يملك اللعبة؛ التحديث مجاني"
+   },
+   {
+    "k": "ما لم يُعلن",
+    "v": "تاريخ الإتاحة الدقيق وحجم التحميل"
+   }
+  ],
+  "image": {
+   "kind": "source",
+   "src_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Halo-Firefight-93626211d221fff31684.jpg",
+   "referer": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
+   "source_page": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
+   "source_name": "Xbox Wire — 12 ديسمبر 2026",
+   "credit": "صورة: Xbox Wire، 12 ديسمبر 2026",
+   "license": "صورة من المصدر، مستخدمة مع الإسناد",
+   "alt": "صورة تحديث Firefight المجاني في Halo: Campaign Evolved",
+   "crop": "asis",
+   "file": "assets/img/games-halo-firefight-2026-12-12.jpg"
+  },
+  "evidence": {
+   "checked_at": "2026-12-13",
+   "shots": [
+    {
+     "file": "assets/ev/games-halo-firefight-2026-12-12-obj.jpg",
+     "source_url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
+     "source_name": "Xbox Wire — 12 ديسمبر 2026",
+     "credit": "لقطة شاشة: قناص الجديد — Xbox Wire",
+     "caption": "صفحة الحلقة كما ظهرت عند الرصد صباح 13 ديسمبر 2026، وفيها تاريخ 12 ديسمبر 2026.",
+     "captured_at": "2026-12-13"
+    }
+   ],
+   "read_at": "13 ديسمبر 2026، 07:05 صباحاً بتوقيت القاهرة"
+  },
+  "news_note": "لا نضيف تغطية صحفية هنا؛ المادة مبنية على حلقة البودكاست الرسمية على Xbox Wire."
+ },
+ {
+  "id": "games-until-dawn-2-music-2026-12-12",
+  "slug": "games-until-dawn-2-music-2026-12-12",
+  "kind": "خبر",
+  "title": "Until Dawn 2: Blanck Mass يؤلف الموسيقى وأغنية العنوان تصدر 18 ديسمبر",
+  "seo_title": "Until Dawn 2: المؤلف وأغنية العنوان وموعد الإصدار | قناص الجديد",
+  "seo_desc": "بلايستيشن كشفت في 12 ديسمبر 2026 أن Blanck Mass يؤلف موسيقى Until Dawn 2، وأغنية العنوان «Your Eyes» لـElla Boh تصدر 18 ديسمبر، واللعبة 28 يناير 2027.",
+  "excerpt": "من عرض Until Dawn 2 Live: المؤلف الحائز على Ivor Novello، Blanck Mass، يكتب الموسيقى، وأغنية العنوان «Your Eyes» بصوت Ella Boh تصدر 18 ديسمبر، وتسجيل بآلات يابانية في طوكيو وأوتار في لندن.",
+  "category": "games",
+  "subcategory": "كمبيوتر وكونسول",
+  "date": "2026-12-12",
+  "event_date": "2026-12-12",
+  "body": [
+   {
+    "h": "ما كُشف في العرض",
+    "p": [
+     "في عرض Until Dawn 2 Live في Alamo Drafthouse، أعلنت بلايستيشن في 12 ديسمبر 2026 أن أغنية العنوان «Your Eyes» من أداء مغنية البوب الداكن Ella Boh، وكتبها مع المنتج Stint، وستصدر على منصات البث في 18 ديسمبر 2026.",
+     "وفي العرض نفسه كُشف أن الموسيقى التصويرية من تأليف Blanck Mass، الحائز على جائزة Ivor Novello، بالتعاون مع استوديو Firesprite وفريق SIE Creative Arts Music."
+    ]
+   },
+   {
+    "h": "كيف بُنيت الموسيقى",
+    "p": [
+     "عمل Blanck Mass على ثلاثة محاور: صوت جزيرة أكيشيما، وصوت فريق Dead True، وصوت الرعب. الجزيرة مستوحاة من تاريخها الطبقي، فسُجلت آلات منفردة في طوكيو ولندن، منها biwa وhichiriki وshakuhachi، مع أوتار عالمية سُجلت في استوديوهات AIR في لندن.",
+     "فريق Dead True له ثيمه الخاص: صوت EDM واثق يقترب من مقدمة فيديوهات التحقيق في الظواهر الخارقة، لينقل حماس الشباب قبل أن تتكشف حقيقة موقفهم. ومع انزلاق الأحداث إلى الرعب يعود صوت Blanck Mass الصاخب المعتاد.",
+     "وشارك في العمل فنانون من مدارس مختلفة، منهم Hatis Noit من Erased Tapes، والمغنية Zola Jesus، وجوقة أطفال يابانية."
+    ]
+   },
+   {
+    "h": "لماذا يهم",
+    "p": [
+     "الموسيقى هنا ليست زينة: اللعبة تنتقل من ثلوج الجبل الأسود في الجزء الأول إلى أدغال أكيشيما الرطبة، والفريق يسمي الاتجاه «tropical horror». اختيار مؤلف من عالم الموسيقى التجريبية الضجيجية يقول إن الرعب في الجزء الثاني سيكون صوتياً أكثر منه قفزات مفاجئة.",
+     "واللعبة تصدر في 28 يناير 2027، أي أن الأغنية تسبقها بأكثر من شهر وتعمل كأول مادة يسمعها الجمهور من العالم الجديد."
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "k": "تاريخ الكشف",
+    "v": "12 ديسمبر 2026"
+   },
+   {
+    "k": "المؤلف",
+    "v": "Blanck Mass (Ivor Novello)"
+   },
+   {
+    "k": "أغنية العنوان",
+    "v": "«Your Eyes» بصوت Ella Boh"
+   },
+   {
+    "k": "إصدار الأغنية",
+    "v": "18 ديسمبر 2026"
+   },
+   {
+    "k": "إصدار اللعبة",
+    "v": "28 يناير 2027"
+   },
+   {
+    "k": "آلات مميزة",
+    "v": "biwa وhichiriki وshakuhachi"
+   }
+  ],
+  "links": [
+   {
+    "label": "الخبر — PlayStation Blog، 12 ديسمبر 2026",
+    "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+    "checked_at": "2026-12-13"
+   },
+   {
+    "label": "اللعبة على PlayStation",
+    "url": "https://www.playstation.com/en-us/games/until-dawn-2/",
+    "checked_at": "2026-12-13"
+   }
+  ],
+  "sources": [
+   {
+    "name": "PlayStation Blog — The music of Until Dawn 2 (12 ديسمبر 2026)",
+    "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/"
+   },
+   {
+    "name": "PlayStation — Until Dawn 2",
+    "url": "https://www.playstation.com/en-us/games/until-dawn-2/"
+   }
+  ],
+  "tags": [
+   "Until Dawn 2",
+   "PlayStation",
+   "ألعاب",
+   "موسيقى"
+  ],
+  "verified": true,
+  "notes": "المعلومات من بيان بلايستيشن الرسمي؛ لم نسمع الأغنية ولا الموسيقى، وتاريخ إصدار اللعبة كما ورد في البيان.",
+  "cover": [
+   "ألعاب",
+   "PlayStation"
+  ],
+  "published": "2026-12-13",
+  "status": "موثق",
+  "primary": [
+   {
+    "label": "اللعبة — Until Dawn 2 على PlayStation",
+    "url": "https://www.playstation.com/en-us/games/until-dawn-2/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "news": [],
+  "value": [
+   {
+    "k": "ما تحصل عليه الآن",
+    "v": "أغنية العنوان على البث في 18 ديسمبر قبل اللعبة"
+   },
+   {
+    "k": "هوية الجزء الثاني",
+    "v": "رعب استوائي في أكيشيما بدل ثلوج الجبل الأسود"
+   },
+   {
+    "k": "خلفية المؤلف",
+    "v": "موسيقى تجريبية ضجيجية وأوركسترالية هجينة"
+   },
+   {
+    "k": "موعد اللعب",
+    "v": "28 يناير 2027"
+   }
+  ],
+  "image": {
+   "kind": "source",
+   "src_url": "https://blog.playstation.com/tachyon/2026/12/6b74010efad710d09ca86d50747a03080cf18a29-scaled.jpg",
+   "referer": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+   "source_page": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+   "source_name": "PlayStation Blog — 12 ديسمبر 2026",
+   "credit": "صورة: PlayStation Blog، 12 ديسمبر 2026",
+   "license": "صورة من المصدر، مستخدمة مع الإسناد",
+   "alt": "صورة من خبر موسيقى Until Dawn 2 على مدونة بلايستيشن",
+   "crop": "asis",
+   "file": "assets/img/games-until-dawn-2-music-2026-12-12.jpg"
+  },
+  "evidence": {
+   "checked_at": "2026-12-13",
+   "shots": [
+    {
+     "file": "assets/ev/games-until-dawn-2-music-2026-12-12-obj.jpg",
+     "source_url": "https://www.playstation.com/en-us/games/until-dawn-2/",
+     "source_name": "PlayStation — Until Dawn 2",
+     "credit": "لقطة شاشة: قناص الجديد — صفحة اللعبة على PlayStation",
+     "caption": "صفحة Until Dawn 2 على PlayStation كما ظهرت عند الرصد صباح 13 ديسمبر 2026.",
+     "captured_at": "2026-12-13"
+    }
+   ],
+   "read_at": "13 ديسمبر 2026، 07:06 صباحاً بتوقيت القاهرة"
+  },
+  "news_note": "بيان بلايستيشن الرسمي عن الموسيقى قرأناه كاملاً، لكن متصفحنا لم يستطع تحميل صفحة المدونة نفسها (خطأ وسيط 502) فلم نلتقط لها لقطة، واللقطة المرفقة لصفحة اللعبة على PlayStation."
+ },
+ {
+  "id": "apps-android-auto-open-beta-2026-12-12",
+  "slug": "apps-android-auto-open-beta-2026-12-12",
+  "kind": "خبر",
+  "title": "أندرويد أوتو يفتح بيتا التصميم الجديد للجميع بلا سقف مشاركين",
+  "seo_title": "أندرويد أوتو: بيتا مفتوحة للجميع بالتصميم الجديد | قناص الجديد",
+  "seo_desc": "جوجل فتحت بيتا أندرويد أوتو للجميع بلا حد للمشاركين مع التصميم الجديد، بشرط شاشة لمس في السيارة، بحسب تقرير 9to5Google في 12 ديسمبر 2026.",
+  "excerpt": "برنامج بيتا أندرويد أوتو كان ممتلئاً دائماً؛ الآن صار مفتوحاً لكل من يريد تجربة التصميم الجديد، مع تحسينات تطبيقات، وشرط مؤقت لسيارات بشاشة لمس.",
+  "category": "mobile-apps",
+  "subcategory": "أندرويد",
+  "date": "2026-12-12",
+  "event_date": "2026-12-12",
+  "body": [
+   {
+    "h": "ما تغيّر",
+    "p": [
+     "ذكر 9to5Google في 12 ديسمبر 2026 أن جوجل فتحت برنامج بيتا أندرويد أوتو لكل من يريد تجربة التصميم الجديد، وأن البرنامج الذي كان «ممتلئاً» باستمرار لم يبقَ له سقف لعدد المشاركين.",
+     "وتضم النسخة الجديدة عدداً من الميزات المضافة وتحديثات لتطبيقات قائمة، بحسب التقرير الذي يصف واجهة مصممة حول المحادثة مع Gemini."
+    ]
+   },
+   {
+    "h": "الشروط",
+    "p": [
+     "هناك قيود قليلة: أهمها أن السيارات التي لا تحتوي شاشة لمس غير مدعومة في الوقت الحالي، وقالت جوجل إن الدعم سيأتي في تحديث لاحق. والتسجيل يتم من صفحة البرنامج في متجر Play، ويمكن الخروج منه في أي وقت من الصفحة نفسها."
+    ]
+   },
+   {
+    "h": "لماذا يهم",
+    "p": [
+     "بيتا مغلقة تعني أن معظم المستخدمين لا يرون التصميم الجديد إلا بعد شهور؛ وفتحها يعني أن أي مالك سيارة بشاشة لمس يستطيع تجربة الواجهة الآن والإبلاغ عن مشاكلها قبل وصولها للجميع."
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "k": "تاريخ التقرير",
+    "v": "12 ديسمبر 2026"
+   },
+   {
+    "k": "حالة البيتا",
+    "v": "مفتوحة بلا سقف مشاركين"
+   },
+   {
+    "k": "شرط مؤقت",
+    "v": "شاشة لمس في السيارة"
+   },
+   {
+    "k": "مكان التسجيل",
+    "v": "صفحة التطبيق في متجر Play"
+   }
+  ],
+  "links": [
+   {
+    "label": "التقرير — 9to5Google، 12 ديسمبر 2026",
+    "url": "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/",
+    "checked_at": "2026-12-13"
+   },
+   {
+    "label": "التطبيق — متجر Play",
+    "url": "https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead",
+    "checked_at": "2026-12-13"
+   }
+  ],
+  "sources": [
+   {
+    "name": "9to5Google — Google opens Android Auto beta to everyone (12 ديسمبر 2026)",
+    "url": "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/"
+   },
+   {
+    "name": "Google Play — Android Auto",
+    "url": "https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead"
+   }
+  ],
+  "tags": [
+   "أندرويد أوتو",
+   "جوجل",
+   "تطبيقات",
+   "بيتا"
+  ],
+  "verified": true,
+  "notes": "التفاصيل من تقرير 9to5Google ولم نرَ إعلاناً رسمياً من جوجل؛ صفحة Play تفتح لكنها لا تؤكد شروط البيتا بنفسها.",
+  "cover": [
+   "تطبيقات",
+   "جوجل"
+  ],
+  "published": "2026-12-13",
+  "status": "موثق",
+  "primary": [
+   {
+    "label": "التطبيق — Android Auto على متجر Play",
+    "url": "https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead",
+    "checked": "2026-12-13"
+   }
+  ],
+  "news": [],
+  "value": [
+   {
+    "k": "ما يتغيّر للمستخدم",
+    "v": "الدخول للبيتا صار متاحاً بلا انتظار أو سقف"
+   },
+   {
+    "k": "من هو مستثنى الآن",
+    "v": "سيارات بلا شاشة لمس"
+   },
+   {
+    "k": "كيف تخرج",
+    "v": "من صفحة البرنامج نفسها في متجر Play"
+   },
+   {
+    "k": "حدّ الخبر",
+    "v": "مبني على تقرير صحفي لا على بيان من جوجل"
+   }
+  ],
+  "image": {
+   "kind": "screenshot",
+   "src_url": "https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead",
+   "referer": "https://play.google.com/",
+   "source_page": "https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead",
+   "source_name": "Google Play — Android Auto",
+   "credit": "لقطة شاشة: قناص الجديد — صفحة Android Auto على متجر Play",
+   "license": "لقطة من صفحة التطبيق الرسمية، مستخدمة مع الإسناد",
+   "alt": "صفحة تطبيق Android Auto على متجر Google Play",
+   "crop": "asis",
+   "file": "assets/img/apps-android-auto-open-beta-2026-12-12.jpg"
+  },
+  "evidence": {
+   "checked_at": "2026-12-13",
+   "shots": [
+    {
+     "file": "assets/ev/apps-android-auto-open-beta-2026-12-12-obj.jpg",
+     "source_url": "https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead",
+     "source_name": "Google Play — Android Auto",
+     "credit": "لقطة شاشة: قناص الجديد — متجر Play",
+     "caption": "صفحة Android Auto على متجر Play كما ظهرت عند الرصد صباح 13 ديسمبر 2026.",
+     "captured_at": "2026-12-13"
+    }
+   ],
+   "read_at": "13 ديسمبر 2026، 07:06 صباحاً بتوقيت القاهرة"
+  },
+  "news_note": "التقرير الصحفي هو مصدر الخبر، ولا نضيف كروت تغطية أخرى؛ اللقطة من صفحة التطبيق الرسمية."
  }
 ]

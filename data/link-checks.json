@@ -44,7 +44,7 @@
   "status": 200
  },
  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": {
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-14",
   "status": 200
  },
  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": {
@@ -77,6 +77,10 @@
  },
  "https://consumer.huawei.com/eg/headphones/freebuds-neo/": {
   "checked_at": "2026-12-12",
+  "status": 200
+ },
+ "https://cpn.sega-account.com/vote": {
+  "checked_at": "2026-12-14",
   "status": 200
  },
  "https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder": {
@@ -136,7 +140,7 @@
   "status": 200
  },
  "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-14",
   "status": 200
  },
  "https://huggingface.co/blog/qwen4": {
@@ -144,11 +148,11 @@
   "status": 200
  },
  "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets": {
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-14",
   "status": 200
  },
  "https://huggingface.co/collections/nvidia/nemotron-pre-training-datasets": {
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-14",
   "status": 200
  },
  "https://huggingface.co/google/medgemma-2-26B-A4B-it": {
@@ -236,7 +240,7 @@
   "status": 200
  },
  "https://openai.com/index/reconstructing-molecular-structures-with-ai/": {
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-14",
   "status": 200
  },
  "https://openai.com/index/violence-interventions-in-chatgpt": {
@@ -263,12 +267,20 @@
   "checked_at": "2026-12-13",
   "status": 200
  },
+ "https://play.google.com/store/apps/details?id=com.whatsapp": {
+  "checked_at": "2026-12-14",
+  "status": 200
+ },
  "https://regameit.com/aeterna-lucis-review/": {
   "checked_at": "2026-12-12",
   "status": 200
  },
  "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/": {
   "checked_at": "2026-12-12",
+  "status": 200
+ },
+ "https://segauniverse.sega.jp/": {
+  "checked_at": "2026-12-14",
   "status": 200
  },
  "https://sharmax.com/eg_en/blog/sharmax-debuts-in-egypt-with-big-showroom-opening-in-cairo/": {
@@ -443,6 +455,10 @@
   "checked_at": "2026-12-12",
   "status": 200
  },
+ "https://www.gsmarena.com/whatsapp_call_screening_android_beta_users-news-75895.php": {
+  "checked_at": "2026-12-14",
+  "status": 200
+ },
  "https://www.instagram.com/reel/Df75UFJhiP_/": {
   "checked_at": "2026-12-12",
   "status": 200
@@ -509,6 +525,10 @@
  },
  "https://www.shoroukbookstores.com/books/view.aspx?id=503cca1f-1286-4474-8b9c-537e0b5cf73f": {
   "checked_at": "2026-12-12",
+  "status": 200
+ },
+ "https://www.techpowerup.com/355782/sega-lets-fans-vote-on-which-classics-return-to-the-spotlight-in-2027": {
+  "checked_at": "2026-12-14",
   "status": 200
  },
  "https://www.tiktok.com/@anaisha.torres/video/7711130699729816846": {

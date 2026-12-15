@@ -467,6 +467,10 @@
   "checked_at": "2026-12-15",
   "status": 200
  },
+ "https://www.goldrate24.com/gold-prices/middle-east/egypt/": {
+  "checked_at": "2026-12-15",
+  "status": 200
+ },
  "https://www.google.com/maps/search/?api=1&query=Floating+Cups+Cairo+La+Viennoise": {
   "checked_at": "2026-12-15",
   "status": 200

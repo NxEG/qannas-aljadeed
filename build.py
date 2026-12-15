@@ -603,7 +603,14 @@ def build_sitemap():
         xml.append(f"<url><loc>{loc}</loc><lastmod>{lastmod}</lastmod></url>")
     xml.append("</urlset>")
     write("sitemap.xml", "\n".join(xml))
-    write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+    # a dated copy with the same content, so each edition gives Google a URL it
+    # has never tried to fetch before; sitemap.xml stays in place.
+    edition = max((it.get("published") or it["date"]) for it in items)
+    stamp = edition.replace("-", "")
+    write(f"sitemap-{stamp}.xml", "\n".join(xml))
+    write("robots.txt", (f"User-agent: *\nAllow: /\n"
+                         f"Sitemap: {BASE}/sitemap.xml\n"
+                         f"Sitemap: {BASE}/sitemap-{stamp}.xml\n"))
     write(".nojekyll", "")
     # files that must survive a rebuild (search-console verification, etc.)
     st = os.path.join(ROOT, "static")

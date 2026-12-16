@@ -603,14 +603,10 @@ def build_sitemap():
         xml.append(f"<url><loc>{loc}</loc><lastmod>{lastmod}</lastmod></url>")
     xml.append("</urlset>")
     write("sitemap.xml", "\n".join(xml))
-    # a dated copy with the same content, so each edition gives Google a URL it
-    # has never tried to fetch before; sitemap.xml stays in place.
-    edition = max((it.get("published") or it["date"]) for it in items)
-    stamp = edition.replace("-", "")
-    write(f"sitemap-{stamp}.xml", "\n".join(xml))
+    # one sitemap at a fixed address that is rewritten on every build. A dated
+    # filename dies the next day and leaves robots.txt pointing at a 404.
     write("robots.txt", (f"User-agent: *\nAllow: /\n"
-                         f"Sitemap: {BASE}/sitemap.xml\n"
-                         f"Sitemap: {BASE}/sitemap-{stamp}.xml\n"))
+                         f"Sitemap: {BASE}/sitemap.xml\n"))
     write(".nojekyll", "")
     # files that must survive a rebuild (search-console verification, etc.)
     st = os.path.join(ROOT, "static")

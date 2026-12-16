@@ -8,11 +8,15 @@
   "status": 200
  },
  "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/": {
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-16",
   "status": 200
  },
  "https://ajel.sa/international/unzasz6r5": {
   "checked_at": "2026-12-15",
+  "status": 200
+ },
+ "https://al-ain.com/article/al-shami-five-new-songs": {
+  "checked_at": "2026-12-16",
   "status": 200
  },
  "https://aleph-lam.com/2026/11/12/%d8%a5%d9%85%d8%b1%d8%a3%d8%a9-%d9%81%d9%8a-%d9%85%d9%87%d8%a8-%d8%a7%d9%84%d8%a3%d8%b2%d8%b1%d9%82-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%aa%d9%85%d8%a7%d8%b1%d8%a7-%d8%b4%d9%84%d9%87%d9%88%d8%a8/": {
@@ -56,7 +60,7 @@
   "status": 200
  },
  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": {
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-16",
   "status": 200
  },
  "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/": {
@@ -64,7 +68,7 @@
   "status": 200
  },
  "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/": {
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-16",
   "status": 200
  },
  "https://caiedit.com/ar/p/30-north-coffee-mall-of-mansoura-alexandria-branches-cai-20261201": {
@@ -125,6 +129,10 @@
  },
  "https://github.com/hikashop-nicolas/omnitext": {
   "checked_at": "2026-12-15",
+  "status": 200
+ },
+ "https://global.nissannews.com/en/releases/the-gt-spirit-lives-on_nissan-unveils-the-new-skyline": {
+  "checked_at": "2026-12-16",
   "status": 200
  },
  "https://grok.com/build": {
@@ -199,6 +207,10 @@
   "checked_at": "2026-12-10",
   "status": 404
  },
+ "https://music.apple.com/eg/album/hawiyya/6846401709": {
+  "checked_at": "2026-12-16",
+  "status": 200
+ },
  "https://music.apple.com/eg/album/live-from-yt-music-nights/6843804387": {
   "checked_at": "2026-12-15",
   "status": 200
@@ -216,7 +228,7 @@
   "status": 200
  },
  "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/": {
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-16",
   "status": 200
  },
  "https://open.spotify.com/album/4JAa6OvP2dKM93qyZ1W7Ag": {
@@ -244,7 +256,7 @@
   "status": 200
  },
  "https://openai.com/index/mazda-openai-automotive-design-astra/": {
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-16",
   "status": 200
  },
  "https://openai.com/index/meet-skydive/": {
@@ -260,7 +272,7 @@
   "status": 200
  },
  "https://openai.com/index/violence-interventions-in-chatgpt/": {
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-16",
   "status": 200
  },
  "https://pitchfork.com/reviews/albums/snoh-aalegra-legendary-love/": {
@@ -276,7 +288,7 @@
   "status": 200
  },
  "https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead": {
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-16",
   "status": 200
  },
  "https://play.google.com/store/apps/details?id=com.whatsapp": {
@@ -372,7 +384,7 @@
   "status": 200
  },
  "https://www.almasraf.news/gold_prices/egypt/": {
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-16",
   "status": 404
  },
  "https://www.almasryalyoum.com/news/details/4414327": {
@@ -455,6 +467,10 @@
   "checked_at": "2026-12-15",
   "status": 200
  },
+ "https://www.elbalad.news/7219278": {
+  "checked_at": "2026-12-16",
+  "status": 200
+ },
  "https://www.ema.europa.eu/en/medicines/human/EPAR/frehemgo": {
   "checked_at": "2026-12-15",
   "status": 200
@@ -489,6 +505,10 @@
  },
  "https://www.instagram.com/reel/Df75UFJhiP_/": {
   "checked_at": "2026-12-15",
+  "status": 200
+ },
+ "https://www.isagha.com/prices": {
+  "checked_at": "2026-12-16",
   "status": 200
  },
  "https://www.kheirzaman.com/en/deals": {
@@ -535,8 +555,12 @@
   "checked_at": "2026-12-15",
   "status": 200
  },
+ "https://www.nintendo.com/sg/news/article/5imwiAebm3zuX5NdXu2bGc": {
+  "checked_at": "2026-12-16",
+  "status": 200
+ },
  "https://www.playstation.com/en-us/games/until-dawn-2/": {
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-16",
   "status": 200
  },
  "https://www.rollingstone.com/music/music-album-reviews/u2-carnaval-de-luz-album-review-1235645569/": {
@@ -558,6 +582,14 @@
  "https://www.techpowerup.com/355782/sega-lets-fans-vote-on-which-classics-return-to-the-spotlight-in-2027": {
   "checked_at": "2026-12-14",
   "status": 200
+ },
+ "https://www.theduskbloods.jp/index.html": {
+  "checked_at": "2026-12-16",
+  "status": 200
+ },
+ "https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(26)00608-5/fulltext": {
+  "checked_at": "2026-12-16",
+  "status": 403
  },
  "https://www.tiktok.com/@anaisha.torres/video/7711130699729816846": {
   "checked_at": "2026-12-15",
@@ -631,6 +663,10 @@
   "checked_at": "2026-12-15",
   "status": 200
  },
+ "https://www.uclahealth.org/news/release/glp-1-tirzepatide-shown-be-less-effective-real-world": {
+  "checked_at": "2026-12-16",
+  "status": 403
+ },
  "https://www.windowscentral.com/microsoft/windows-11/i-found-9-changes-coming-to-windows-11-in-december-including-a-new-search": {
   "checked_at": "2026-12-15",
   "status": 200
@@ -652,7 +688,7 @@
   "status": 200
  },
  "https://www.xbox.com/en-us/games/halo-campaign-evolved": {
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-16",
   "status": 200
  },
  "https://www.youm7.com/story/2026/11/12/%D8%B1%D9%88%D8%A7%D9%8A%D8%A9-%C2%AB%D8%A7%D9%86%D8%AE%D8%AF%D8%B9%D9%86%D8%A7%C2%BB-%D9%84%D9%80-%D8%AF%D9%8A%D9%86%D8%A7-%D8%B4%D8%AD%D8%A7%D8%AA%D8%A9-%D8%A8%D8%B9%D8%AA%D8%A8-%D8%B9%D9%84%D9%8A%D9%83-%D9%8A%D8%A7-%D8%B2%D9%85%D9%86/7615697": {

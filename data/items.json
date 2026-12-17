@@ -605,7 +605,8 @@
    },
    {
     "name": "إعلان المنتدى الرسمي لكرسر",
-    "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623"
+    "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+    "blocked_note": "429 من forum.cursor.com لفاحصنا الآلي (تحديد معدل الطلبات). فحصنا الصفحة في متصفح كامل (كروم) بتاريخ 2026-12-17 الساعة 08:57 بتوقيت القاهرة، وعُرض إعلان «Cursor is now Grok Build» كاملاً في قسم Announcements."
    }
   ],
   "tags": [
@@ -1297,7 +1298,8 @@
   "sources": [
    {
     "name": "يورونيوز عربية (26 نوفمبر 2026)",
-    "url": "https://arabic.euronews.com/2026/11/26/discovery-of-a-biological-pathway-that-enables-muscles-to-absorb-glucose-without-insulin"
+    "url": "https://arabic.euronews.com/2026/11/26/discovery-of-a-biological-pathway-that-enables-muscles-to-absorb-glucose-without-insulin",
+    "blocked_note": "406 من arabic.euronews.com لفاحصنا الآلي. فحصنا الصفحة في متصفح كامل (كروم) بتاريخ 2026-12-17 الساعة 08:57 بتوقيت القاهرة، وعُرض الخبر بعنوانه العربي «اكتشاف مسار بيولوجي يتيح للعضلات امتصاص السكر دون إنسولين»."
    },
    {
     "name": "بيان الجامعة — University of Cincinnati",

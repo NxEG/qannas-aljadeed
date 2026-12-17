@@ -56,7 +56,7 @@
   "status": 200
  },
  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": {
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-17",
   "status": 200
  },
  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": {
@@ -92,7 +92,7 @@
   "status": 200
  },
  "https://cpn.sega-account.com/vote": {
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-17",
   "status": 200
  },
  "https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder": {
@@ -156,7 +156,7 @@
   "status": 200
  },
  "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-17",
   "status": 200
  },
  "https://huggingface.co/blog/qwen4": {
@@ -164,11 +164,11 @@
   "status": 200
  },
  "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets": {
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-17",
   "status": 200
  },
  "https://huggingface.co/collections/nvidia/nemotron-pre-training-datasets": {
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-17",
   "status": 200
  },
  "https://huggingface.co/google/medgemma-2-26B-A4B-it": {
@@ -231,6 +231,10 @@
   "checked_at": "2026-12-16",
   "status": 200
  },
+ "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/": {
+  "checked_at": "2026-12-17",
+  "status": 200
+ },
  "https://open.spotify.com/album/4JAa6OvP2dKM93qyZ1W7Ag": {
   "checked_at": "2026-12-15",
   "status": 200
@@ -264,7 +268,7 @@
   "status": 200
  },
  "https://openai.com/index/reconstructing-molecular-structures-with-ai/": {
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-17",
   "status": 200
  },
  "https://openai.com/index/violence-interventions-in-chatgpt": {
@@ -292,7 +296,7 @@
   "status": 200
  },
  "https://play.google.com/store/apps/details?id=com.whatsapp": {
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-17",
   "status": 200
  },
  "https://regameit.com/aeterna-lucis-review/": {
@@ -304,7 +308,7 @@
   "status": 200
  },
  "https://segauniverse.sega.jp/": {
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-17",
   "status": 200
  },
  "https://sharmax.com/eg_en/blog/sharmax-debuts-in-egypt-with-big-showroom-opening-in-cairo/": {
@@ -325,6 +329,10 @@
  },
  "https://store.steampowered.com/app/3296060/Escape_Academy_2_Back_2_School/": {
   "checked_at": "2026-12-15",
+  "status": 200
+ },
+ "https://store.steampowered.com/app/4223290/Mega_Man_Dual_Override/": {
+  "checked_at": "2026-12-17",
   "status": 200
  },
  "https://support.apple.com/en-us/100100": {
@@ -500,7 +508,7 @@
   "status": 200
  },
  "https://www.gsmarena.com/whatsapp_call_screening_android_beta_users-news-75895.php": {
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-17",
   "status": 200
  },
  "https://www.instagram.com/reel/Df75UFJhiP_/": {
@@ -580,7 +588,7 @@
   "status": 200
  },
  "https://www.techpowerup.com/355782/sega-lets-fans-vote-on-which-classics-return-to-the-spotlight-in-2027": {
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-17",
   "status": 200
  },
  "https://www.theduskbloods.jp/index.html": {
@@ -589,6 +597,10 @@
  },
  "https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(26)00608-5/fulltext": {
   "checked_at": "2026-12-16",
+  "status": 403
+ },
+ "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00441-9/abstract": {
+  "checked_at": "2026-12-17",
   "status": 403
  },
  "https://www.tiktok.com/@anaisha.torres/video/7711130699729816846": {

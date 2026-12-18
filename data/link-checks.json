@@ -271,6 +271,10 @@
   "checked_at": "2026-12-18",
   "status": 404
  },
+ "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827706027": {
+  "checked_at": "2026-12-18",
+  "status": 200
+ },
  "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/": {
   "checked_at": "2026-12-18",
   "status": 200

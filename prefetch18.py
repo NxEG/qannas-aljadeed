@@ -37,7 +37,7 @@ for x in items:
 
 
 def resolve(u):
-  for _try in (0,1):
+  for _try in (0,1,2):
     try:
         r = subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "%{http_code} %{url_effective}",
                             "-m", "35", "-L", "-A", UA, u],
@@ -45,7 +45,7 @@ def resolve(u):
         parts = (r.stdout or "").strip().split(" ", 1)
         code = int(parts[0]) if parts and parts[0].isdigit() else 0
         final = parts[1] if len(parts) > 1 else u
-        if code:
+        if code and code < 500:
             return u, (200 <= code < 400, code, final)
     except Exception:
         pass

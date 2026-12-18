@@ -2678,7 +2678,7 @@
    {
     "h": "الألبوم",
     "p": [
-     "مع إطلاق لعبة Grand Theft Auto VI في 19 نوفمبر 2026، صدر ألبوم الموسيقى التصويرية «Grand Theft Auto VI: Original Score» بالتعاون بين Because Music وEd Banger Records وRockstar Games، ويضم أعمالاً أصلية كتبت للعبة."
+     "صدرت لعبة Grand Theft Auto VI في 19 نوفمبر 2026 بحسب إعلان روكستار وصفحة تيك-تو للمستثمرين، ثم صدر ألبوم الموسيقى التصويرية «Grand Theft Auto VI: Original Score» على Apple Music في 11 ديسمبر 2026 بحسب صفحة الألبوم نفسها، وهو من Because Music وEd Banger Records وRockstar Games ويضم أعمالاً أصلية كتبت للعبة."
     ]
    },
    {
@@ -2697,8 +2697,12 @@
   ],
   "facts": [
    {
-    "k": "تاريخ صدور اللعبة والألبوم",
-    "v": "19 نوفمبر 2026"
+    "k": "تاريخ إصدار اللعبة",
+    "v": "19 نوفمبر 2026، بحسب روكستار وتيك-تو"
+   },
+   {
+    "k": "تاريخ إصدار الألبوم على Apple Music",
+    "v": "11 ديسمبر 2026، بحسب صفحة الألبوم على أبل"
    },
    {
     "k": "الجهات",
@@ -2742,6 +2746,18 @@
    {
     "name": "Virlo — Instagram Trends This Week (2 ديسمبر 2026)",
     "url": "https://virlo.ai/instagram-trends"
+   },
+   {
+    "name": "Rockstar Newswire — Grand Theft Auto VI Now Available (19 نوفمبر 2026)",
+    "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+   },
+   {
+    "name": "Take-Two Interactive — Grand Theft Auto VI Now Available (19 نوفمبر 2026)",
+    "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-now-available"
+   },
+   {
+    "name": "Apple Music — Grand Theft Auto VI: Original Score (إصدار 11 ديسمبر 2026)",
+    "url": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827706027"
    }
   ],
   "tags": [
@@ -2852,7 +2868,7 @@
     "summary": "يقدم الخبر أغنية «Pusher» كأول مقطع من الألبوم، ويذكر تاريخ الإصدار 11 ديسمبر. وهو المصدر الذي يربط بين اسم المؤلفين وتاريخ الطرح وعدد المقطوعات في إعلان واحد."
    }
   ],
-  "internal_note": "صيانة 18 ديسمبر 2026: المعرّف القديم على Apple Music (6827656134) صار يعيد 404 بعد إعادة إصدار الألبوم. تحققنا من المعرّف الجديد 6827706027 بفتح صفحته في المتصفح: نفس الاسم «Grand Theft Auto VI: Original Score»، نفس الفنان Justice، و52 صف أغنية على الصفحة و52 مقطعاً في بيانات أبل، وإصدار 11 ديسمبر 2026، والحقوق Take-Two / Ed Banger / Because Music. استبدلنا الزر الميت بالرابط الحي بموافقة من main."
+  "internal_note": "صيانة 18 ديسمبر 2026: المعرّف القديم على Apple Music (6827656134) صار يعيد 404 بعد إعادة إصدار الألبوم. تحققنا من المعرّف الجديد 6827706027 بفتح صفحته في المتصفح: نفس الاسم «Grand Theft Auto VI: Original Score»، نفس الفنان Justice، و52 صف أغنية على الصفحة و52 مقطعاً في بيانات أبل، وإصدار 11 ديسمبر 2026، والحقوق Take-Two / Ed Banger / Because Music. استبدلنا الزر الميت بالرابط الحي بموافقة من main. | تصحيح 18 ديسمبر 2026 بموافقة main: فُصل تاريخ اللعبة (19 نوفمبر 2026، روكستار/تيك-تو) عن تاريخ إصدار الألبوم على Apple Music (11 ديسمبر 2026، صفحة الألبوم)، وكل تاريخ بجانبه مصدره."
  },
  {
   "id": "steel-cement-2026-12-02",

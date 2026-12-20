@@ -192,7 +192,7 @@ def footer(depth, desc=None):
     return f"""<footer class="site-footer"><div class="wrap">
 <div class="cols">
 <div><h4>{SITE_NAME}</h4><p>{esc(desc or SITE_DESC)}</p>
-<p style="margin-top:10px"><a href="{p}policy/">سياسة المحتوى</a> — نكتب محتوانا بأنفسنا ونوثّق مصادرنا، ونستبعد كل ما يخالفها.</p></div>
+<p style="margin-top:10px"><a href="{p}policy/">سياسة المحتوى</a> · <a href="{p}author/">الكاتب</a> · <a href="{p}contact/">اتصل بنا</a> — نكتب محتوانا بأنفسنا ونوثّق مصادرنا، ونستبعد كل ما يخالفها.</p></div>
 <div><h4>الأقسام</h4><ul>{cols}</ul></div>
 <div><h4>المزيد</h4><ul>{cols2}</ul></div>
 </div>
@@ -607,10 +607,60 @@ def build_policy():
 {footer(1, desc)}"""
     write("policy/index.html", page("سياسة المحتوى — كيف نكتب ونوثّق | " + SITE_NAME, desc, 1, "/policy/", body))
 
+
+def build_author():
+    desc = "من يملك قناص الجديد: ما يُراجع قبل نشر أي مادة، وإفصاح عن استخدام الأدوات، وكيف تتواصل مع الموقع."
+    body = f"""{header(1, "author")}
+<main class="wrap">
+{crumbs(1, [("author/", "الكاتب")])}
+<section class="sec-head"><h1>أحمد عاشور</h1></section>
+<article class="prose">
+<p>قناص الجديد موقع عربي يرصد كل يوم ما يستحق الذكر: أدوات وتطبيقات، ألعاب، موسيقى، اكتشافات طبية، سيارات، عروض وأسعار.</p>
+<h2>ما يُراجع قبل النشر</h2>
+<ul>
+<li>كل مادة تحمل أدلتها: لقطات من صفحات المصادر، بتاريخ رصد مكتوب، وروابط تفتح الشيء المذكور مباشرة.</li>
+<li>الأرقام تُنقل كما تعرضها المنصة نفسها، وأي فرق بين رقمين يُذكر صراحةً بدل اختيار واحد منهما.</li>
+<li>ما لا يمكن التحقق منه يُكتب على أنه غير مؤكد، ولا يُقدَّم كأنه مؤكد.</li>
+</ul>
+<h2>إفصاح</h2>
+<p>الصياغة والتحرير يتمّان بمساعدة أدوات، والمراجعة النهائية ومسؤولية النشر على القائم على الموقع. وسياسة المحتوى كاملة في <a href="../policy/">صفحة السياسة</a>.</p>
+<h2>كيف تتواصل معنا</h2>
+<p>عبر <a href="../contact/">صفحة التواصل</a>: نموذج يصل إلى بريد الموقع مباشرة، والبريد نفسه لا يُعرض على الصفحة.</p>
+</article>
+</main>
+{footer(1, desc)}"""
+    write("author/index.html", page("أحمد عاشور — مالك قناص الجديد | " + SITE_NAME, desc, 1, "/author/", body))
+
+
+def build_contact():
+    desc = "راسل قناص الجديد: تصحيح مادة، أو ملاحظة على مصدر، أو اقتراح موضوع. النموذج يصل مباشرة إلى بريد الموقع."
+    body = f"""{header(1, "contact")}
+<main class="wrap">
+{crumbs(1, [("contact/", "اتصل بنا")])}
+<section class="sec-head"><h1>اتصل بنا</h1></section>
+<article class="prose">
+<p>استخدم النموذج ده لتصحيح مادة، أو للتنبيه إلى رابط لم يعد يفتح، أو لاقتراح موضوع. الرسالة تصل إلى بريد الموقع مباشرة، والبريد نفسه لا يُعرض على الصفحة.</p>
+<form class="cform" action="https://api.web3forms.com/submit" method="POST" accept-charset="utf-8">
+<input type="hidden" name="access_key" value="980be367-ce43-4e26-ac7d-12f7ddc91c86">
+<input type="hidden" name="subject" value="قناص — رسالة جديدة">
+<input type="hidden" name="from_name" value="قناص الجديد — نموذج التواصل">
+<label class="fl"><span>اسمك</span><input type="text" name="name" required autocomplete="name"></label>
+<label class="fl"><span>بريدك (لا يُنشر)</span><input type="email" name="email" required autocomplete="email"></label>
+<label class="fl"><span>رابط الصفحة (اختياري)</span><input type="text" name="page" inputmode="url"></label>
+<label class="fl"><span>رسالتك</span><textarea name="message" rows="6" required></textarea></label>
+<button class="btn" type="submit">إرسال</button>
+</form>
+</article>
+</main>
+{footer(1, desc)}"""
+    write("contact/index.html", page("اتصل بنا | " + SITE_NAME, desc, 1, "/contact/", body))
+
 def build_sitemap():
     urls = [(BASE + "/", items[0]["date"] if items else "2026-12-02"),
             (BASE + "/categories/", items[0]["date"] if items else "2026-12-02"),
-            (BASE + "/policy/", items[0]["date"] if items else "2026-12-02")]
+            (BASE + "/policy/", items[0]["date"] if items else "2026-12-02"),
+            (BASE + "/author/", items[0]["date"] if items else "2026-12-02"),
+            (BASE + "/contact/", items[0]["date"] if items else "2026-12-02")]
     for c in cats:
         own = [it["date"] for it in items if it["category"] == c["slug"]]
         if not own:
@@ -638,6 +688,8 @@ reset_out()
 build_home()
 build_categories_page()
 build_policy()
+build_author()
+build_contact()
 build_404()
 for c in cats: build_category(c)
 for it in items: build_item(it)

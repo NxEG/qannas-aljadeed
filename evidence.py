@@ -48,8 +48,27 @@ def render_block(it, p, esc, ar_date):
                    'وأرقام «أعلى فيديو» في النص أعلاه هي التي تعرضها لوحة التريند نفسها؛ نذكر الرقمين كما ظهرا ولا نختار أحدهما.</p>'
                    f'<div class="ev-trends">{blocks}</div>')
     read_note = f'<p class="ev-read">وقت القراءة: {esc(evd["read_at"])}.</p>' if evd.get("read_at") else ""
+    n_shots = len(shots)
+    n_ex = sum(len(t.get("examples") or []) for t in trs)
+    hosts = []
+    for s_ in shots:
+        h_ = re.sub(r"^https?://(www\.)?", "", s_.get("source_url") or "").split("/")[0]
+        if h_ and h_ not in hosts:
+            hosts.append(h_)
+    for t_ in trs:
+        for x_ in (t_.get("examples") or []):
+            h_ = re.sub(r"^https?://(www\.)?", "", x_.get("source_url") or "").split("/")[0]
+            if h_ and h_ not in hosts:
+                hosts.append(h_)
+    parts = []
+    if n_shots:
+        parts.append("%d %s من صفحات المصادر نفسها" % (n_shots, "لقطة" if n_shots == 1 else "لقطات"))
+    if n_ex:
+        parts.append("%d %s موثقًا من المنصة" % (n_ex, "مثال" if n_ex == 1 else "أمثلة"))
+    src = " و".join(parts) if parts else "روابط مباشرة"
+    host_txt = ("، من %s" % "، ".join(hosts[:3])) if hosts else ""
     return ('<h2>الأدلة: لقطات وروابط محققة</h2>'
-            f'<p class="ev-note">كل ما في هذه المادة فتحناه بأنفسنا يوم النشر: اللقطات من الصفحات نفسها، محفوظة عندنا، '
+            f'<p class="ev-note">فتحنا هذه المادة بأنفسنا يوم النشر: {src}{host_txt}، محفوظة عندنا، '
             f'وعليها تاريخ الرصد، وكل رابط يفتح الشيء المذكور مباشرة. تاريخ التحقق: {ar_date(evd["checked_at"])}.</p>'
             f'{read_note}{gal}{tr_html}')
 

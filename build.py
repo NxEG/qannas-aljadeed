@@ -185,14 +185,14 @@ def header(depth, active=""):
 <nav class="main-nav" aria-label="التنقل الرئيسي">{links}</nav>
 </div></header>"""
 
-def footer(depth):
+def footer(depth, desc=None):
     p = prefix(depth)
     cols = "".join(f'<li><a href="{p}category/{c["slug"]}/">{esc(c["name"])}</a></li>' for c in cats[:10])
     cols2 = "".join(f'<li><a href="{p}category/{c["slug"]}/">{esc(c["name"])}</a></li>' for c in cats[10:])
     return f"""<footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4>{SITE_NAME}</h4><p>{esc(SITE_DESC)}</p>
-<p style="margin-top:10px">نكتب محتوانا بأنفسنا ونوثّق مصادرنا. ونستبعد من الصور والمحتوى: العُري أو الإيحاء الجنسي، ورموز الأديان الأخرى، والقمار، والتمويل بالفوائد أو التداول بالهامش.</p></div>
+<div><h4>{SITE_NAME}</h4><p>{esc(desc or SITE_DESC)}</p>
+<p style="margin-top:10px"><a href="{p}policy/">سياسة المحتوى</a> — نكتب محتوانا بأنفسنا ونوثّق مصادرنا، ونستبعد كل ما يخالفها.</p></div>
 <div><h4>الأقسام</h4><ul>{cols}</ul></div>
 <div><h4>المزيد</h4><ul>{cols2}</ul></div>
 </div>
@@ -410,7 +410,7 @@ def build_category(c):
 <div class="cards" id="cards" data-count="{len(cat_items)}">{listing}</div>
 {cross_sec}
 </main>
-{footer(2)}"""
+{footer(2, desc)}"""
     write(f"category/{slug}/index.html",
           page(f"{c['name']} — كل جديد اليوم بمصادره | {SITE_NAME}", desc, 2, f"/category/{slug}/",
                body, extra_head=('<meta name="robots" content="noindex,follow">' if not cat_items else "") +
@@ -419,6 +419,8 @@ def build_category(c):
 
 # ---------- all categories ----------
 def build_categories_page():
+    desc = ("خريطة أقسام قناص الجديد كاملة: التسعة عشر قسماً كلها مع أقسامها الفرعية "
+            "وعدد المواد المنشورة في كل قسم حتى اليوم.")
     cat_cards = "".join(
         f'<a class="cat-card" style="--c:{c["color"]}" href="../category/{c["slug"]}/">'
         f'<div class="c-name">{esc(c["name"])}</div>'
@@ -435,7 +437,7 @@ def build_categories_page():
 <p class="cat-intro">هذه خريطة الموقع كاملة: كل قسم بأقسامه الفرعية وعدد ما نُشر فيه حتى الآن. الأقسام التي لم تحصل على مادة بعد تظهر بعدد صفر، ولا نملؤها بمادة ضعيفة.</p>
 <div class="cat-grid">{cat_cards}</div>
 </main>
-{footer(1)}"""
+{footer(1, desc)}"""
     write("categories/index.html",
           page(f"كل الأقسام التسعة عشر في قناص الجديد — خريطة الموقع",
                "خريطة أقسام قناص الجديد كاملة: التسعة عشر قسماً كلها مع أقسامها الفرعية وعدد المواد المنشورة في كل قسم حتى الآن.",
@@ -444,6 +446,7 @@ def build_categories_page():
 # ---------- item pages ----------
 def build_item(it):
     p = "../../"
+    desc = it["seo_desc"]
     cat = catmap[it["category"]]
     facts = ""
     if it.get("facts"):
@@ -557,7 +560,7 @@ def build_item(it):
 <div class="cards" data-count="{len(related)}">{rel_html}</div>
 </section>
 </main>
-{footer(2)}"""
+{footer(2, desc)}"""
     write(f"item/{it['slug']}/index.html",
           page(it["seo_title"], it["seo_desc"], 2, f"/item/{it['slug']}/", body,
                extra_head=ld_script(ld_article) + ld_script(ld_bc), og_image=og_img, og_type="article"))
@@ -587,9 +590,27 @@ def build_404():
                            base_href="/qannas-aljadeed/"))
 
 # ---------- sitemap & robots ----------
+
+def build_policy():
+    desc = "سياسة المحتوى في قناص الجديد: نكتب محتوانا بأنفسنا، نوثّق كل مصدر، ونستبعد ما يخالف سياستنا."
+    body = f"""{header(1, "policy")}
+<main class="wrap">
+{crumbs(1, [("policy/", "سياسة المحتوى")])}
+<section class="sec-head"><h1>سياسة المحتوى</h1></section>
+<article class="prose">
+<p>نكتب محتوانا بأنفسنا ونوثّق مصادرنا.</p>
+<p>ونستبعد من الصور والمحتوى: العُري أو الإيحاء الجنسي، ورموز الأديان الأخرى، والقمار، والتمويل بالفوائد أو التداول بالهامش.</p>
+<p>كل مادة منشورة تحمل أدلتها: لقطات من صفحات المصادر، بتاريخ رصد مكتوب، وروابط تفتح الشيء المذكور مباشرة. وإن تعذّر فتح رابط قديم، نذكر ذلك صراحةً في المادة ولا نستبدله برابط آخر.</p>
+<p>حين نخطئ في مادة منشورة، نصحّحها ونذكر التصحيح في مكانه، ولا نحذف المادة من عنوانها.</p>
+</article>
+</main>
+{footer(1, desc)}"""
+    write("policy/index.html", page("سياسة المحتوى — كيف نكتب ونوثّق | " + SITE_NAME, desc, 1, "/policy/", body))
+
 def build_sitemap():
     urls = [(BASE + "/", items[0]["date"] if items else "2026-12-02"),
-            (BASE + "/categories/", items[0]["date"] if items else "2026-12-02")]
+            (BASE + "/categories/", items[0]["date"] if items else "2026-12-02"),
+            (BASE + "/policy/", items[0]["date"] if items else "2026-12-02")]
     for c in cats:
         own = [it["date"] for it in items if it["category"] == c["slug"]]
         if not own:
@@ -616,6 +637,7 @@ def build_sitemap():
 reset_out()
 build_home()
 build_categories_page()
+build_policy()
 build_404()
 for c in cats: build_category(c)
 for it in items: build_item(it)

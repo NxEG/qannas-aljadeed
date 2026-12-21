@@ -653,7 +653,7 @@ def build_contact():
 </article>
 </main>
 {footer(1, desc)}"""
-    write("contact/index.html", page("اتصل بنا | " + SITE_NAME, desc, 1, "/contact/", body))
+    write("contact/index.html", page("اتصل بنا — تصحيح مادة أو ملاحظة على مصدر | " + SITE_NAME, desc, 1, "/contact/", body))
 
 def build_sitemap():
     urls = [(BASE + "/", items[0]["date"] if items else "2026-12-02"),

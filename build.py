@@ -504,7 +504,7 @@ def faq_for(it):
             if first:
                 out.append(("ما الذي لا يوضحه المصدر؟", _first_sentence(first)))
             break
-    return out[:4]
+    return out[:4] if len(out) >= 2 else []   # one lonely question is not a FAQ
 
 
 def faq_block(pairs):

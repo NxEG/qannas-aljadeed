@@ -12,6 +12,23 @@ BASE = "https://nxeg.github.io/qannas-aljadeed"
 SITE_NAME = "قناص الجديد"
 SITE_DESC = "رصد يومي لكل جديد يستحق الذكر: أدوات وتطبيقات، ألعاب، موسيقى، اكتشافات طبية، سيارات، عروض، وأسعار اليوم — بمحتوى عربي أصيل ومصادر موثقة."
 
+# The publisher entity, once, with an @id every page can point at. Without it the
+# site has no named publisher: articles carried the name and nothing else.
+ORG_ID = BASE + "/#organization"
+ORG_JSON = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": ORG_ID,
+    "name": SITE_NAME,
+    "url": BASE + "/",
+    "description": SITE_DESC,
+    "logo": {"@type": "ImageObject", "@id": ORG_ID + "#logo",
+             "url": BASE + "/assets/icon-512.png", "width": 512, "height": 512},
+    "image": {"@id": ORG_ID + "#logo"},
+}
+AUTHOR_JSON = {"@type": "Person", "name": "أحمد عاشور", "url": BASE + "/author/"}
+
+
 items = json.load(open(os.path.join(ROOT, "data", "items.json")))
 cats = json.load(open(os.path.join(ROOT, "data", "categories.json")))
 catmap = {c["slug"]: c for c in cats}
@@ -167,6 +184,7 @@ def head(title, desc, depth, canonical_path, extra_head="", og_image=None, og_ty
 <link rel="icon" href="{p}assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="{p}assets/apple-touch-icon.png">
 {extra_head}
+{ld_script(ORG_JSON)}
 </head>"""
 
 def header(depth, active=""):
@@ -354,7 +372,8 @@ def build_home():
         f'<div class="c-count">{sum(1 for it in items if it["category"] == c["slug"])} مادة • {len(c["subs"])} أقسام فرعية</div></a>'
         for c in cats)
     ld_web = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME,
-              "url": BASE + "/", "description": SITE_DESC, "inLanguage": "ar"}
+              "url": BASE + "/", "description": SITE_DESC, "inLanguage": "ar",
+              "publisher": {"@id": ORG_ID}}
     ld_list = {"@context": "https://schema.org", "@type": "ItemList",
                "itemListElement": [{"@type": "ListItem", "position": i + 1,
                                     "url": f"{BASE}/item/{it['slug']}/", "name": it["title"]}
@@ -529,8 +548,8 @@ def build_item(it):
                   "headline": it["title"], "description": it["seo_desc"],
                   "image": og_img, "inLanguage": "ar",
                   "datePublished": it.get("published", it["date"]), "dateModified": it.get("published", it["date"]),
-                  "author": {"@type": "Organization", "name": SITE_NAME},
-                  "publisher": {"@type": "Organization", "name": SITE_NAME},
+                  "author": AUTHOR_JSON,
+                  "publisher": {"@id": ORG_ID},
                   "mainEntityOfPage": f"{BASE}/item/{it['slug']}/",
                   "articleSection": cat["name"]}
     ld_bc = ld_breadcrumb([("الرئيسية", BASE + "/"), (cat["name"], f"{BASE}/category/{cat['slug']}/"),

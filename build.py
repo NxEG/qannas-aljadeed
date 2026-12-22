@@ -463,6 +463,65 @@ def build_categories_page():
                1, "/categories/", body, extra_head=ld_script(ld_col)))
 
 # ---------- item pages ----------
+def _first_sentence(txt, limit=240):
+    """One standalone sentence. A FAQ answer has to read on its own, so a
+    fragment lifted from the middle of a paragraph is not good enough."""
+    txt = str(txt or "").strip()
+    for sent in _re.split(r"(?<=[.!؟])\s+", txt):
+        sent = sent.strip()
+        if len(sent) > 20:
+            return sent if len(sent) <= limit else sent[:limit].rsplit(" ", 1)[0] + "…"
+    return txt[:limit]
+
+
+def faq_for(it):
+    """Questions this item's own facts answer, and nothing else. Only ai-tools
+    carries a FAQ while the idea is on trial: a question the page cannot answer
+    in plain words is worse than no question at all."""
+    if it.get("category") != "ai-tools":
+        return []
+    out = []
+    when = it.get("event_date") or it.get("date")
+    src = ((it.get("sources") or [{}])[0].get("name") or "").split("—")[0].strip()
+    if when:
+        out.append(("متى نُشر هذا الخبر؟",
+                    f"{ar_date(when)}" + (f"، بحسب {src}." if src else ".")))
+    want = [("سعر", "كم يكلف استخدامه؟"), ("تكلفة", "كم يكلف استخدامه؟"),
+            ("مجان", "هل هو مجاني؟"),
+            ("منصة", "على أي منصة أو جهاز يعمل؟"), ("أجهزة", "على أي منصة أو جهاز يعمل؟"),
+            ("تشغيل", "على أي منصة أو جهاز يعمل؟")]
+    used = set()
+    for f in it.get("facts") or []:
+        k, v = str(f.get("k", "")), str(f.get("v", ""))
+        for kw, q in want:
+            if kw in k and q not in used and v:
+                out.append((q, f"{k}: {v}." if not v.endswith(".") else f"{k}: {v}"))
+                used.add(q)
+                break
+    for sec in it.get("body", []):
+        if _re.search(r"حدود|ما لا|ما لم|لا تقول|لا يوضح|لا يذكر", sec.get("h", "")):
+            first = (sec.get("p") or [""])[0]
+            if first:
+                out.append(("ما الذي لا يوضحه المصدر؟", _first_sentence(first)))
+            break
+    return out[:4]
+
+
+def faq_block(pairs):
+    if not pairs:
+        return ""
+    rows = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in pairs)
+    return f'<section class="faq"><h2>أسئلة سريعة</h2>{rows}</section>'
+
+
+def faq_ld(pairs):
+    if not pairs:
+        return ""
+    return ld_script({"@context": "https://schema.org", "@type": "FAQPage",
+                      "mainEntity": [{"@type": "Question", "name": q,
+                                      "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                     for q, a in pairs]})
+
 def build_item(it):
     p = "../../"
     desc = it["seo_desc"]
@@ -554,6 +613,8 @@ def build_item(it):
                   "articleSection": cat["name"]}
     ld_bc = ld_breadcrumb([("الرئيسية", BASE + "/"), (cat["name"], f"{BASE}/category/{cat['slug']}/"),
                            (it["title"], f"{BASE}/item/{it['slug']}/")])
+    faq_pairs = faq_for(it)
+    faq_block_html = faq_block(faq_pairs)
     body = f"""{header(2)}
 <main class="wrap">
 {crumbs(2, [(f"category/{cat['slug']}/", cat["name"]), ("", it["title"])])}
@@ -571,6 +632,7 @@ def build_item(it):
 {links}
 {note}
 {ev_html}
+{faq_block_html}
 <h2>المصادر</h2>
 <ul class="src-list">{srcs}</ul>
 </article>
@@ -582,7 +644,7 @@ def build_item(it):
 {footer(2, desc)}"""
     write(f"item/{it['slug']}/index.html",
           page(it["seo_title"], it["seo_desc"], 2, f"/item/{it['slug']}/", body,
-               extra_head=ld_script(ld_article) + ld_script(ld_bc), og_image=og_img, og_type="article"))
+               extra_head=ld_script(ld_article) + ld_script(ld_bc) + faq_ld(faq_pairs), og_image=og_img, og_type="article"))
 
 # ---------- 404 ----------
 def build_404():

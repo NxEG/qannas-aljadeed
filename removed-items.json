@@ -1,0 +1,30 @@
+[
+ {
+  "slug": "shop-30north-mansoura",
+  "title": "30 NORTH يفتح أول فرع خارج القاهرة والساحل في مول المنصورة والإسكندرية بعدها",
+  "date": "2026-12-02",
+  "removed_at": "2026-12-23",
+  "primary_url": "https://30north.coffee/",
+  "reason": "الموقع توقف عن الرد: الـDNS يحل إلى 172.67.162.32، والاتصال TLS يفتح ثم لا يعود أي بايت حتى انتهاء المهلة عند 20 ثانية. www.30north.coffee يرد 301 إلى /menu بينما الأصل لا يرد، وarchive.org كان Temporarily Offline وقت الفحص.",
+  "internal_note": "ليس حجباً آلياً: الصفحة لم تُعرض في متصفح كامل أيضاً، فلا يصح blocked_note. أُزيل بعد ثلاث فحوص (07:22 و08:00 و09:00 بتوقيت القاهرة) بقرار من main. الأصول باقية في assets/img وassets/ev، والبند يمكن إرجاعه إذا رجع الموقع.",
+  "links_kept": [
+   {
+    "label": "الخبر — CAI Edit (1 ديسمبر 2026)",
+    "url": "https://caiedit.com/ar/p/30-north-coffee-mall-of-mansoura-alexandria-branches-cai-20261201",
+    "checked": "2026-12-02"
+   }
+  ],
+  "sources_kept": [
+   {
+    "name": "CAI Edit — 30 NORTH ومول المنصورة، 1 ديسمبر 2026",
+    "url": "https://caiedit.com/ar/p/30-north-coffee-mall-of-mansoura-alexandria-branches-cai-20261201"
+   }
+  ],
+  "assets_kept": [
+   "assets/img/shop-30north.jpg",
+   "assets/ev/shop-30north-mansoura-obj.jpg",
+   "assets/ev/shop-30north-mansoura-1.jpg"
+  ],
+  "instagram": null
+ }
+]

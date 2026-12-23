@@ -52,20 +52,34 @@ def resolve(u):
   return u, (False, 0, u)
 
 
-results = {}
-with ThreadPoolExecutor(max_workers=14) as ex:
-    for u, out in ex.map(resolve, urls):
-        results[u] = out
-
-import primary_gate
-primary_gate._CACHE.update(results)
-
 import datetime
 today = datetime.date.today().isoformat()
 cp = 'data/link-checks.json'
 cache = json.load(open(cp, encoding='utf-8')) if os.path.exists(cp) else {}
+
+# A URL already resolved today is not fetched again: the answer is the same and
+# re-hitting a host that just blocked us is how an IP gets a longer ban.
+results = {}
+todo = []
+for u in urls:
+    c = cache.get(u) or {}
+    if c.get('checked_at') == today and isinstance(c.get('status'), int):
+        code = c['status']
+        results[u] = (200 <= code < 400, code, c.get('final') or u)
+    else:
+        todo.append(u)
+print("reused %d cached, fetching %d" % (len(results), len(todo)), flush=True)
+
+if todo:
+    with ThreadPoolExecutor(max_workers=14) as ex:
+        for u, out in ex.map(resolve, todo):
+            results[u] = out
+
+import primary_gate
+primary_gate._CACHE.update(results)
+
 for u, (ok, code, final) in results.items():
-    cache[u] = {"status": code, "checked_at": today}
+    cache[u] = {"status": code, "checked_at": today, "final": final}
 json.dump(cache, open(cp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 bad = [(c, u) for u, (ok, c, f) in results.items() if not ok]

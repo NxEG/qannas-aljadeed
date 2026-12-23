@@ -579,6 +579,11 @@ def build_item(it):
         news = f'<section class="news-block"><h2>أخبار ومعلومات</h2>{parts}</section>'
     srcs = "".join(f'<li><a href="{esc(s["url"])}" rel="noopener" target="_blank">{esc(s["name"])}</a></li>' for s in it["sources"])
     note = ""
+    repair = ""
+    if it.get("repair"):
+        r = it["repair"]
+        repair = (f'<div class="note-box repair"><b>تحت الإصلاح — {ar_date(r.get("since"))}</b>'
+                  f'{esc(r.get("reason", ""))}</div>')
     if it.get("notes"):
         note = f'<div class="note-box"><b>ملاحظة تحقق</b>{esc(it["notes"])}</div>'
     _bn = []
@@ -630,6 +635,7 @@ def build_item(it):
 {claims}
 {news}
 {links}
+{repair}
 {note}
 {ev_html}
 {faq_block_html}

@@ -11,14 +11,7 @@
    "2026-12-23T09:06+02:00"
   ],
   "not_a_removal": true,
-  "shot_held_out_of_gallery": [
-   {
-    "file": "assets/ev/shop-30north-mansoura-obj.jpg",
-    "source_url": "https://30north.coffee/",
-    "caption": "صفحة المادة نفسها: موقع 30 NORTH كما ظهرت عند الرصد في 2026-12-02.",
-    "captured_at": "2026-12-02",
-    "why": "اللقطة سليمة ومحفوظة، لكن البوابة لا تقبل مصدراً بكود 0 حتى مع blocked_note (الاستثناء الأرشيفي فيها لـ404 و410 فقط). فخرجت من معرض الصفحة وبقيت مسجّلة هنا بمسارها وتاريخها، والملف نفسه باقٍ في assets/ev."
-   }
-  ]
+  "shot_held_out_of_gallery": [],
+  "shot_restored": true
  }
 ]

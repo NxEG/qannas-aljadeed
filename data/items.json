@@ -20310,6 +20310,15 @@
    "read_at": "2026-12-02",
    "shots": [
     {
+     "file": "assets/ev/shop-30north-mansoura-obj.jpg",
+     "source_url": "https://30north.coffee/",
+     "caption": "صفحة المادة نفسها: موقع 30 NORTH كما ظهرت عند الرصد في 2026-12-02.",
+     "captured_at": "2026-12-02",
+     "blocked_note": "0 من 30north.coffee عند الفحص الآلي بتاريخ 2026-12-23 الساعة 09:06 بتوقيت القاهرة. لقطة من 2 ديسمبر 2026 — الموقع بيرجع صفر رد من 22 ديسمبر، واللقطة بتوريه وقت ما كان شغال. الصفحة لم تُعرض في متصفح كامل أيضاً (انقطاع عند المصدر لا حجب آلي).",
+     "source_name": "موقع 30 NORTH",
+     "credit": "لقطة شاشة: قناص الجديد — موقع 30 NORTH"
+    },
+    {
      "file": "assets/ev/shop-30north-mansoura-1.jpg",
      "source_url": "https://caiedit.com/ar/p/30-north-coffee-mall-of-mansoura-alexandria-branches-cai-20261201",
      "credit": "لقطة شاشة: قناص الجديد",

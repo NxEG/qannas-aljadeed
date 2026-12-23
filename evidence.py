@@ -100,7 +100,14 @@ def check_items(items, root, errors):
         except Exception:
             return 0
 
-    def resolve(url, blocked_note=""):
+    # A code-0 source is normally a failure with no way through: a blocked_note
+    # covers 403/406/429/999, an archival exception covers 404/410. The one case
+    # that deserves a path is an item already flagged under_repair: its own shot
+    # still shows the page as it was, and the page itself states the outage.
+    # Main's rule (23 Dec): that allowance is per item, never a general exception.
+    REPAIR_NOTE_MARKERS = ("صفر رد", "وقت ما كان شغال")
+
+    def resolve(url, blocked_note="", allow_zero_repair=False):
         if url in seen:
             code, note = seen[url]
         else:
@@ -118,6 +125,10 @@ def check_items(items, root, errors):
         if 200 <= code < 400:
             return True, code
         if code in (403, 406, 429, 999) and note and note_records_obstacle(note):
+            return True, code
+        if (code == 0 and allow_zero_repair and note and note_records_obstacle(note)
+                and all(m in note for m in REPAIR_NOTE_MARKERS)):
+            print(f"REPAIR EXCEPTION: {url} answered 0; shot kept for an item under repair")
             return True, code
         return False, code
 
@@ -157,7 +168,8 @@ def check_items(items, root, errors):
                 datetime.date.fromisoformat(str(s.get("captured_at")))
             except Exception:
                 errors.append(f"{ref}: evidence shot captured_at must be a date")
-            ok, code = resolve(str(s.get("source_url", "")), str(s.get("blocked_note") or ""))
+            ok, code = resolve(str(s.get("source_url", "")), str(s.get("blocked_note") or ""),
+                               allow_zero_repair=bool(it.get("repair")))
             if not ok:
                 ex = s.get("archive_exception") or {}
                 if code in (404, 410) and len(str(ex.get("reason") or "")) >= 40 and os.path.exists(os.path.join(root, str(ex.get("evidence") or ""))):

@@ -1,0 +1,35 @@
+name: sitemap check
+
+# Is every page that exists on the published site listed in a sitemap, and is every sitemap
+# entry a real page? The site lives on gh-pages and the guard lives here on main, so this
+# checks gh-pages out next to it and points the guard at that copy.
+#
+# What this does NOT say: that anything is indexed. Google does not fetch sitemaps on
+# nxeg.github.io ("couldn't fetch", zero discovered pages as of 23 Dec 2026), so manual
+# submission in Search Console is the only route there. This guard proves the inventory is
+# consistent, not that the inventory is indexed.
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '40 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: pages and sitemaps agree
+        run: SITE_CHECK_ROOT="$GITHUB_WORKSPACE/site" python3 scripts/check_sitemaps.py

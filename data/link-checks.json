@@ -9,6 +9,11 @@
   "final": "https://30north.coffee/",
   "status": 200
  },
+ "https://30north.coffee/menu/": {
+  "checked_at": "2026-12-24",
+  "final": "https://30north.coffee/menu/",
+  "status": 200
+ },
  "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/": {
   "checked_at": "2026-12-24",
   "final": "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/",

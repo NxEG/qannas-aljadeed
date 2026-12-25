@@ -1,0 +1,19 @@
+name: sitemap guard
+# Every published page must be in sitemap.xml. This does NOT prove Google read it:
+# on nxeg.github.io Google's sitemap report says "تعذّر جلب الملف" with 0 discovered.
+on:
+  push:
+    branches: [gh-pages]
+  workflow_dispatch:
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+      - uses: actions/checkout@v4
+        with:
+          path: tools
+      - run: python3 tools/scripts/check_sitemap.py --site site

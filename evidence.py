@@ -12,6 +12,7 @@ Kept in its own module so build.py and validate.py only need two lines each.
 """
 import datetime, json, os, re, urllib.error, urllib.request
 from notes import note_records_obstacle
+from notes import publisher_outage
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
@@ -130,6 +131,12 @@ def check_items(items, root, errors):
                 and all(m in note for m in REPAIR_NOTE_MARKERS)):
             print(f"REPAIR EXCEPTION: {url} answered 0; shot kept for an item under repair")
             return True, code
+        out = publisher_outage(url, code)
+        if out and not out.get("expired"):
+            print(f"PUBLISHER OUTAGE: {url} answered {code}; excused until {out.get('review_by')}")
+            return True, code
+        if out and out.get("expired"):
+            print(f"PUBLISHER OUTAGE EXPIRED: {url} - exception ended {out.get('review_by')}")
         return False, code
 
     for it in items:

@@ -9,7 +9,7 @@ And the added-value block must carry at least two real pairs and must not
 restate the excerpt.
 """
 import json, os, re, socket, time, subprocess, urllib.error, urllib.parse, urllib.request
-from notes import note_records_obstacle, missing as note_missing
+from notes import note_records_obstacle, missing as note_missing, publisher_outage
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
@@ -187,6 +187,15 @@ def check_link(url, entry, ref):
     ok, code, final = _resolve(url)
     note = str((entry or {}).get("blocked_note") or "").strip()
     if not ok:
+        # a publisher that is down site-wide is not a dead link of ours; the exception
+        # is per host, carries a browser check, and expires on review_by
+        out = publisher_outage(url, code)
+        if out and not out.get("expired"):
+            print(f"PUBLISHER OUTAGE: {ref}: {host(url)} answered {code}; excused until {out.get('review_by')}")
+            return errs
+        if out and out.get("expired"):
+            errs.append(f"{ref}: publisher outage exception for {host(url)} expired on {out.get('review_by')}: {url}")
+            return errs
         if code in (403, 406, 429, 999) or code == 0:
             if not note:
                 errs.append(f"{ref}: primary does not resolve ({code}) and has no blocked_note: {url}")

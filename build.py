@@ -373,6 +373,7 @@ def build_home():
         for c in cats)
     ld_web = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME,
               "url": BASE + "/", "description": SITE_DESC, "inLanguage": "ar",
+              "dateModified": items[0]["date"] if items else "2026-12-02",
               "publisher": {"@id": ORG_ID}}
     ld_list = {"@context": "https://schema.org", "@type": "ItemList",
                "itemListElement": [{"@type": "ListItem", "position": i + 1,
@@ -418,6 +419,10 @@ def build_category(c):
     ld_col = {"@context": "https://schema.org", "@type": "CollectionPage", "name": c["name"],
               "url": f"{BASE}/category/{slug}/", "description": desc, "inLanguage": "ar",
               "numberOfItems": len(cat_items)}
+    if cat_items:
+        # the listing changes when a new item lands in this category, so the page
+        # declares its own modification date and the sitemap lastmod has evidence
+        ld_col["dateModified"] = max(it["date"] for it in cat_items)
     ld_bc = ld_breadcrumb([("الرئيسية", BASE + "/"), (c["name"], f"{BASE}/category/{slug}/")])
     body = f"""{header(2, slug)}
 <main class="wrap">
@@ -448,6 +453,7 @@ def build_categories_page():
         for c in cats)
     ld_col = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "كل أقسام قناص الجديد",
               "url": f"{BASE}/categories/", "inLanguage": "ar", "numberOfItems": len(cats),
+              "dateModified": items[0]["date"] if items else "2026-12-02",
               "description": "الأقسام التسعة عشر كلها مع أقسامها الفرعية وعدد المواد المنشورة في كل قسم."}
     body = f"""{header(1, "categories")}
 <main class="wrap">
@@ -743,11 +749,17 @@ def build_contact():
     write("contact/index.html", page("اتصل بنا — تصحيح مادة أو ملاحظة على مصدر | " + SITE_NAME, desc, 1, "/contact/", body))
 
 def build_sitemap():
+    # lastmod is a promise that the page changed, so it is only emitted where the
+    # page itself carries the date that backs it: item pages (their published date),
+    # the home and category listings (dateModified in their JSON-LD). The policy,
+    # author and contact pages are static text - they get no lastmod at all, because
+    # borrowing the newest item's date there would be a false promise, and one false
+    # promise weakens the 158 real ones.
     urls = [(BASE + "/", items[0]["date"] if items else "2026-12-02"),
             (BASE + "/categories/", items[0]["date"] if items else "2026-12-02"),
-            (BASE + "/policy/", items[0]["date"] if items else "2026-12-02"),
-            (BASE + "/author/", items[0]["date"] if items else "2026-12-02"),
-            (BASE + "/contact/", items[0]["date"] if items else "2026-12-02")]
+            (BASE + "/policy/", None),
+            (BASE + "/author/", None),
+            (BASE + "/contact/", None)]
     for c in cats:
         own = [it["date"] for it in items if it["category"] == c["slug"]]
         if not own:
@@ -758,7 +770,10 @@ def build_sitemap():
     xml = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for loc, lastmod in urls:
-        xml.append(f"<url><loc>{loc}</loc><lastmod>{lastmod}</lastmod></url>")
+        if lastmod:
+            xml.append(f"<url><loc>{loc}</loc><lastmod>{lastmod}</lastmod></url>")
+        else:
+            xml.append(f"<url><loc>{loc}</loc></url>")
     xml.append("</urlset>")
     write("sitemap.xml", "\n".join(xml))
     # one sitemap at a fixed address that is rewritten on every build. A dated

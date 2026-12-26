@@ -9,6 +9,37 @@ import evidence
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "site")   # the only directory that ships
 BASE = "https://nxeg.github.io/qannas-aljadeed"
+
+# ---------- lastmod floors ----------
+# A page's modification date may never go backwards. Removing an old item from a
+# listing lowers the newest item's date, and a lastmod that moves backwards is one
+# Google ignores. Keep the high-water mark per page in data/lastmod-floor.json so
+# the date stays a promise that holds even when content is removed.
+FLOORS_PATH = os.path.join(ROOT, "data", "lastmod-floor.json")
+try:
+    FLOORS = json.load(open(FLOORS_PATH, encoding="utf-8"))
+except Exception:
+    FLOORS = {}
+FLOORS_DIRTY = False
+
+
+def floor_date(key, date):
+    global FLOORS_DIRTY
+    cur = str(FLOORS.get(key) or "")
+    date = str(date or "")
+    if date > cur:
+        FLOORS[key] = date
+        FLOORS_DIRTY = True
+        return date
+    return cur or date
+
+
+def save_floors():
+    if not FLOORS_DIRTY:
+        return
+    os.makedirs(os.path.dirname(FLOORS_PATH), exist_ok=True)
+    json.dump(FLOORS, open(FLOORS_PATH, "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1, sort_keys=True)
 SITE_NAME = "قناص الجديد"
 SITE_DESC = "رصد يومي لكل جديد يستحق الذكر: أدوات وتطبيقات، ألعاب، موسيقى، اكتشافات طبية، سيارات، عروض، وأسعار اليوم — بمحتوى عربي أصيل ومصادر موثقة."
 
@@ -373,7 +404,7 @@ def build_home():
         for c in cats)
     ld_web = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME,
               "url": BASE + "/", "description": SITE_DESC, "inLanguage": "ar",
-              "dateModified": items[0]["date"] if items else "2026-12-02",
+              "dateModified": floor_date("home", items[0]["date"] if items else "2026-12-02"),
               "publisher": {"@id": ORG_ID}}
     ld_list = {"@context": "https://schema.org", "@type": "ItemList",
                "itemListElement": [{"@type": "ListItem", "position": i + 1,
@@ -422,7 +453,7 @@ def build_category(c):
     if cat_items:
         # the listing changes when a new item lands in this category, so the page
         # declares its own modification date and the sitemap lastmod has evidence
-        ld_col["dateModified"] = max(it["date"] for it in cat_items)
+        ld_col["dateModified"] = floor_date("category:" + slug, max(it["date"] for it in cat_items))
     ld_bc = ld_breadcrumb([("الرئيسية", BASE + "/"), (c["name"], f"{BASE}/category/{slug}/")])
     body = f"""{header(2, slug)}
 <main class="wrap">
@@ -453,7 +484,7 @@ def build_categories_page():
         for c in cats)
     ld_col = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "كل أقسام قناص الجديد",
               "url": f"{BASE}/categories/", "inLanguage": "ar", "numberOfItems": len(cats),
-              "dateModified": items[0]["date"] if items else "2026-12-02",
+              "dateModified": floor_date("categories", items[0]["date"] if items else "2026-12-02"),
               "description": "الأقسام التسعة عشر كلها مع أقسامها الفرعية وعدد المواد المنشورة في كل قسم."}
     body = f"""{header(1, "categories")}
 <main class="wrap">
@@ -755,8 +786,8 @@ def build_sitemap():
     # author and contact pages are static text - they get no lastmod at all, because
     # borrowing the newest item's date there would be a false promise, and one false
     # promise weakens the 158 real ones.
-    urls = [(BASE + "/", items[0]["date"] if items else "2026-12-02"),
-            (BASE + "/categories/", items[0]["date"] if items else "2026-12-02"),
+    urls = [(BASE + "/", floor_date("home", items[0]["date"] if items else "2026-12-02")),
+            (BASE + "/categories/", floor_date("categories", items[0]["date"] if items else "2026-12-02")),
             (BASE + "/policy/", None),
             (BASE + "/author/", None),
             (BASE + "/contact/", None)]
@@ -764,7 +795,7 @@ def build_sitemap():
         own = [it["date"] for it in items if it["category"] == c["slug"]]
         if not own:
             continue  # empty categories stay out of the sitemap until they hold an item
-        urls.append((f"{BASE}/category/{c['slug']}/", max(own)))
+        urls.append((f"{BASE}/category/{c['slug']}/", floor_date("category:" + c["slug"], max(own))))
     for it in items:
         urls.append((f"{BASE}/item/{it['slug']}/", it.get("published", it["date"])))
     xml = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -781,6 +812,7 @@ def build_sitemap():
     write("robots.txt", (f"User-agent: *\nAllow: /\n"
                          f"Sitemap: {BASE}/sitemap.xml\n"))
     write(".nojekyll", "")
+    save_floors()
     # files that must survive a rebuild (search-console verification, etc.)
     st = os.path.join(ROOT, "static")
     if os.path.isdir(st):

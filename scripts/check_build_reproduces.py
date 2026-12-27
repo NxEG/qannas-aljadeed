@@ -41,13 +41,13 @@ def copy_repo(dst):
 
 def fetch_published(dst):
     """The gh-pages tree, as published."""
-    r = subprocess.run(["git", "fetch", "--depth", "1", "origin", "gh-pages"], cwd=ROOT,
+    r = subprocess.run(["git", "fetch", "--depth", "1", "origin", "gh-pages:refs/remotes/origin/gh-pages"], cwd=ROOT,
                        capture_output=True, text=True)
     if r.returncode != 0:
         return None, (r.stderr or r.stdout).strip().splitlines()[-1][:160]
-    r = subprocess.run(["git", "archive", "--format=tar", "FETCH_HEAD"], cwd=ROOT, capture_output=True)
+    r = subprocess.run(["git", "archive", "--format=tar", "origin/gh-pages"], cwd=ROOT, capture_output=True)
     if r.returncode != 0:
-        return None, "git archive FETCH_HEAD failed"
+        return None, "git archive origin/gh-pages failed"
     tar = os.path.join(dst, "published.tar")
     open(tar, "wb").write(r.stdout)
     out = os.path.join(dst, "published")

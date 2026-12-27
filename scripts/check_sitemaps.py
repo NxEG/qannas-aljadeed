@@ -176,10 +176,20 @@ def main():
         # the site - while the guard reported ok (23 Dec 2026).
         under = 0
         entries = 0
+        # Every <url> row counts, before any continue. A row with no lastmod used to be
+        # dropped before the denominator was built, so the guard reported "161/161 (100%
+        # coverage)" while three rows sat outside the comparison entirely: a confident
+        # number measuring something else, which is the fault this family of guards exists
+        # to catch (27 Dec 2026). The rows are named instead of quietly skipped.
+        total = 0
+        no_lastmod = []
         for e in tree.getroot().findall(NS + "url"):
             loc = e.findtext(NS + "loc") or ""
             lm = (e.findtext(NS + "lastmod") or "").strip()
+            total += 1
             if not lm or not loc.startswith(DOMAIN):
+                if loc.startswith(DOMAIN):
+                    no_lastmod.append(loc.replace(DOMAIN, "") or "/")
                 continue
             rel = loc.replace(DOMAIN + "/", "") or "index.html"
             if rel.endswith("/"):
@@ -238,6 +248,10 @@ def main():
         if entries:
             print("%s: %d/%d page(s) under the question (%.0f%% coverage)"
                   % (name, under, entries, 100.0 * under / entries))
+        if no_lastmod:
+            print("%s: %d of %d entr%s carry no lastmod and are outside the date comparison: %s"
+                  % (name, len(no_lastmod), total, "y" if total == 1 else "ies",
+                     ", ".join(no_lastmod)))
         # A URL that was listed before and is gone now is a warning, not a failure:
         # deleting a page is sometimes right. But Ahmed's rule is that an indexed URL is
         # never removed silently, so every disappearance has to pass a person's eye.

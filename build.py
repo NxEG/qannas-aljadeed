@@ -559,6 +559,43 @@ def faq_ld(pairs):
                                       "acceptedAnswer": {"@type": "Answer", "text": a}}
                                      for q, a in pairs]})
 
+def _related_ring():
+    """Every item, in one fixed order: category, then newest first, then slug.
+    Pages without a date in their slug still sort by their date field, and the slug
+    is the final tiebreaker, so the order never depends on dictionary order or on
+    when the build ran. Same input, same ring, every build."""
+    return sorted(items, key=lambda x: (x["category"], x.get("date") or "", x["slug"]))
+
+
+_RELATED_RING = None
+_RELATED_INDEX = None
+
+
+def related_for(it, n=5):
+    """The next n items in the ring, wrapping around.
+
+    A ring is what makes the inlink floor real: every item sits in exactly n other
+    items' blocks, so no page can be left with the homepage as its only inlink. The
+    neighbours are mostly from the same category (the ring is category-major) and
+    near in date, which is what "related" should mean here; at a category boundary
+    it continues into the next one instead of padding with a weak match.
+    """
+    global _RELATED_RING, _RELATED_INDEX
+    if _RELATED_RING is None:
+        _RELATED_RING = _related_ring()
+        _RELATED_INDEX = {x["slug"]: i for i, x in enumerate(_RELATED_RING)}
+    n_items = len(_RELATED_RING)
+    if n_items <= 1:
+        return []
+    start = _RELATED_INDEX[it["slug"]]
+    out = []
+    for k in range(1, min(n, n_items - 1) + 1):
+        cand = _RELATED_RING[(start + k) % n_items]
+        if cand["slug"] != it["slug"]:
+            out.append(cand)
+    return out
+
+
 def build_item(it):
     p = "../../"
     desc = it["seo_desc"]
@@ -637,12 +674,7 @@ def build_item(it):
             for c in it["claims"])
         claims = f'<h2>حالة التحقق</h2><table class="facts claims">{rows}</table>'
     ev_html = evidence.render_block(it, p, esc, ar_date)
-    related = [x for x in items if x["category"] == it["category"] and x["slug"] != it["slug"]][:3]
-    if len(related) < 3:
-        for x in items:
-            if len(related) >= 3: break
-            if x["slug"] != it["slug"] and x not in related:
-                related.append(x)
+    related = related_for(it)
     rel_html = "".join(card(x, 2) for x in related)
     og_img = f"{BASE}/{it['image']['file']}"
     ld_article = {"@context": "https://schema.org", "@type": "Article",

@@ -1,0 +1,45 @@
+name: build reproduces
+
+# The site is generated: build.py reads data/ and writes site/, which is published from the
+# gh-pages branch and never committed to main. A hand edit made straight on gh-pages is as
+# invisible as one made on a generated page, so the question this asks is "is what is deployed
+# what the build makes".
+#
+# It ran green at 606 of 606 files on 27 Dec 2026, which is the state worth locking in: the
+# first version of the check reported 140 files drifting, and that number was wrong - it had
+# read a stale FETCH_HEAD and compared the build with main, where site/ does not exist. The
+# check now fetches origin/gh-pages by name, and prints all four counts (identical, differ,
+# published-only, built-only) because the number that proves it is the four together.
+
+on:
+  push:
+    paths:
+      - 'build.py'
+      - 'data/**'
+      - 'scripts/check_build_reproduces.py'
+      - 'scripts/classify_build_drift.py'
+      - '.github/workflows/build-reproduces.yml'
+  schedule:
+    - cron: '41 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0      # the check fetches gh-pages and compares against it
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: the build reproduces what is published
+        run: python3 scripts/check_build_reproduces.py
+      # A failure above says "not matching". This says which of the three kinds it is, and
+      # which commit on gh-pages last touched the file - the direction of the fix.
+      - name: if it failed, say which kind of drift it is
+        if: failure()
+        run: python3 scripts/classify_build_drift.py --examples 10

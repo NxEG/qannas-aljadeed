@@ -319,7 +319,7 @@ def direct_btn(it):
             f'{esc(d["label"])} <span class="ext" aria-hidden="true">↗</span></a>')
 
 
-def card(it, depth):
+def card(it, depth, related=False):
     p = prefix(depth)
     return f"""<article class="card">
 <figure class="card-media"><a href="{p}item/{it['slug']}/"><img class="thumb" loading="lazy" src="{p}{it['image']['file']}" alt="{esc(it['image']['alt'])}" width="1200" height="630"></a><span class="credit">{esc(it['image']['credit'])}</span></figure>
@@ -327,7 +327,7 @@ def card(it, depth):
 <div class="badges">{badges(it)}</div>
 <h3><a href="{p}item/{it['slug']}/">{esc(it['title'])}</a></h3>
 <p class="excerpt">{num_iso(it['excerpt'])}</p>
-<div class="card-actions"><a class="btn-detail" href="{p}item/{it['slug']}/">التفاصيل <span class="arrow">◂</span></a>{direct_btn(it)}</div>
+<div class="card-actions"><a class="btn-detail" href="{p}item/{it['slug']}/">التفاصيل <span class="arrow">◂</span></a>{"" if related else direct_btn(it)}</div>
 </div></article>"""
 
 def data_script():
@@ -675,7 +675,7 @@ def build_item(it):
         claims = f'<h2>حالة التحقق</h2><table class="facts claims">{rows}</table>'
     ev_html = evidence.render_block(it, p, esc, ar_date)
     related = related_for(it)
-    rel_html = "".join(card(x, 2) for x in related)
+    rel_html = "".join(card(x, 2, related=True) for x in related)
     og_img = f"{BASE}/{it['image']['file']}"
     ld_article = {"@context": "https://schema.org", "@type": "Article",
                   "headline": it["title"], "description": it["seo_desc"],

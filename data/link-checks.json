@@ -210,12 +210,12 @@
  "https://f-droid.org/en/packages/app.omnitext/": {
   "checked_at": "2026-12-27",
   "final": "https://f-droid.org/en/packages/app.omnitext/",
-  "status": 502
+  "status": 200
  },
  "https://f-droid.org/en/packages/com.nsheremet.luxmeter/": {
   "checked_at": "2026-12-27",
   "final": "https://f-droid.org/en/packages/com.nsheremet.luxmeter/",
-  "status": 502
+  "status": 200
  },
  "https://f-droid.org/packages/com.nsheremet.luxmeter/": {
   "checked_at": "2026-12-27",

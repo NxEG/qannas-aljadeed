@@ -8,6 +8,7 @@ the values the gate would have computed, then runs validate.py unchanged.
 """
 import json
 import os
+import re
 import subprocess
 import sys
 import runpy
@@ -96,12 +97,39 @@ if os.path.exists(_mpath):
     _missing = [x['slug'] for x in _manifest
                 if not os.path.exists(os.path.join('site', 'item', x['slug'], 'index.html'))]
     _redirects = [x['slug'] for x in _manifest if x['slug'] not in _live]
-    print('published-slugs: %d منشور سابقاً، %d منها بتحويل، %d ناقصة'
-          % (len(_manifest), len(_redirects), len(_missing)))
-    if _missing:
-        for _s in _missing:
-            print('ERR: %s كان منشوراً وبقى 404 — لازم صفحة أو تحويل' % _s)
-        print('QUALITY GATE FAILED — صفحات كانت منشورة وبقت 404: %d' % len(_missing))
+    # An item that leaves the catalogue without a line in removed-items.json is a drop, not
+    # a removal: app-kotobna left on 2 December with its reason only in a commit subject, and
+    # nobody could say months later why it was gone. The reason is part of the removal.
+    _gone = [x['slug'] for x in _manifest if x.get('status') == 'gone']
+    # A forwarder is only as good as where it lands: the first version pointed at the domain
+    # root and delivered GitHub's own 404 while its tag looked correct.
+    _badtargets = []
+    for _s in _redirects:
+        _p = os.path.join('site', 'item', _s, 'index.html')
+        if not os.path.exists(_p):
+            continue
+        _h = open(_p, encoding='utf-8').read()
+        _m = re.search(r'http-equiv="refresh" content="0; url=([^"]+)"', _h)
+        if not _m:
+            _badtargets.append((_s, 'مفيش تحويل'))
+            continue
+        _t = _m.group(1).replace('https://nxeg.github.io/qannas-aljadeed', '').strip('/')
+        _tf = os.path.join('site', _t, 'index.html') if _t else os.path.join('site', 'index.html')
+        if not os.path.exists(_tf):
+            _badtargets.append((_s, 'الهدف مش موجود: ' + _m.group(1)))
+        elif '<h1' not in open(_tf, encoding='utf-8').read():
+            _badtargets.append((_s, 'الهدف بلا عنوان h1: ' + _m.group(1)))
+    print('published-slugs: %d منشور سابقاً، %d منها بتحويل، %d ناقصة، %d بلا سبب إزالة'
+          % (len(_manifest), len(_redirects), len(_missing), len(_gone)))
+    _fail = bool(_missing or _gone or _badtargets)
+    for _s in _missing:
+        print('ERR: %s كان منشوراً وبقى 404 — لازم صفحة أو تحويل' % _s)
+    for _s in _gone:
+        print('ERR: %s خرج من الكتالوج بلا سطر فى removed-items.json — الإزالة بسبب مش بس باختفاء' % _s)
+    for _s, _why in _badtargets:
+        print('ERR: %s صفحة تحويل وهدفها غلط — %s' % (_s, _why))
+    if _fail:
+        print('QUALITY GATE FAILED — صفحات متقاعدة مش مظبوطة')
         sys.exit(1)
 
 sys.argv = ['validate.py']

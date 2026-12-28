@@ -788,7 +788,9 @@ def build_redirects():
 </article>
 </main>
 {footer(2)}"""
-        extra = (f'<meta http-equiv="refresh" content="0; url={target}">\n'
+        # absolute, not root-relative: this is a GitHub Pages *project* site, so
+        # "/category/x/" would point at the domain root and land on GitHub's own 404.
+        extra = (f'<meta http-equiv="refresh" content="0; url={BASE}{target}">\n'
                  f'<meta name="robots" content="noindex,follow">\n')
         write(f"item/{slug}/index.html",
               page(f"{title} — انتقلت", "هذه المادة أُزيلت من قناص الجديد، وهذا الرابط يوصل إلى قسمها.",

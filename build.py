@@ -792,8 +792,13 @@ def build_redirects():
         # "/category/x/" would point at the domain root and land on GitHub's own 404.
         extra = (f'<meta http-equiv="refresh" content="0; url={BASE}{target}">\n'
                  f'<meta name="robots" content="noindex,follow">\n')
+        # The head must not read like the article. A forwarder titled with the old headline
+        # promises the article and delivers a notice: whoever reads the title (a crawler, a
+        # search result, a reviewer) sees a page that lies about itself.
+        cat_name = next((c["name"] for c in cats if c["slug"] == cat), "قسمها")
         write(f"item/{slug}/index.html",
-              page(f"{title} — انتقلت", "هذه المادة أُزيلت من قناص الجديد، وهذا الرابط يوصل إلى قسمها.",
+              page(f"المادة لم تعد على الموقع — {cat_name}",
+                   f"هذه المادة أُزيلت من قناص الجديد، والرابط يوصل إلى قسم {cat_name}.",
                    2, target, body, extra_head=extra))
         written += 1
     json.dump([manifest[k] for k in sorted(manifest)], open(mpath, "w", encoding="utf-8"),

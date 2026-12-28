@@ -117,8 +117,22 @@ if os.path.exists(_mpath):
         _tf = os.path.join('site', _t, 'index.html') if _t else os.path.join('site', 'index.html')
         if not os.path.exists(_tf):
             _badtargets.append((_s, 'الهدف مش موجود: ' + _m.group(1)))
-        elif '<h1' not in open(_tf, encoding='utf-8').read():
+            continue
+        _th = open(_tf, encoding='utf-8').read()
+        if '<h1' not in _th:
             _badtargets.append((_s, 'الهدف بلا عنوان h1: ' + _m.group(1)))
+        # 200 is not proof the page is right. A forwarder titled with the old headline
+        # promises the article and delivers a notice: the title has to say what the page is.
+        _title = (re.search(r'<title>([^<]*)</title>', _h) or [None, ''])[1]
+        _h1 = (re.search(r'<h1[^>]*>(.*?)</h1>', _h, re.S) or [None, ''])[1]
+        if 'لم تعد على الموقع' not in _title:
+            _badtargets.append((_s, 'عنوان صفحة التحويل مش عنوان تحويل: ' + _title.strip()[:60]))
+        if 'لم تعد على الموقع' not in _h1:
+            _badtargets.append((_s, 'h1 صفحة التحويل مش تحويل: ' + _h1.strip()[:60]))
+        if 'noindex' not in _h:
+            _badtargets.append((_s, 'صفحة التحويل بلا noindex'))
+        if 'rel="canonical"' not in _h:
+            _badtargets.append((_s, 'صفحة التحويل بلا canonical'))
     print('published-slugs: %d منشور سابقاً، %d منها بتحويل، %d ناقصة، %d بلا سبب إزالة'
           % (len(_manifest), len(_redirects), len(_missing), len(_gone)))
     _fail = bool(_missing or _gone or _badtargets)

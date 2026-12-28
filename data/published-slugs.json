@@ -1,0 +1,1026 @@
+[
+ {
+  "slug": "ai-amazon-ergo-2026-12-03",
+  "first": "2026-12-03",
+  "category": "ai-tools",
+  "title": "أمازون تطلق Ergo: نموذج مفتوح الأوزان لهندسة البرمجيات",
+  "status": "published"
+ },
+ {
+  "slug": "ai-chatgpt-violence-interventions-2026-12-09",
+  "first": "2026-12-10",
+  "category": "news-trends",
+  "title": "أوبن إيه آي تُنهي محادثات تشات جي بي تي وتوقف الحساب 24 ساعة عند مؤشرات عنف",
+  "status": "published"
+ },
+ {
+  "slug": "ai-claude-conjectures-2026-12-17",
+  "first": "2026-12-20",
+  "category": "news-trends",
+  "title": "كلود يقترح مئات الفرضيات في البيولوجيا: أنثروبيك تنشر كتالوجاً ومنحاً بسقف 100 مليون دولار",
+  "status": "published"
+ },
+ {
+  "slug": "ai-gemini-agent-2026-12-14",
+  "first": "2026-12-15",
+  "category": "ai-tools",
+  "title": "جيميناي يتحوّل إلى وكيل: تبويب Agent يشتغل على مهامك في محادثة واحدة",
+  "status": "published"
+ },
+ {
+  "slug": "ai-gemini-live-duplex-2026-12-16",
+  "first": "2026-12-18",
+  "category": "ai-tools",
+  "title": "جوجل تطلق نموذجاً «ثنائي الاتجاه» يتكلم ويسمع ويشاهد في وقت واحد",
+  "status": "published"
+ },
+ {
+  "slug": "ai-google-ultra-coding-agents-2026-12-09",
+  "first": "2026-12-10",
+  "category": "ai-tools",
+  "title": "جوجل تفتح اشتراك AI Ultra داخل أدوات برمجة منافسة: أمب وفيرسل وأوبن كود وباي",
+  "status": "published"
+ },
+ {
+  "slug": "ai-gpt-6-2-cyber-2026-12-21",
+  "first": "2026-12-22",
+  "category": "ai-tools",
+  "title": "GPT-6.2 Cyber: نموذج من OpenAI يجد الثغرات ويصلحها في ملفات مبنية بلا كود مصدري",
+  "status": "published"
+ },
+ {
+  "slug": "ai-gpt-6-3-astra-2026-12-11",
+  "first": "2026-12-12",
+  "category": "ai-tools",
+  "title": "GPT-6.3 Astra: أوبن إيه آي تطلق نموذجاً يسمع ويشاهد ويتابع المهمة ساعات",
+  "status": "published"
+ },
+ {
+  "slug": "ai-ling-33-flash-2026-12-24",
+  "first": "2026-12-26",
+  "category": "ai-tools",
+  "title": "Ling-3.3-flash برخصة MIT: 560 مليار معامل و25 ملياراً نشطة وسياق مليون رمز",
+  "status": "published"
+ },
+ {
+  "slug": "ai-ling32-flash-2026-12-07",
+  "first": "2026-12-08",
+  "category": "news-trends",
+  "title": "Ling-3.2-flash: نموذج متعدد الوسائط بـ560 مليار معامل ومليون رمز سياق",
+  "status": "published"
+ },
+ {
+  "slug": "ai-mistral-5-nano-flash-2026-12-17",
+  "first": "2026-12-19",
+  "category": "ai-tools",
+  "title": "Mistral 5: نموذجان مفتوحان بحجم أصغر وسعر أقل من عمالقة النماذج",
+  "status": "published"
+ },
+ {
+  "slug": "ai-molmo-3-2026-12-04",
+  "first": "2026-12-04",
+  "category": "ai-tools",
+  "title": "Ai2 تطلق Molmo 3: نموذج رؤية مفتوح يفهم العمق والفضاء ثلاثي الأبعاد",
+  "status": "published"
+ },
+ {
+  "slug": "ai-nemotron-open-data-2026-12-10",
+  "first": "2026-12-11",
+  "category": "news-trends",
+  "title": "إنفيديا تنشر بيانات تدريب Nemotron: 72 مجموعة عامة و25 تريليون رمز",
+  "status": "published"
+ },
+ {
+  "slug": "ai-openai-skydive-2026-12-14",
+  "first": "2026-12-15",
+  "category": "ai-tools",
+  "title": "Skydive من أوبن إيه آي: تتكلم فينفّذ على جهازك أمام عينك",
+  "status": "published"
+ },
+ {
+  "slug": "ai-qwen4-35b-2026-12-05",
+  "first": "2026-12-05",
+  "category": "news-trends",
+  "title": "Qwen4-35B-A3B: علي بابا تنشر نموذجاً متعدد الوسائط بسياق مليون رمز",
+  "status": "published"
+ },
+ {
+  "slug": "ai-sico-gui-2026-12-04",
+  "first": "2026-12-08",
+  "category": "news-trends",
+  "title": "مايكروسوفت تنشر Sico-GUI: وكيل واجهات للأندرويد بأربعة أحجام",
+  "status": "published"
+ },
+ {
+  "slug": "ai-soulplay-27b-2026-12-26",
+  "first": "2026-12-27",
+  "category": "ai-tools",
+  "title": "SoulPlay-27B: نموذج محادثة مفتوح الأوزان برخصة Apache 2.0 مدرَّب على شرائح صينية",
+  "status": "published"
+ },
+ {
+  "slug": "ai-synthid-detector-c2pa-2026-12-10",
+  "first": "2026-12-11",
+  "category": "ai-tools",
+  "title": "SynthID Detector يقرأ C2PA: جوجل تفحص الصورة والفيديو والصوت في مكان واحد",
+  "status": "published"
+ },
+ {
+  "slug": "ai-tencent-hy41-flash-2026-12-24",
+  "first": "2026-12-25",
+  "category": "ai-tools",
+  "title": "تينسنت تنشر Hy4.1 Flash بأوزان مفتوحة: 220 مليار معامل و12 ملياراً نشطة وسياق مليون رمز",
+  "status": "published"
+ },
+ {
+  "slug": "amazon-ergo",
+  "first": "2026-12-02",
+  "category": "ai-tools",
+  "title": "أمازون تطلق Ergo: نموذج مفتوح الأوزان يبني تطبيقات كاملة من طلب واحد",
+  "status": "published"
+ },
+ {
+  "slug": "app-claude-quick-write-2026-12-17",
+  "first": "2026-12-18",
+  "category": "desktop-software",
+  "title": "«Quick write» في Claude: تملي عليه فيكتب في أي تطبيق على جهازك",
+  "status": "published"
+ },
+ {
+  "slug": "app-ios-27-3-1-2026-12-21",
+  "first": "2026-12-22",
+  "category": "mobile-apps",
+  "title": "iOS 27.3.1 صدرت: أجهزة آيفون 11 وما بعده، وإصدار منفصل للأجهزة الأقدم",
+  "status": "published"
+ },
+ {
+  "slug": "app-kotobna",
+  "first": "2026-12-02",
+  "category": "mobile-apps",
+  "title": "«كتبنا»: تطبيق لتبادل الكتب وإهدائها وصل إلى App Store",
+  "status": "gone"
+ },
+ {
+  "slug": "app-luxmeter",
+  "first": "2026-12-02",
+  "category": "mobile-apps",
+  "title": "LuxMeter: مقياس ضوء مجاني لهواة الأفلام على أندرويد",
+  "status": "published"
+ },
+ {
+  "slug": "app-osmand-5-5-ios-2026-12-18",
+  "first": "2026-12-19",
+  "category": "mobile-apps",
+  "title": "OsmAnd 5.5: خرائط إقليم كامل مجاناً وCarPlay بلا اشتراك",
+  "status": "published"
+ },
+ {
+  "slug": "apps-android-auto-open-beta-2026-12-12",
+  "first": "2026-12-13",
+  "category": "mobile-apps",
+  "title": "أندرويد أوتو يفتح بيتا التصميم الجديد للجميع بلا سقف مشاركين",
+  "status": "published"
+ },
+ {
+  "slug": "apps-ios-27-3-2026-12-14",
+  "first": "2026-12-15",
+  "category": "mobile-apps",
+  "title": "iOS 27.3 صدر: فتح بـ«التعرّف على الوجه» في iPhone Duo وتطبيق صحة جديد",
+  "status": "published"
+ },
+ {
+  "slug": "apps-whatsapp-call-screening-2026-12-14",
+  "first": "2026-12-14",
+  "category": "mobile-apps",
+  "title": "واتساب يجرّب فرز المكالمات: يسأل المتصل عن سبب اتصاله قبل أن ترد",
+  "status": "published"
+ },
+ {
+  "slug": "arts-clint-eastwood-dies-96-2026-12-23",
+  "first": "2026-12-23",
+  "category": "news-trends",
+  "title": "رحيل كلينت إيستوود عن 96: نجم «Dirty Harry» ومخرج حصد الأوسكار من وراء الكاميرا",
+  "status": "published"
+ },
+ {
+  "slug": "aws-greenlight",
+  "first": "2026-12-02",
+  "category": "ai-tools",
+  "title": "AWS Greenlight: قواعد مكتوبة بالاستدلال الآلي تُبقي وكيلك داخل الحدود",
+  "status": "published"
+ },
+ {
+  "slug": "biz-quest-diagnostics-breach-2026-12-18",
+  "first": "2026-12-20",
+  "category": "medicine",
+  "title": "اختراق نظام Quanum في Quest Diagnostics: بيانات 2.45 مليون شخص بينها أرقام الضمان الاجتماعي ونتائج تحاليل",
+  "status": "published"
+ },
+ {
+  "slug": "book-imraa-mahab-azraq",
+  "first": "2026-12-02",
+  "category": "books",
+  "title": "«امرأة في مهب الأزرق» لتمارا شلهوب: رواية عن تسونامي نفسي اسمه الأزرق",
+  "status": "published"
+ },
+ {
+  "slug": "book-inkhadaana",
+  "first": "2026-12-02",
+  "category": "books",
+  "title": "«انخدعنا» لدينا شحاتة: رواية عن بورسعيد وبطلها طارق العايق",
+  "status": "published"
+ },
+ {
+  "slug": "book-zahrat-alnar",
+  "first": "2026-12-02",
+  "category": "books",
+  "title": "«زهرة النار» لمحمد سلماوي: حب يتمرد على قيود المجتمع",
+  "status": "published"
+ },
+ {
+  "slug": "car-mg-zs-2026",
+  "first": "2026-12-02",
+  "category": "cars",
+  "title": "إم جي ZS الجديدة في مصر: ثلاث فئات تبدأ من مليون و50 ألف جنيه",
+  "status": "published"
+ },
+ {
+  "slug": "car-toyota-egypt-5",
+  "first": "2026-12-02",
+  "category": "cars",
+  "title": "تويوتا إيجيبت تطرح خمسة طرازات SUV و4x4 في مصر: هايلكس ولاند كروزر FJ جديدان كلياً",
+  "status": "published"
+ },
+ {
+  "slug": "carrefour-buy-more-save-more-december",
+  "first": "2026-12-02",
+  "category": "coupons",
+  "title": "عروض كارفور مصر «اشترِ أكثر ووفّر أكثر» من 2 إلى 12 ديسمبر",
+  "status": "published"
+ },
+ {
+  "slug": "cars-mazda-astra-design-2026-12-09",
+  "first": "2026-12-10",
+  "category": "news-trends",
+  "title": "مازدا تختبر أسترا: قطعة تمتص صدمات بنحو ضعف الطاقة وسحب أقل 9.3 في المئة",
+  "status": "published"
+ },
+ {
+  "slug": "cars-nissan-skyline-2026-12-14",
+  "first": "2026-12-16",
+  "category": "cars",
+  "title": "نيسان تكشف سكايلاين جديدة: V6 توين تيربو ودفع خلفي و«مانيوال» اختياري",
+  "status": "published"
+ },
+ {
+  "slug": "coupon-hyper-panda",
+  "first": "2026-12-02",
+  "category": "coupons",
+  "title": "هايبر بنده «التوفير غير» من 2 إلى 15 ديسمبر: غذائيات وخضار وأجهزة",
+  "status": "published"
+ },
+ {
+  "slug": "coupon-kheir-zaman",
+  "first": "2026-12-02",
+  "category": "coupons",
+  "title": "خير زمان «عروض نهاية السنة» من 1 إلى 15 ديسمبر: المسلى البلدى بخصم 48%",
+  "status": "published"
+ },
+ {
+  "slug": "currencies-2026-12-02",
+  "first": "2026-12-02",
+  "category": "prices-metals",
+  "title": "أسعار العملات اليوم: اليورو 58.89 جنيهاً والريال 14.37 والدينار الكويتي 174.46",
+  "status": "published"
+ },
+ {
+  "slug": "cursor-becomes-grok-build",
+  "first": "2026-12-02",
+  "category": "ai-tools",
+  "title": "كرسر يتحول إلى «Grok Build»: الاسم الجديد وما تغيّر للمستخدمين",
+  "status": "published"
+ },
+ {
+  "slug": "docker-vmm",
+  "first": "2026-12-02",
+  "category": "desktop-software",
+  "title": "دوكر تستبدل محرك الآلة الافتراضية بمحرك بنته بنفسها: Docker VMM متاح للجميع",
+  "status": "published"
+ },
+ {
+  "slug": "dollar-price-2026-12-02",
+  "first": "2026-12-02",
+  "category": "prices-metals",
+  "title": "سعر الدولار اليوم في البنوك المصرية: استقرار قرب 54 جنيهاً",
+  "status": "published"
+ },
+ {
+  "slug": "dollar-price-2026-12-03",
+  "first": "2026-12-03",
+  "category": "prices-metals",
+  "title": "الدولار اليوم: 53.87 جنيهاً شراءً في البنك المركزي",
+  "status": "published"
+ },
+ {
+  "slug": "dollar-price-2026-12-04",
+  "first": "2026-12-04",
+  "category": "prices-metals",
+  "title": "الدولار اليوم: 53.87 جنيهاً شراءً في البنك المركزي",
+  "status": "published"
+ },
+ {
+  "slug": "egypt-ai-exam-first-secondary-2026-12-20",
+  "first": "2026-12-20",
+  "category": "news-trends",
+  "title": "اليوم: امتحان البرمجة والذكاء الاصطناعي لأولى ثانوي في 9 محافظات على منصة QUREO اليابانية",
+  "status": "published"
+ },
+ {
+  "slug": "elissa-alissar-album",
+  "first": "2026-12-02",
+  "category": "arabic-music",
+  "title": "إليسا تطرح ألبومها الرابع عشر «أليسار»: أول أغنية خليجية و9 أغانٍ مصرية",
+  "status": "published"
+ },
+ {
+  "slug": "escape-academy-2-back-2-school",
+  "first": "2026-12-02",
+  "category": "games",
+  "title": "Escape Academy 2: Back 2 School — الجزء الثاني من لعبة الغرف والألغاز صدر في نوفمبر",
+  "status": "published"
+ },
+ {
+  "slug": "faceless-fanatic-hook",
+  "first": "2026-12-02",
+  "category": "faceless-trends",
+  "title": "«لا تدع فلاناً يرى هذا»: خطاف بيع المنتج بدون ظهور وجه",
+  "status": "published"
+ },
+ {
+  "slug": "faceless-meow-cat",
+  "first": "2026-12-02",
+  "category": "faceless-trends",
+  "title": "«My moon my meow cat»: صيغة بقطة وصوت وحدهما",
+  "status": "published"
+ },
+ {
+  "slug": "faceless-text-hook-ai-idea",
+  "first": "2026-12-02",
+  "category": "faceless-trends",
+  "title": "فكرة بدون وجه: الخطاف النصي في المركز الثاني + مشاهد مولدة بالذكاء الاصطناعي",
+  "status": "published"
+ },
+ {
+  "slug": "fuel-prices-2026-12-02",
+  "first": "2026-12-02",
+  "category": "prices-goods",
+  "title": "أسعار البنزين والسولار اليوم: استقرار كامل بعد قرار لجنة التسعير",
+  "status": "published"
+ },
+ {
+  "slug": "game-aeterna-lucis",
+  "first": "2026-12-02",
+  "category": "games",
+  "title": "Aeterna Lucis: الجزء الثالث من سلسلة النور والظلام ومراجعة عربية تحكي قصته",
+  "status": "published"
+ },
+ {
+  "slug": "game-hela-mice-magic",
+  "first": "2026-12-02",
+  "category": "games",
+  "title": "Hela: of Mice & Magic — مغامرة فأر صغير في عالم مفتوح وتتوفر على Game Pass من يومها الأول",
+  "status": "published"
+ },
+ {
+  "slug": "games-cloud-town-ai-datacenter-2026-12-28",
+  "first": "2026-12-28",
+  "category": "games",
+  "title": "Cloud Town: لعبة إدارة تبني فيها مركز بيانات ذكاء اصطناعي وسط بلدة لا تريده",
+  "status": "published"
+ },
+ {
+  "slug": "games-duskbloods-2026-12-15",
+  "first": "2026-12-16",
+  "category": "games",
+  "title": "«The Duskbloods» تصدر 18 مارس 2027 حصرياً على سويتش 2",
+  "status": "published"
+ },
+ {
+  "slug": "games-halo-film-warcraft-series-2026-12-18",
+  "first": "2026-12-20",
+  "category": "games",
+  "title": "هيلو أول فيلم سينمائي وواركرافت مسلسل تلفزيوني: إكس بوكس توسّع شراكتها مع سكايدانس",
+  "status": "published"
+ },
+ {
+  "slug": "games-halo-firefight-2026-12-12",
+  "first": "2026-12-13",
+  "category": "games",
+  "title": "Firefight يرجع لهالو مجاناً: 9 أنماط و10 خرائط في تحديث الشتاء",
+  "status": "published"
+ },
+ {
+  "slug": "games-lumi-cat-in-the-mist-2026-12-25",
+  "first": "2026-12-26",
+  "category": "games",
+  "title": "«لومي» قطة تبحث عن صاحبها في جزيرة ضباب: لعبة تسلّل صغيرة صدرت يوم عيد الميلاد",
+  "status": "published"
+ },
+ {
+  "slug": "games-mega-man-dual-override-2026-12-16",
+  "first": "2026-12-17",
+  "category": "games",
+  "title": "«Mega Man: Dual Override» في 22 أبريل 2027 على الكمبيوتر و23 على إكس بوكس",
+  "status": "published"
+ },
+ {
+  "slug": "games-sega-classics-vote-2026-12-14",
+  "first": "2026-12-14",
+  "category": "games",
+  "title": "سيجا تفتح تصويتاً على 36 لعبة كلاسيكية: عشرة ترجع في 2027",
+  "status": "published"
+ },
+ {
+  "slug": "games-until-dawn-2-music-2026-12-12",
+  "first": "2026-12-13",
+  "category": "games",
+  "title": "Until Dawn 2: Blanck Mass يؤلف الموسيقى وأغنية العنوان تصدر 18 ديسمبر",
+  "status": "published"
+ },
+ {
+  "slug": "games-vector-siege-2026-12-26",
+  "first": "2026-12-27",
+  "category": "games",
+  "title": "«فيكتور سيج»: معارك دبابات نيون 5 ضد 5 صدرت على Steam يوم 26 ديسمبر",
+  "status": "published"
+ },
+ {
+  "slug": "gold-isagha-egypt-2026-12-16",
+  "first": "2026-12-16",
+  "category": "prices-metals",
+  "title": "الذهب في مصر: عيار 21 بـ5,865 جنيهاً للبيع في قراءة آي صاغة",
+  "status": "published"
+ },
+ {
+  "slug": "gold-isagha-egypt-2026-12-17",
+  "first": "2026-12-17",
+  "category": "prices-metals",
+  "title": "الذهب في مصر: عيار 21 بـ5,810 جنيهاً للبيع في قراءة آي صاغة",
+  "status": "published"
+ },
+ {
+  "slug": "gold-isagha-egypt-2026-12-18",
+  "first": "2026-12-18",
+  "category": "prices-metals",
+  "title": "الذهب في مصر: عيار 21 بـ5,835 جنيهاً للبيع في قراءة آي صاغة",
+  "status": "published"
+ },
+ {
+  "slug": "gold-isagha-egypt-2026-12-21",
+  "first": "2026-12-21",
+  "category": "prices-metals",
+  "title": "الذهب في مصر صباح الاثنين: عيار 21 بيع 5800 جنيه وشراء 5750 بعد تحديث السابعة والنصف",
+  "status": "published"
+ },
+ {
+  "slug": "gold-isagha-egypt-2026-12-22",
+  "first": "2026-12-22",
+  "category": "prices-metals",
+  "title": "الذهب في مصر صباح الثلاثاء: عيار 21 بيع 5730 وشراء 5680 بعد هبوط طفيف",
+  "status": "published"
+ },
+ {
+  "slug": "gold-isagha-egypt-2026-12-23",
+  "first": "2026-12-23",
+  "category": "prices-metals",
+  "title": "الذهب في مصر صباح الأربعاء: عيار 21 بيع 5635 وشراء 5585 بعد ارتفاع طفيف",
+  "status": "published"
+ },
+ {
+  "slug": "gold-isagha-egypt-2026-12-24",
+  "first": "2026-12-24",
+  "category": "prices-metals",
+  "title": "الذهب في مصر صباح الخميس: عيار 21 بيع 5625 جنيهاً والأونصة ترتفع 62 دولاراً عن قراءة أمس",
+  "status": "published"
+ },
+ {
+  "slug": "gold-isagha-egypt-2026-12-26",
+  "first": "2026-12-26",
+  "category": "prices-metals",
+  "title": "الذهب في مصر صباح السبت: عيار 21 بيع 5635 جنيهاً والأونصة تتراجع 10 دولارات عن قراءة الخميس",
+  "status": "published"
+ },
+ {
+  "slug": "gold-prices-2026-12-02",
+  "first": "2026-12-02",
+  "category": "prices-metals",
+  "title": "سعر الذهب اليوم في مصر: عيار 21 عند 5,500 جنيهاً",
+  "status": "published"
+ },
+ {
+  "slug": "gold-prices-2026-12-03",
+  "first": "2026-12-03",
+  "category": "prices-metals",
+  "title": "سعر الذهب اليوم في مصر: عيار 21 عند 5,611 جنيهاً",
+  "status": "published"
+ },
+ {
+  "slug": "gold-prices-2026-12-04",
+  "first": "2026-12-04",
+  "category": "prices-metals",
+  "title": "سعر الذهب اليوم في مصر: عيار 21 عند 5,630 جنيهاً",
+  "status": "published"
+ },
+ {
+  "slug": "gold-prices-2026-12-05",
+  "first": "2026-12-05",
+  "category": "prices-metals",
+  "title": "الذهب اليوم: عيار 21 يقفز إلى 5,814 جنيهاً للشراء",
+  "status": "published"
+ },
+ {
+  "slug": "gold-prices-2026-12-06",
+  "first": "2026-12-06",
+  "category": "prices-metals",
+  "title": "الذهب اليوم: عيار 21 مستقر عند 5,814.51 جنيه للشراء",
+  "status": "published"
+ },
+ {
+  "slug": "gold-prices-2026-12-07",
+  "first": "2026-12-07",
+  "category": "prices-metals",
+  "title": "الذهب يفتتح الأسبوع نازلاً: عيار 21 عند 5,771.43 جنيه للشراء",
+  "status": "published"
+ },
+ {
+  "slug": "gold-prices-2026-12-08",
+  "first": "2026-12-08",
+  "category": "prices-metals",
+  "title": "الذهب يفتتح الثلاثاء على صعود طفيف: عيار 21 عند 5,791.27 جنيه",
+  "status": "published"
+ },
+ {
+  "slug": "gold-prices-2026-12-09",
+  "first": "2026-12-09",
+  "category": "prices-metals",
+  "title": "الذهب يواصل الصعود: عيار 21 عند 5,800.90 جنيه للشراء",
+  "status": "published"
+ },
+ {
+  "slug": "gold-prices-2026-12-10",
+  "first": "2026-12-10",
+  "category": "prices-metals",
+  "title": "الذهب يهبط 38.34 جنيهاً: عيار 21 عند 5,837.17 جنيه للشراء",
+  "status": "published"
+ },
+ {
+  "slug": "gold-prices-2026-12-11",
+  "first": "2026-12-11",
+  "category": "prices-metals",
+  "title": "الذهب يستقر عند 5,632.83 جنيه لعيار 21 بعد هبوط حاد في جلسة أمس",
+  "status": "published"
+ },
+ {
+  "slug": "gold-prices-2026-12-12",
+  "first": "2026-12-12",
+  "category": "prices-metals",
+  "title": "الذهب يهبط 64 جنيهاً في أسبوع: عيار 21 يغلق عند 5,750.58 جنيه",
+  "status": "published"
+ },
+ {
+  "slug": "gold-spot-egypt-2026-12-15",
+  "first": "2026-12-15",
+  "category": "prices-metals",
+  "title": "قيمة الذهب في مصر اليوم: عيار 21 عند 5,633.79 جنيه للجرام",
+  "status": "published"
+ },
+ {
+  "slug": "gold-spot-egypt-2026-12-20",
+  "first": "2026-12-20",
+  "category": "prices-metals",
+  "title": "الذهب في مصر صباح الأحد: قيمة المعدن 6,384 جنيهاً لعيار 24 و5,586 لعيار 21",
+  "status": "published"
+ },
+ {
+  "slug": "gta-vi-original-score-album",
+  "first": "2026-12-02",
+  "category": "foreign-music",
+  "title": "موسيقى GTA VI تتصدر الأغاني المحددة بالاسم في ريلز إنستجرام",
+  "status": "published"
+ },
+ {
+  "slug": "health-medgemma-2-2026-12-04",
+  "first": "2026-12-04",
+  "category": "medicine",
+  "title": "جوجل تطلق MedGemma 2: نموذج مفتوح للتطبيقات الطبية يستدعي الأدوات",
+  "status": "published"
+ },
+ {
+  "slug": "lg-vivace-evo-washers-egypt",
+  "first": "2026-12-02",
+  "category": "products",
+  "title": "إل جي تطرح غسالات VIVACE EVO بالذكاء الاصطناعي في مصر: 3 موديلات وضمان موتور 10 سنوات",
+  "status": "published"
+ },
+ {
+  "slug": "med-cryoanalysisbench-astra-2026-12-10",
+  "first": "2026-12-11",
+  "category": "medicine",
+  "title": "GPT-6.2 Astra يعيد بناء تركيب الجزيئات من صور المجهر الإلكتروني بمستوى الخبراء",
+  "status": "published"
+ },
+ {
+  "slug": "med-health-ai-decade-2026-12-11",
+  "first": "2026-12-12",
+  "category": "medicine",
+  "title": "عشر سنوات من أبحاث جوجل الصحية: أكثر من 300 ورقة ودرس في القياس",
+  "status": "published"
+ },
+ {
+  "slug": "med-obesity-stomach-cancer-2026-12-15",
+  "first": "2026-12-17",
+  "category": "medicine",
+  "title": "دراسة على مليوني شخص: السمنة ترفع خطر سرطان المعدة",
+  "status": "published"
+ },
+ {
+  "slug": "med-sanitation-stunting-mozambique-2026-12-18",
+  "first": "2026-12-19",
+  "category": "medicine",
+  "title": "صرف صحي أفضل في مابوتو: إسهال أقل وتقزّم أقل بعد خمس سنوات",
+  "status": "published"
+ },
+ {
+  "slug": "med-tirzepatide-realworld-2026-12-14",
+  "first": "2026-12-16",
+  "category": "medicine",
+  "title": "تيرزيباتيد في الواقع: فقد وزن 8% بعد سنة بدل 15% في التجارب",
+  "status": "published"
+ },
+ {
+  "slug": "med-waist-vs-bmi-2026-12-17",
+  "first": "2026-12-18",
+  "category": "medicine",
+  "title": "محيط الخصر مقابل مؤشر الكتلة: لا يفرّق كثيراً في توقّع 78 مرضاً",
+  "status": "published"
+ },
+ {
+  "slug": "medicine-frehemgo",
+  "first": "2026-12-02",
+  "category": "medicine",
+  "title": "«فريهيمجو» للهيموفيليا (أ): اعتماد سعودي وأوروبي وحقنة تحت الجلد",
+  "status": "published"
+ },
+ {
+  "slug": "medicine-skin-ai",
+  "first": "2026-12-02",
+  "category": "medicine",
+  "title": "دراسة: تطبيقات فحص سرطان الجلد لا ترصد الميلانوما بثقة",
+  "status": "published"
+ },
+ {
+  "slug": "medicine-teen-depression",
+  "first": "2026-12-02",
+  "category": "medicine",
+  "title": "أكثر من 550 ألف شخص: جينات مرتبطة باكتئاب المراهقين",
+  "status": "published"
+ },
+ {
+  "slug": "mercedes-glb-egypt-launch",
+  "first": "2026-12-02",
+  "category": "cars",
+  "title": "مرسيدس-بنز إيجيبت تطلق GLB الجديدة كلياً: 7 مقاعد ونسخة كهربائية بمدى 631 كم",
+  "status": "published"
+ },
+ {
+  "slug": "metasynth-windows",
+  "first": "2026-12-02",
+  "category": "desktop-software",
+  "title": "MetaSynth يصدر لويندوز لأول مرة: تحوّل الصور إلى صوت بـ299 دولاراً",
+  "status": "published"
+ },
+ {
+  "slug": "muscle-glucose-pathway-discovery",
+  "first": "2026-12-02",
+  "category": "medicine",
+  "title": "العضلات تسحب السكر دون إنسولين: باحثون يحددون مساراً جديداً باسم mSGLT",
+  "status": "published"
+ },
+ {
+  "slug": "music-frankie-valli-dies-92-2026-12-21",
+  "first": "2026-12-21",
+  "category": "news-trends",
+  "title": "رحيل فرانكي فالي عن 92: صوت «Can't Take My Eyes Off You» و«Four Seasons»",
+  "status": "published"
+ },
+ {
+  "slug": "music-hala-rani-fihaa-2026-12-06",
+  "first": "2026-12-09",
+  "category": "arabic-music",
+  "title": "شيرين وعبدو جامبيتا يطرحان أغنية «هالة راني فيها»",
+  "status": "removed",
+  "note": "أُزيلت من الموقع في 10 ديسمبر 2026 بعد أن شالت آبل صفحة الإصدار: https://music.apple.com/eg/album/hala-rani-fihaa-single/6844212136 صارت 404 (كانت 200 وقت النشر في 9 ديسمبر)، وواجهة بحث آبل بالمعرّف 6844212136 ترجع صفر نتائج، وصفحة المتجر الأمريكي 404 كذلك. لا يوجد مصدر رسمي بديل للإصدار نفسه: ديزر يعرض Hala Rani Fiha لعبود جامبيتا وحده بتاريخ 2024-12-28 ومدة 4:50، وهو إصدار مختلف عن إصدار 6 ديسمبر 2026 (مقطع واحد 2:59). البوابة لا تقبل رابطاً أساسياً لا يفتح، فلم يكن للمادة مرجع متحقق يبقى في الموقع."
+ },
+ {
+  "slug": "music-legecy-live-yt-2026-12-06",
+  "first": "2026-12-09",
+  "category": "arabic-music",
+  "title": "Lege-Cy يصدر ألبوماً حياً من حفلات YT Music بـ11 أغنية",
+  "status": "published"
+ },
+ {
+  "slug": "music-omaima-talib-o3",
+  "first": "2026-12-02",
+  "category": "arabic-music",
+  "title": "أميمة طالب تطرح «O3.. أمل من البشر» على ثلاث مراحل: 20 أغنية و12 كليباً",
+  "status": "published"
+ },
+ {
+  "slug": "music-samira-matha-walaw",
+  "first": "2026-12-02",
+  "category": "arabic-music",
+  "title": "سميرة سعيد تطرح «ماذا ولو»: 14 أغنية وألبوم بصري بخمسة كليبات",
+  "status": "published"
+ },
+ {
+  "slug": "music-shami-hawiya-2026-12-15",
+  "first": "2026-12-16",
+  "category": "arabic-music",
+  "title": "الشامي يكمل ألبومه الأول «هوية» بخمس أغنيات دفعة واحدة",
+  "status": "published"
+ },
+ {
+  "slug": "music-snoh-aalegra-legendary-love",
+  "first": "2026-12-02",
+  "category": "foreign-music",
+  "title": "Snoh Aalegra في «Legendary Love»: فانك مينيابوليس وألبوم عن حالة الوله",
+  "status": "published"
+ },
+ {
+  "slug": "music-u2-carnaval-de-luz",
+  "first": "2026-12-02",
+  "category": "foreign-music",
+  "title": "U2 تعود بألبومها السادس عشر «Carnaval de Luz»: أول موسيقى أصلية في نحو عشر سنوات",
+  "status": "published"
+ },
+ {
+  "slug": "music-wust-el-balad-trauma-2026-12-05",
+  "first": "2026-12-05",
+  "category": "arabic-music",
+  "title": "وسط البلد تعود بـ«تروما»: 12 أغنية بعد غياب نحو تسع سنوات",
+  "status": "published"
+ },
+ {
+  "slug": "news-eu-deepfake-ban-2026-12-03",
+  "first": "2026-12-03",
+  "category": "news-trends",
+  "title": "أوروبا تبدأ تطبيق حظر تطبيقات «التعرية» بالذكاء الاصطناعي",
+  "status": "published"
+ },
+ {
+  "slug": "omnitext-android-app",
+  "first": "2026-12-02",
+  "category": "mobile-apps",
+  "title": "Omnitext: تطبيق أندرويد مجاني مفتوح المصدر يعدل المستندات والجداول دون حسابات كبرى",
+  "status": "published"
+ },
+ {
+  "slug": "openai-agent-builder-deprecated",
+  "first": "2026-12-02",
+  "category": "news-trends",
+  "title": "تريند تقني: OpenAI توقف Agent Builder وتوجه المطورين إلى Agents SDK",
+  "status": "published"
+ },
+ {
+  "slug": "place-dancing-goat-garden-city",
+  "first": "2026-12-02",
+  "category": "new-places",
+  "title": "Dancing Goat فتحت سطحاً على النيل في جاردن سيتي: قهوة من 7 صباحاً",
+  "status": "published"
+ },
+ {
+  "slug": "place-floating-cups",
+  "first": "2026-12-02",
+  "category": "new-places",
+  "title": "Floating Cups: قهوة داخل مبنى لا فيينواز في وسط البلد",
+  "status": "published"
+ },
+ {
+  "slug": "place-genoise-sheikh-zayed",
+  "first": "2026-12-02",
+  "category": "new-places",
+  "title": "«جينويز» السكندري يفتح أول فرع له في القاهرة على طريق المستقبل بالشيخ زايد",
+  "status": "published"
+ },
+ {
+  "slug": "policy-chip-security-act-senate-2026-12-20",
+  "first": "2026-12-21",
+  "category": "news-trends",
+  "title": "مجلس الشيوخ يمرر «قانون أمن الرقائق» بالإجماع لتشديد ضوابط تصدير الرقائق المتقدمة",
+  "status": "published"
+ },
+ {
+  "slug": "product-huawei-freebuds-neo",
+  "first": "2026-12-02",
+  "category": "products",
+  "title": "هواوي تطرح FreeBuds Neo في مصر بسعر يبدأ من 5,699 جنيهاً وأربعة ألوان",
+  "status": "published"
+ },
+ {
+  "slug": "product-yasmine-yango",
+  "first": "2026-12-02",
+  "category": "products",
+  "title": "«ياسمينة» من يانغو بلاي: مساعد صوتي بالعامية في جهازين",
+  "status": "published"
+ },
+ {
+  "slug": "products-retroid-pocket-flip-3-2026-12-27",
+  "first": "2026-12-28",
+  "category": "products",
+  "title": "Retroid Pocket Flip 3: كونسول أندرويد قابل للطى بشاشة AMOLED 1080p بمعدل 120 هرتز",
+  "status": "published"
+ },
+ {
+  "slug": "ration-december-2026",
+  "first": "2026-12-02",
+  "category": "prices-goods",
+  "title": "تموين ديسمبر يبدأ اليوم: 50 جنيهاً دعم للفرد حتى الرابع و25 جنيهاً من الخامس",
+  "status": "published"
+ },
+ {
+  "slug": "reels-color-candy-game",
+  "first": "2026-12-02",
+  "category": "reels-trends",
+  "title": "«Go to color candy»: لعبة الحلوى الملوّنة تجمع 38.9 مليون مشاهدة",
+  "status": "published"
+ },
+ {
+  "slug": "reels-partying-btw",
+  "first": "2026-12-02",
+  "category": "reels-trends",
+  "title": "«While they're out partying btw»: صيغة الانشغال الهادئ تتصدر ريلز",
+  "status": "published"
+ },
+ {
+  "slug": "reels-text-hook-trend-week",
+  "first": "2026-12-02",
+  "category": "reels-trends",
+  "title": "تريندات ريلز هذا الأسبوع: ستة تريندات بأرقامها وما يصلح منها للنقل",
+  "status": "published"
+ },
+ {
+  "slug": "science-curiosity-longest-mars-mission-2026-12-23",
+  "first": "2026-12-24",
+  "category": "news-trends",
+  "title": "كيوريوسيتي يكسر رقم أوبورتيونيتي: أطول مهمة تعمل على سطح كوكب آخر",
+  "status": "published"
+ },
+ {
+  "slug": "science-designed-protein-minerals-2026-12-24",
+  "first": "2026-12-26",
+  "category": "news-trends",
+  "title": "بروتينات مصمّمة توجّه نمو المعادن ذرّة بذرّة: هيدروكسياباتيت كالعظم وأكاسيد معادن لأشباه الموصلات",
+  "status": "published"
+ },
+ {
+  "slug": "science-hubble-magnetic-siphoning-2026-12-24",
+  "first": "2026-12-25",
+  "category": "news-trends",
+  "title": "هابل يرصد نجماً يمتص غلاف كوكب: غاز يندفع إلى النجم لا بعيداً عنه",
+  "status": "published"
+ },
+ {
+  "slug": "science-mistletoe-largest-genome-2026-12-23",
+  "first": "2026-12-24",
+  "category": "news-trends",
+  "title": "الهدال الأوروبي أكبر جينوم مُجمَّع: 94 مليار حرف و60 متراً من الحمض في كل خلية",
+  "status": "published"
+ },
+ {
+  "slug": "sec-dirty-wrap-cve-2026-145930-2026-12-22",
+  "first": "2026-12-23",
+  "category": "desktop-software",
+  "title": "«Dirty Wrap»: ثغرة عمرها ثماني سنوات في نواة لينكس تمنح مستخدماً عادياً صلاحيات الجذر",
+  "status": "published"
+ },
+ {
+  "slug": "sec-mitel-micollab-cve-2026-158923-2026-12-23",
+  "first": "2026-12-24",
+  "category": "news-trends",
+  "title": "ثغرة بتقييم 10 من 10 في Mitel MiCollab: تنفيذ أوامر بلا مصادقة",
+  "status": "published"
+ },
+ {
+  "slug": "sec-shinyhunters-indictment-2026-12-21",
+  "first": "2026-12-23",
+  "category": "news-trends",
+  "title": "لائحة اتهام أمريكية تكشف هوية اثنين من «ShinyHunters» ومؤسسي BreachForums",
+  "status": "published"
+ },
+ {
+  "slug": "shop-30north-mansoura",
+  "first": "2026-12-02",
+  "category": "shops",
+  "title": "30 NORTH يفتح أول فرع خارج القاهرة والساحل في مول المنصورة والإسكندرية بعدها",
+  "status": "published"
+ },
+ {
+  "slug": "shop-huawei-tanta",
+  "first": "2026-12-02",
+  "category": "shops",
+  "title": "هواوي تفتح متجراً في مول طنطا بأسعار افتتاح مخفّضة",
+  "status": "removed",
+  "note": "أُزيلت من عدد 8 ديسمبر 2026 بقرار المالك: مضيف مصدرها en.arqam.news يرفض شبكتنا ويرد رمز 0 على https وhttp وعلى IPv4 قسرياً، بينما الصفحة نفسها حية وتُجلب من شبكة أخرى بعنوانها الكامل. البوابة لا تقبل رمز 0 ولا تتوسع، والمادة خبر 5 ديسمبر فلا داعي لمصدر بديل. لو عاد المضيف للرد لا يلزم إرجاعها. (تحديث 9 ديسمبر 2026: أُعيد فحص الرابط فاستجاب المضيف بالرمز 200، والمادة تبقى محذوفة كما تقرر.)"
+ },
+ {
+  "slug": "shop-sharmax-egypt",
+  "first": "2026-12-02",
+  "category": "shops",
+  "title": "Sharmax تبدأ وجودها في مصر بصالة عرض في القاهرة الجديدة و700 ضيف في الافتتاح",
+  "status": "published"
+ },
+ {
+  "slug": "silver-price-2026-12-02",
+  "first": "2026-12-02",
+  "category": "prices-metals",
+  "title": "أسعار الفضة اليوم: عيار 999 عند 80 جنيهاً للجرام والأونصة 43.2 دولار",
+  "status": "published"
+ },
+ {
+  "slug": "staples-2026-12-02",
+  "first": "2026-12-02",
+  "category": "prices-goods",
+  "title": "أسعار السلع الأساسية اليوم: الأرز 34.89 جنيهاً والفول 63.28 والدقيق 27.88 للكيلو",
+  "status": "published"
+ },
+ {
+  "slug": "steel-cement-2026-12-02",
+  "first": "2026-12-02",
+  "category": "prices-raw",
+  "title": "سعر طن الحديد والأسمنت اليوم: حديد عز 41,321 جنيهاً وأرخص طن 36 ألفاً",
+  "status": "published"
+ },
+ {
+  "slug": "tech-mit-plastic-to-food-2026-12-24",
+  "first": "2026-12-25",
+  "category": "news-trends",
+  "title": "بكتيريا مهندسة تحوّل نفايات البلاستيك إلى فيتامينات وبروتين صالح للأكل",
+  "status": "published"
+ },
+ {
+  "slug": "trend-claude-apple-watch",
+  "first": "2026-12-02",
+  "category": "news-trends",
+  "title": "Claude يصل إلى Apple Watch بتطبيق صوتي متاح للخطة المجانية أيضاً",
+  "status": "published"
+ },
+ {
+  "slug": "trend-google-cell-model",
+  "first": "2026-12-02",
+  "category": "news-trends",
+  "title": "غوغل تطلق نموذجاً مفتوحاً يتنبأ باستجابة الخلايا البشرية للأدوية",
+  "status": "published"
+ },
+ {
+  "slug": "un-caretaker-secretary-general-pollard-2026-12-23",
+  "first": "2026-12-24",
+  "category": "news-trends",
+  "title": "كاثرين بولارد أول امرأة تقود الأمم المتحدة مؤقتاً حتى 28 فبراير",
+  "status": "published"
+ },
+ {
+  "slug": "win11-kb5132057",
+  "first": "2026-12-02",
+  "category": "desktop-software",
+  "title": "ويندوز 11 ينهي 2026 بتحديث KB5132057: بحث جديد تماماً و«Run» بعد 30 عاماً",
+  "status": "published"
+ },
+ {
+  "slug": "world-finland-kh101-2026-12-25",
+  "first": "2026-12-26",
+  "category": "news-trends",
+  "title": "فنلندا: الصاروخ الذي أُسقط فوق أراضيها «على الأرجح» Kh-101 روسي ولا مؤشر على استهداف متعمد",
+  "status": "published"
+ },
+ {
+  "slug": "world-hasina-return-bangladesh-2026-12-28",
+  "first": "2026-12-28",
+  "category": "news-trends",
+  "title": "مقتل شرطي في بنغلاديش عشية عودة الشيخة حسينة الموعودة والنيابة تقول إنها ستُقبض عليها فور عبورها",
+  "status": "published"
+ },
+ {
+  "slug": "world-lebanon-abu-issa-2026-12-26",
+  "first": "2026-12-27",
+  "category": "news-trends",
+  "title": "إسرائيل تعلن استهداف رئيس أركان حزب الله بلال أبو عيسى قرب بيروت وحزب الله يؤكد مقتله",
+  "status": "published"
+ },
+ {
+  "slug": "world-peru-huaico-puno-2026-12-24",
+  "first": "2026-12-25",
+  "category": "news-trends",
+  "title": "انهيار طيني في جنوب بيرو: 64 قتيلاً و61 مصاباً على الطريق العابر للقارات",
+  "status": "published"
+ }
+]

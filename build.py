@@ -745,6 +745,60 @@ def build_404():
                            0, "/404.html", body,
                            base_href="/qannas-aljadeed/"))
 
+# ---------- redirects for pages that used to exist ----------
+
+def build_redirects():
+    """Every URL this site ever published keeps answering, even after its item leaves.
+
+    Google kept sending visitors to /item/music-hala-rani-fihaa-2026-12-06/ months after the
+    item was removed on 10 December (Apple pulled the album page, so the item lost its
+    verified source). The page answered 404, the sitemap had forgotten it, and nothing in the
+    repo said it had ever existed: gh-pages is force-pushed as a single commit, so it has no
+    history to compare against. data/published-slugs.json is that record now.
+
+    GitHub Pages serves static files only, so this is not an HTTP 301. It is the strongest
+    thing static hosting allows: a meta refresh to the new URL, a canonical pointing there,
+    noindex so the redirect page never competes with its target, and a visible link for
+    anyone whose browser ignores the refresh.
+    """
+    mpath = os.path.join(ROOT, "data", "published-slugs.json")
+    try:
+        manifest = {x["slug"]: x for x in json.load(open(mpath, encoding="utf-8"))}
+    except FileNotFoundError:
+        manifest = {}
+    live = {it["slug"]: it for it in items}
+    for slug, it in live.items():
+        e = manifest.setdefault(slug, {"slug": slug, "first": it.get("date")})
+        e.update({"category": it.get("category"), "title": it.get("title"), "status": "published"})
+    cat_slugs = {c["slug"] for c in cats}
+    written = 0
+    for slug, e in manifest.items():
+        if slug in live:
+            continue
+        cat = e.get("category")
+        target = f"/category/{cat}/" if cat in cat_slugs else "/"
+        title = e.get("title") or slug
+        body = f"""{header(2)}
+<main class="wrap">
+<section class="sec-head"><h1>هذه المادة لم تعد على الموقع</h1></section>
+<article class="prose">
+<p>«{esc(title)}» كانت منشورة هنا، ثم أُزيلت. سبب الإزالة مسجّل في <a href="{prefix(2)}policy/">سياسة المحتوى</a> وفي سجل الإزالة داخل المستودع، ولا نحذف عنواناً بصمت.</p>
+<p>لو وصلت من رابط قديم، هذا هو المكان الذي انتقلت إليه المادة:</p>
+<p><a class="btn-detail" href="{prefix(2)}{target.lstrip("/")}">{"كل مواد القسم" if cat in cat_slugs else "الصفحة الرئيسية"} <span class="arrow">◂</span></a></p>
+</article>
+</main>
+{footer(2)}"""
+        extra = (f'<meta http-equiv="refresh" content="0; url={target}">\n'
+                 f'<meta name="robots" content="noindex,follow">\n')
+        write(f"item/{slug}/index.html",
+              page(f"{title} — انتقلت", "هذه المادة أُزيلت من قناص الجديد، وهذا الرابط يوصل إلى قسمها.",
+                   2, target, body, extra_head=extra))
+        written += 1
+    json.dump([manifest[k] for k in sorted(manifest)], open(mpath, "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    if written:
+        print(f"redirects: {written} page(s) that used to exist")
+
 # ---------- sitemap & robots ----------
 
 def build_policy():
@@ -859,5 +913,6 @@ build_contact()
 build_404()
 for c in cats: build_category(c)
 for it in items: build_item(it)
+build_redirects()
 build_sitemap()
 print(f"BUILD OK: {len(items)} items, {len(cats)} categories")

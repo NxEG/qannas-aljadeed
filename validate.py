@@ -215,12 +215,22 @@ if os.path.isdir(STATIC):
             passthrough.add(os.path.relpath(os.path.join(dp, f), STATIC).replace(os.sep, "/"))
 
 pages = []
+redirects = []
 for dirpath, _, files in os.walk(SITE):
     for fn in files:
         if fn.endswith(".html"):
             rel_p = os.path.relpath(os.path.join(dirpath, fn), SITE).replace(os.sep, "/")
             if rel_p in passthrough:
                 continue
+            # A page that only forwards an old URL is not an article: it has no canonical of
+            # its own, no Article JSON-LD and noindex on purpose. Its rules are the redirect
+            # ones, checked by the published-slugs gate, not the item rules below.
+            try:
+                if 'http-equiv="refresh"' in open(os.path.join(dirpath, fn), encoding="utf-8").read():
+                    redirects.append(rel_p)
+                    continue
+            except OSError:
+                pass
             pages.append(os.path.join(dirpath, fn))
 
 def page_path(full):

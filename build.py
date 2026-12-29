@@ -380,9 +380,37 @@ def page(title, desc, depth, canonical_path, body, extra_head="", body_attrs="",
             f"\n<body{body_attrs}>\n" + body + "\n" + embed +
             f'<script src="{prefix(depth)}assets/app.js" defer></script>\n</body>\n</html>')
 
+def _stamp(html):
+    """Give every local .css/.js reference a ?v=<sha256[:8]> of the file's bytes.
+
+    The byte guard can only see a style change if the HTML that references the
+    stylesheet changes too. The hash comes from the file's content, never from
+    its mtime: an mtime moves without the file changing and does not move when
+    a file changes twice in one day.
+    """
+    import hashlib, re as _re
+
+    def one(m):
+        attr, url = m.group(1), m.group(2)
+        if url.startswith(("http://", "https://", "//", "data:")):
+            return m.group(0)
+        bare = url.split("?")[0]
+        if not bare.endswith((".css", ".js")):
+            return m.group(0)
+        target = os.path.join(OUT, bare.lstrip("/"))
+        if not os.path.isfile(target):
+            return m.group(0)
+        digest = hashlib.sha256(open(target, "rb").read()).hexdigest()[:8]
+        return '%s="%s?v=%s"' % (attr, bare, digest)
+
+    return _re.sub(r'(href|src)="([^"]+\.(?:css|js)(?:\?[^"]*)?)"', one, html)
+
+
 def write(path, content):
     full = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
+    if path.endswith(".html"):
+        content = _stamp(content)
     with open(full, "w", encoding="utf-8") as f:
         f.write(content)
     print("wrote", path)

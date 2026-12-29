@@ -397,7 +397,15 @@ def _stamp(html):
         bare = url.split("?")[0]
         if not bare.endswith((".css", ".js")):
             return m.group(0)
-        target = os.path.join(OUT, bare.lstrip("/"))
+        # pages at depth link relatively ("../../assets/style.css"); resolve the
+        # reference against the site root so a deep page gets the same hash as
+        # the home page instead of being skipped.
+        rel = bare
+        while rel.startswith("../"):
+            rel = rel[3:]
+        if rel.startswith("./"):
+            rel = rel[2:]
+        target = os.path.join(OUT, rel.lstrip("/"))
         if not os.path.isfile(target):
             return m.group(0)
         digest = hashlib.sha256(open(target, "rb").read()).hexdigest()[:8]

@@ -7,6 +7,13 @@
   "status": "published"
  },
  {
+  "slug": "ai-antigravity-apps-2026-12-28",
+  "first": "2026-12-29",
+  "category": "ai-tools",
+  "title": "جوجل تتيح بناء تطبيق ويب حي من أنتيجرافيتي ونشره على كلاود ران بلا إعداد سيرفر، بعشرة تطبيقات مجانية",
+  "status": "published"
+ },
+ {
   "slug": "ai-chatgpt-violence-interventions-2026-12-09",
   "first": "2026-12-10",
   "category": "news-trends",
@@ -144,6 +151,13 @@
   "first": "2026-12-18",
   "category": "desktop-software",
   "title": "«Quick write» في Claude: تملي عليه فيكتب في أي تطبيق على جهازك",
+  "status": "published"
+ },
+ {
+  "slug": "app-codex-cloud-ios-preview-2026-12-28",
+  "first": "2026-12-29",
+  "category": "mobile-apps",
+  "title": "أوبن إيه آي تتيح تجربة تطبيق آيفون أو آيباد في المتصفح من كوديكس كلاود بلا إكس كود",
   "status": "published"
  },
  {
@@ -337,6 +351,13 @@
   "status": "published"
  },
  {
+  "slug": "egypt-dollar-treasury-bills-2026-12-28",
+  "first": "2026-12-29",
+  "category": "news-trends",
+  "title": "مصر تبيع أذون خزانة دولارية بـ791.6 مليون دولار بعائد 4.8 في المئة، وتكلفة الاقتراض ترتفع 1.3 نقطة في عطاء واحد",
+  "status": "published"
+ },
+ {
   "slug": "elissa-alissar-album",
   "first": "2026-12-02",
   "category": "arabic-music",
@@ -390,6 +411,13 @@
   "first": "2026-12-02",
   "category": "games",
   "title": "Hela: of Mice & Magic — مغامرة فأر صغير في عالم مفتوح وتتوفر على Game Pass من يومها الأول",
+  "status": "published"
+ },
+ {
+  "slug": "games-borrowed-glow-2026-12-28",
+  "first": "2026-12-29",
+  "category": "games",
+  "title": "Borrowed Glow: لعبة ألغاز صينية تلعبها في ثماني ساعات قبل هدم بيت المصنع القديم",
   "status": "published"
  },
  {
@@ -628,6 +656,13 @@
   "first": "2026-12-11",
   "category": "medicine",
   "title": "GPT-6.2 Astra يعيد بناء تركيب الجزيئات من صور المجهر الإلكتروني بمستوى الخبراء",
+  "status": "published"
+ },
+ {
+  "slug": "med-danflu2-high-dose-influenza-2026-12-28",
+  "first": "2026-12-29",
+  "category": "medicine",
+  "title": "الجرعة العالية من لقاح الإنفلونزا تحمي كبار السن أكثر من العادية في كل مستويات المرض، من البيت إلى المستشفى",
   "status": "published"
  },
  {

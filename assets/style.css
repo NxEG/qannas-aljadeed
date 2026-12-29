@@ -33,7 +33,7 @@ img{max-width:100%;display:block}
 }
 
 /* hero */
-.hero{background:linear-gradient(160deg,#122019 0%,#173327 55%,#0e7c6b 130%);color:#fff;padding:44px 0 38px}
+.hero{background-color:#122019;background:linear-gradient(160deg,#122019 0%,#173327 55%,#0e7c6b 130%);color:#fff;padding:44px 0 38px}
 .hero h1{font-family:'Noto Kufi Arabic',sans-serif;font-size:clamp(1.5rem,4.5vw,2.3rem);font-weight:800;line-height:1.5;text-wrap:balance;max-width:22ch}
 .hero p{color:#cbe5de;max-width:640px;margin-top:10px;font-size:1.02rem}
 .hero .date-chip{display:inline-block;margin-top:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:4px 14px;border-radius:999px;font-size:.85rem}

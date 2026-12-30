@@ -14,6 +14,13 @@
   "status": "published"
  },
  {
+  "slug": "ai-bytedance-seedworld-2026-12-29",
+  "first": "2026-12-30",
+  "category": "ai-tools",
+  "title": "بايت دانس تطلق SeedWorld: نموذج عالم يمكنك تحديد مكانه وزمنه وحركته وقواعده، وتقول إنه تفوّق في خمسة معايير",
+  "status": "published"
+ },
+ {
   "slug": "ai-chatgpt-violence-interventions-2026-12-09",
   "first": "2026-12-10",
   "category": "news-trends",
@@ -351,6 +358,13 @@
   "status": "published"
  },
  {
+  "slug": "egypt-cbe-industry-initiative-2026-12-29",
+  "first": "2026-12-30",
+  "category": "news-trends",
+  "title": "البنك المركزي يوسّع مبادرة دعم الصناعة لتغطي رأس المال العامل بحد 30 مليار جنيه وسعر عائد 15 في المئة",
+  "status": "published"
+ },
+ {
   "slug": "egypt-dollar-treasury-bills-2026-12-28",
   "first": "2026-12-29",
   "category": "news-trends",
@@ -652,6 +666,13 @@
   "status": "published"
  },
  {
+  "slug": "med-botaretigene-rpgr-phase3-2026-12-29",
+  "first": "2026-12-30",
+  "category": "medicine",
+  "title": "علاج جيني لعمى وراثي: التجربة الثالثة فشلت في هدفها الأساسي ونجحت في أهداف ثانوية، والشركة الممولة شاركت في التحليل",
+  "status": "published"
+ },
+ {
   "slug": "med-cryoanalysisbench-astra-2026-12-10",
   "first": "2026-12-11",
   "category": "medicine",
@@ -874,6 +895,13 @@
   "first": "2026-12-28",
   "category": "products",
   "title": "Retroid Pocket Flip 3: كونسول أندرويد قابل للطى بشاشة AMOLED 1080p بمعدل 120 هرتز",
+  "status": "published"
+ },
+ {
+  "slug": "products-xiaomi-soundbar-cinema-2026-12-29",
+  "first": "2026-12-30",
+  "category": "products",
+  "title": "شريط صوت من شاومي بقوة 300 واط وسماعة فرعية لاسلكية بـ1,999 يواناً في الصين",
   "status": "published"
  },
  {

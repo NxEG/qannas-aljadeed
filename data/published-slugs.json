@@ -112,6 +112,13 @@
   "status": "published"
  },
  {
+  "slug": "ai-qwen-audio-4-2026-12-30",
+  "first": "2026-12-31",
+  "category": "ai-tools",
+  "title": "علي بابا تطلق Qwen-Audio-4: ثلاثة نماذج صوت، وجزء من تدريبها على شرائحها الخاصة",
+  "status": "published"
+ },
+ {
   "slug": "ai-qwen4-35b-2026-12-05",
   "first": "2026-12-05",
   "category": "news-trends",
@@ -355,6 +362,13 @@
   "first": "2026-12-20",
   "category": "news-trends",
   "title": "اليوم: امتحان البرمجة والذكاء الاصطناعي لأولى ثانوي في 9 محافظات على منصة QUREO اليابانية",
+  "status": "published"
+ },
+ {
+  "slug": "egypt-cabinet-free-zones-2026-12-30",
+  "first": "2026-12-31",
+  "category": "news-trends",
+  "title": "مجلس الوزراء يستعرض 7 مناطق حرة جديدة بـ7.2 مليار دولار على 997 فداناً",
   "status": "published"
  },
  {
@@ -715,6 +729,13 @@
   "status": "published"
  },
  {
+  "slug": "med-ureteral-stents-silicone-rct-2026-12-30",
+  "first": "2026-12-31",
+  "category": "medicine",
+  "title": "دعامات الحالب السيليكونية لم تقلل الألم بعد المنظار: تجربة عشوائية على 215 مريضاً",
+  "status": "published"
+ },
+ {
   "slug": "med-waist-vs-bmi-2026-12-17",
   "first": "2026-12-18",
   "category": "medicine",
@@ -888,6 +909,13 @@
   "first": "2026-12-02",
   "category": "products",
   "title": "«ياسمينة» من يانغو بلاي: مساعد صوتي بالعامية في جهازين",
+  "status": "published"
+ },
+ {
+  "slug": "products-honor-play-90-pro-2026-12-30",
+  "first": "2026-12-31",
+  "category": "products",
+  "title": "هونر Play 90 Pro ببطارية 8,300 مللي أمبير وشاشة 120 هرتز من 2,599 يواناً",
   "status": "published"
  },
  {

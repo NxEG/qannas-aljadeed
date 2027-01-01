@@ -126,6 +126,13 @@
   "status": "published"
  },
  {
+  "slug": "ai-river-1-base-2026-12-31",
+  "first": "2027-01-01",
+  "category": "ai-tools",
+  "title": "River-1-Base: نموذج مفتوح بـ2.66 تريليون معامل دربه فريق من 4 أفراد في 60 يوماً",
+  "status": "published"
+ },
+ {
   "slug": "ai-sico-gui-2026-12-04",
   "first": "2026-12-08",
   "category": "news-trends",
@@ -456,6 +463,13 @@
   "status": "published"
  },
  {
+  "slug": "games-digital-hunger-2026-12-31",
+  "first": "2027-01-01",
+  "category": "games",
+  "title": "Digital Hunger: تحقق في قضية قديمة عبر حاسوب يعود إلى 1999",
+  "status": "published"
+ },
+ {
   "slug": "games-duskbloods-2026-12-15",
   "first": "2026-12-16",
   "category": "games",
@@ -698,6 +712,13 @@
   "first": "2026-12-29",
   "category": "medicine",
   "title": "الجرعة العالية من لقاح الإنفلونزا تحمي كبار السن أكثر من العادية في كل مستويات المرض، من البيت إلى المستشفى",
+  "status": "published"
+ },
+ {
+  "slug": "med-frailty-pirma-ms-2026-12-31",
+  "first": "2027-01-01",
+  "category": "medicine",
+  "title": "هشاشة الجسم تتنبأ بتدهور الإعاقة في التصلب المتعدد بمعزل عن الانتكاسات",
   "status": "published"
  },
  {

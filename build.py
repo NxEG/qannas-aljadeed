@@ -245,9 +245,14 @@ def footer(depth, desc=None):
 <div><h4>الأقسام</h4><ul>{cols}</ul></div>
 <div><h4>المزيد</h4><ul>{cols2}</ul></div>
 </div>
-<div class="fine">© {datetime.date.today().year} {SITE_NAME} — كل الروابط الداخلية نسبية والمصادر منسوبة لأصحابها. آخر تحديث: {ar_date(items[0]['date']) if items else ''}.</div>
+<div class="fine">© {(items[0]['date'][:4]) if items else datetime.date.today().year} {SITE_NAME} — كل الروابط الداخلية نسبية والمصادر منسوبة لأصحابها. آخر تحديث: {ar_date(items[0]['date']) if items else ''}.</div>
 </div></footer>"""
 
+# The copyright year is the edition's year, not the clock's. A build that reads the clock
+# changes every page's bytes at midnight on 1 January, so the "build reproduces what is
+# published" check screams about 184 files every new year - an alarm that is always right
+# about the bytes and never about the site. Tied to the edition, the same data builds the
+# same bytes whenever it is run, and the year still moves when the edition does.
 def badges(it):
     return (f'<span class="badge cat" style="--c:{it["color"]}">{esc(it["catname"])}</span>'
             f'<span class="badge kind">{esc(it["kind"])}</span>'

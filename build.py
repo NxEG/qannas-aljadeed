@@ -459,7 +459,7 @@ def build_home():
 <section class="hero">{hero_art()}<div class="wrap">
 <h1>قنّاص الجديد — كل يوم، فقط ما هو جديد فعلاً ويستحق وقتك</h1>
 <p>{esc(SITE_DESC)}</p>
-<span class="date-chip">آخر رصد: {ar_date(items[0]['date'])}</span>
+<span class="date-chip">آخر رصد: {ar_date(items[0]['date']) if items else ar_date(FALLBACK_DATE)}</span>
 </div></section>
 <main class="wrap">
 {filters_html(0, floating=True)}

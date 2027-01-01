@@ -61,6 +61,10 @@ AUTHOR_JSON = {"@type": "Person", "name": "أحمد عاشور", "url": BASE + "
 
 
 items = json.load(open(os.path.join(ROOT, "data", "items.json")))
+
+# The date every empty-data fallback uses. It is a fact in the repository, not the clock:
+# a build with no items must produce the same bytes whenever it runs.
+FALLBACK_DATE = "2026-12-02"
 cats = json.load(open(os.path.join(ROOT, "data", "categories.json")))
 catmap = {c["slug"]: c for c in cats}
 for it in items:
@@ -245,7 +249,7 @@ def footer(depth, desc=None):
 <div><h4>الأقسام</h4><ul>{cols}</ul></div>
 <div><h4>المزيد</h4><ul>{cols2}</ul></div>
 </div>
-<div class="fine">© {(items[0]['date'][:4]) if items else datetime.date.today().year} {SITE_NAME} — كل الروابط الداخلية نسبية والمصادر منسوبة لأصحابها. آخر تحديث: {ar_date(items[0]['date']) if items else ''}.</div>
+<div class="fine">© {(items[0]['date'][:4]) if items else FALLBACK_DATE[:4]} {SITE_NAME} — كل الروابط الداخلية نسبية والمصادر منسوبة لأصحابها. آخر تحديث: {ar_date(items[0]['date']) if items else ''}.</div>
 </div></footer>"""
 
 # The copyright year is the edition's year, not the clock's. A build that reads the clock
@@ -445,7 +449,7 @@ def build_home():
         for c in cats)
     ld_web = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME,
               "url": BASE + "/", "description": SITE_DESC, "inLanguage": "ar",
-              "dateModified": floor_date("home", items[0]["date"] if items else "2026-12-02"),
+              "dateModified": floor_date("home", items[0]["date"] if items else FALLBACK_DATE),
               "publisher": {"@id": ORG_ID}}
     ld_list = {"@context": "https://schema.org", "@type": "ItemList",
                "itemListElement": [{"@type": "ListItem", "position": i + 1,
@@ -525,7 +529,7 @@ def build_categories_page():
         for c in cats)
     ld_col = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "كل أقسام قناص الجديد",
               "url": f"{BASE}/categories/", "inLanguage": "ar", "numberOfItems": len(cats),
-              "dateModified": floor_date("categories", items[0]["date"] if items else "2026-12-02"),
+              "dateModified": floor_date("categories", items[0]["date"] if items else FALLBACK_DATE),
               "description": "الأقسام التسعة عشر كلها مع أقسامها الفرعية وعدد المواد المنشورة في كل قسم."}
     body = f"""{header(1, "categories")}
 <main class="wrap">
@@ -920,8 +924,8 @@ def build_sitemap():
     # author and contact pages are static text - they get no lastmod at all, because
     # borrowing the newest item's date there would be a false promise, and one false
     # promise weakens the 158 real ones.
-    urls = [(BASE + "/", floor_date("home", items[0]["date"] if items else "2026-12-02")),
-            (BASE + "/categories/", floor_date("categories", items[0]["date"] if items else "2026-12-02")),
+    urls = [(BASE + "/", floor_date("home", items[0]["date"] if items else FALLBACK_DATE)),
+            (BASE + "/categories/", floor_date("categories", items[0]["date"] if items else FALLBACK_DATE)),
             (BASE + "/policy/", None),
             (BASE + "/author/", None),
             (BASE + "/contact/", None)]

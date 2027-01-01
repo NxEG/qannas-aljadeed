@@ -249,7 +249,7 @@ def footer(depth, desc=None):
 <div><h4>الأقسام</h4><ul>{cols}</ul></div>
 <div><h4>المزيد</h4><ul>{cols2}</ul></div>
 </div>
-<div class="fine">© {(items[0]['date'][:4]) if items else FALLBACK_DATE[:4]} {SITE_NAME} — كل الروابط الداخلية نسبية والمصادر منسوبة لأصحابها. آخر تحديث: {ar_date(items[0]['date']) if items else ''}.</div>
+<div class="fine">© {(items[0]['date'][:4]) if items else FALLBACK_DATE[:4]} {SITE_NAME} — كل الروابط الداخلية نسبية والمصادر منسوبة لأصحابها. آخر تحديث: {ar_date(items[0]['date']) if items else ar_date(FALLBACK_DATE)}.</div>
 </div></footer>"""
 
 # The copyright year is the edition's year, not the clock's. A build that reads the clock

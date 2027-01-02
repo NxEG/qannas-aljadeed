@@ -393,6 +393,13 @@
   "status": "published"
  },
  {
+  "slug": "egypt-minimum-wage-8500-2027-01-01",
+  "first": "2027-01-02",
+  "category": "news-trends",
+  "title": "الحد الأدنى لأجور القطاع الخاص يبدأ من 8,500 جنيه.. وعلاوة دورية لا تقل عن 350 جنيهاً",
+  "status": "published"
+ },
+ {
   "slug": "elissa-alissar-album",
   "first": "2026-12-02",
   "category": "arabic-music",
@@ -446,6 +453,13 @@
   "first": "2026-12-02",
   "category": "games",
   "title": "Hela: of Mice & Magic — مغامرة فأر صغير في عالم مفتوح وتتوفر على Game Pass من يومها الأول",
+  "status": "published"
+ },
+ {
+  "slug": "games-blindage-steam-2027-01-01",
+  "first": "2027-01-02",
+  "category": "games",
+  "title": "BLINDAGE: بقاء جماعي على قطار مصفح في الحرب العالمية الأولى — صدرت على ستيم بـ7.99 دولار",
   "status": "published"
  },
  {
@@ -1134,6 +1148,13 @@
   "first": "2026-12-25",
   "category": "news-trends",
   "title": "انهيار طيني في جنوب بيرو: 64 قتيلاً و61 مصاباً على الطريق العابر للقارات",
+  "status": "published"
+ },
+ {
+  "slug": "world-us-israel-iran-strikes-2027-01-02",
+  "first": "2027-01-02",
+  "category": "news-trends",
+  "title": "أمريكا وإسرائيل تعلنان ضربات على إيران.. وتقارير عن انفجارات في طهران ومشهد وأصفهان",
   "status": "published"
  }
 ]
